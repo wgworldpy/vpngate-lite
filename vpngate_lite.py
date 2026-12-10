@@ -147,9 +147,13 @@ def parse_rows(text, include_official=False):
             ping = int(d.get('Ping') or 9999)
         except ValueError:
             ping = 9999
+        try:
+            uptime_ms = int(d.get('Uptime') or 0)
+        except ValueError:
+            uptime_ms = 0
         rows.append({
             'host': entry, 'port': port, 'code': (d.get('CountryShort') or '?').upper(),
-            'country': d.get('CountryLong') or '?', 'ping': ping,
+            'country': d.get('CountryLong') or '?', 'ping': ping, 'uptime_ms': uptime_ms,
         })
     # 去重
     seen, out = set(), []
@@ -688,7 +692,8 @@ def http_over_ppp(cli, src_ip, url, timeout, max_bytes):
 def probe_node(cand, args):
     r = {'host': cand['host'], 'port': cand['port'], 'code': cand['code'], 'country': cand['country'],
          'ok': False, 'stage': '', 'error': '', 'latency_ms': None, 'mbps': None, 'up_mbps': None,
-         'speed_src': '', 'exit_ip': '', 'isp': '', 'city': '', 'tag': '', 'streak': 0}
+         'speed_src': '', 'exit_ip': '', 'isp': '', 'city': '', 'tag': '', 'streak': 0,
+         'uptime_ms': cand.get('uptime_ms', 0)}
     t0 = time.time()
     sock = None
     tls = None
@@ -785,22 +790,43 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
         group.sort(key=sort_key)
         ordered.extend(group)
 
+    def uptime_label(r):
+        ms = r.get('uptime_ms') or 0
+        if ms >= 86400000:
+            return '-在线%d天' % (ms // 86400000)
+        if ms > 0:
+            return '-在线%d小时' % max(1, ms // 3600000)
+        return ''
+
     counter = {}
     lines = []
+    line_by_host = {}
     for i, r in enumerate(ordered):
         code = r['code'] or '??'
         zh = COUNTRY_ZH.get(code, code)
         tag = {'home': '住宅', 'dc': '机房'}.get(r['tag'], '节点')
-        stable = '-稳' if r.get('streak', 0) >= 2 else ''
-        counter[(code, tag, stable)] = counter.get((code, tag, stable), 0) + 1
-        name = '%s-%s%s-%02d' % (zh, tag, stable, counter[(code, tag, stable)])
+        label = uptime_label(r)
+        counter[(code, tag)] = counter.get((code, tag), 0) + 1
+        name = '%s-%s%s-%02d' % (zh, tag, label, counter[(code, tag)])
         entry = edge_pool[i % len(edge_pool)]
-        lines.append('%s#%s$sstp://vpn:vpn@%s:%d' % (entry, name, r['host'], r['port']))
+        line = '%s#%s$sstp://vpn:vpn@%s:%d' % (entry, name, r['host'], r['port'])
+        lines.append(line)
+        line_by_host['%s:%d' % (r['host'].lower(), r['port'])] = line
 
     with open(os.path.join(out_dir, 'nodes.txt'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(lines) + ('\n' if lines else ''))
 
-    fields = ['host', 'port', 'code', 'country', 'ok', 'tag', 'streak', 'mbps', 'up_mbps', 'speed_src',
+    # stable.txt: 长寿节点子集, 供更新不便的设备 (路由器) 用
+    stable_ok = [r for r in ok if r.get('streak', 0) >= 6 and (r.get('uptime_ms') or 0) >= 7 * 86400000]
+    if not stable_ok:
+        stable_ok = sorted(ok, key=lambda r: -r.get('streak', 0))[:10]
+    else:
+        stable_ok.sort(key=lambda r: -r.get('streak', 0))
+    stable_lines = [line_by_host['%s:%d' % (r['host'].lower(), r['port'])] for r in stable_ok]
+    with open(os.path.join(out_dir, 'stable.txt'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write('\n'.join(stable_lines) + ('\n' if stable_lines else ''))
+
+    fields = ['host', 'port', 'code', 'country', 'ok', 'tag', 'streak', 'uptime_ms', 'mbps', 'up_mbps', 'speed_src',
               'latency_ms', 'exit_ip', 'isp', 'city', 'stage', 'error']
     with open(os.path.join(out_dir, 'report.csv'), 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=fields)
@@ -901,7 +927,7 @@ def main():
             continue
         h, _, p = k.rpartition(':')
         extras.append({'host': h, 'port': int(p), 'code': v.get('code', '?'),
-                       'country': v.get('country', '?'), 'ping': 0})
+                       'country': v.get('country', '?'), 'ping': 0, 'uptime_ms': v.get('uptime_ms', 0)})
     rows = rows + extras
     log('[plan] 将探测 %d 个 (API %d + 记忆 %d), 并发 %d' % (len(rows), len(rows) - len(extras), len(extras), args.concurrency))
 
@@ -920,7 +946,7 @@ def main():
                 r = {'host': c['host'], 'port': c['port'], 'code': c['code'], 'country': c['country'],
                      'ok': False, 'stage': 'internal', 'error': short_err(e), 'latency_ms': None,
                      'mbps': None, 'up_mbps': None, 'exit_ip': '', 'isp': '', 'city': '', 'tag': '',
-                     'streak': 0}
+                     'streak': 0, 'uptime_ms': c.get('uptime_ms', 0)}
             results.append(r)
             done[0] += 1
             okn = sum(1 for x in results if x['ok'])
@@ -941,7 +967,8 @@ def main():
             state[k] = {'streak': v.get('streak', 0) + 1,
                         'mbps': r['mbps'] if r['mbps'] is not None else v.get('mbps'),
                         'up': r['up_mbps'] if r['up_mbps'] is not None else v.get('up'),
-                        'code': r['code'], 'country': r['country'], 'last': now}
+                        'code': r['code'], 'country': r['country'], 'last': now,
+                        'uptime_ms': r.get('uptime_ms') or v.get('uptime_ms', 0)}
         elif k in state:
             state[k]['streak'] = 0
             state[k]['last'] = now
