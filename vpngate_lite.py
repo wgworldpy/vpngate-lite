@@ -817,7 +817,7 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
         f.write('\n'.join(lines) + ('\n' if lines else ''))
 
     # stable.txt: 长寿节点子集, 供更新不便的设备 (路由器) 用
-    stable_ok = [r for r in ok if r.get('streak', 0) >= 6 and (r.get('uptime_ms') or 0) >= 7 * 86400000]
+    stable_ok = [r for r in ok if r.get('streak', 0) >= 3 and (r.get('uptime_ms') or 0) >= 3 * 86400000]
     if not stable_ok:
         stable_ok = sorted(ok, key=lambda r: -r.get('streak', 0))[:10]
     else:
