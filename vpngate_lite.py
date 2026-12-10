@@ -793,9 +793,9 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
     def uptime_label(r):
         ms = r.get('uptime_ms') or 0
         if ms >= 86400000:
-            return '-在线%d天' % (ms // 86400000)
+            return '-%dd' % (ms // 86400000)
         if ms > 0:
-            return '-在线%d小时' % max(1, ms // 3600000)
+            return '-%dh' % max(1, ms // 3600000)
         return ''
 
     counter = {}
