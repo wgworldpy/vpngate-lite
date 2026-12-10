@@ -1,4 +1,7 @@
 host,port,code,country,ok,tag,streak,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn433956165.opengw.net,1620,US,United States,True,home,1,1.09,6.64,ipv4.download.thinkbroadband.com,2396,172.115.210.232,Charter Communications,Brea,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn810828445.opengw.net,1841,US,United States,True,dc,1,,4.6,,2212,47.158.168.214,Frontier Communications Solutions,La Quinta,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn4ipg247.opengw.net,443,US,United States,False,,0,,,,,,,,sstp,node closed connection
+vpn295344785.opengw.net,1676,US,United States,True,home,1,1.16,,ipv4.download.thinkbroadband.com,2354,184.16.129.161,Frontier Communications Solutions,Chesterton,speed,timeout waiting for SSTP data
+vpn329648374.opengw.net,995,US,United States,True,dc,1,,,,3638,3.17.110.77,"Amazon.com, Inc.",Columbus,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn391985756.opengw.net,1495,US,United States,True,dc,1,4.32,43.25,ipv4.download.thinkbroadband.com,1730,50.35.89.231,Wholesail networks LLC,Bothell,speed,timeout waiting for SSTP data
+vpn433956165.opengw.net,1620,US,United States,True,home,2,1.3,3.73,ipv4.download.thinkbroadband.com,1419,172.115.210.232,Charter Communications,Brea,speed,timeout waiting for SSTP data
+vpn799794865.opengw.net,1919,US,United States,True,dc,1,2.16,17.4,ipv4.download.thinkbroadband.com,1864,135.180.93.53,Sonic Telecom LLC,San Leandro,speed,timeout waiting for SSTP data
+vpn810828445.opengw.net,1841,US,United States,False,,0,,,,,,,,sstp,node closed connection
