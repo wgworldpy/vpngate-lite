@@ -50,6 +50,7 @@ UP_BYTES = 1_000_000
 DEFAULT_EDGE_POOL = ['saas.sin.fan:443', 'cdn.204910.best:443', 'www.mfyx.cn:443',
                      'p.etime.vip:443', 'cdn.ctn32.us.kg:443', 'spring.io:443']
 
+COUNTRY_LIMITS = {'KR': 20}  # per-country output cap; unlisted = unlimited
 COUNTRY_ZH = {
     'JP': '日本', 'KR': '韩国', 'RU': '俄罗斯', 'US': '美国', 'TH': '泰国', 'VN': '越南',
     'TW': '台湾', 'HK': '香港', 'SG': '新加坡', 'DE': '德国', 'FR': '法国', 'GB': '英国',
@@ -780,6 +781,16 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
     def sort_key(r):
         return (0 if r['tag'] != 'dc' else 1, -r.get('streak', 0), -(r['mbps'] or 0), r['latency_ms'] or 99999)
     ok.sort(key=sort_key)
+    # Per-country cap (KR: max 20, first by sort_key above); others unlimited.
+    # Cap ok itself so nodes.txt/stable.txt/summary.json stay consistent;
+    # report.csv still lists every probed node.
+    capped, counts = [], {}
+    for r in ok:
+        counts[r['code']] = counts.get(r['code'], 0) + 1
+        limit = COUNTRY_LIMITS.get(r['code'])
+        if limit is None or counts[r['code']] <= limit:
+            capped.append(r)
+    ok = capped
 
     # 按国家分组（数量多的国家靠前），组内按 tag+速度
     by_country = {}
