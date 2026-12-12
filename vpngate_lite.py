@@ -777,9 +777,9 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
     dc_found = [r for r in ok_all if r['tag'] == 'dc']
     # 默认排除机房节点; report.csv 仍保留全量供审计
     ok = ok_all if include_dc else [r for r in ok_all if r['tag'] != 'dc']
-    # 排序: 稳定优先 -> 住宅优先 -> mbps 降序 -> 延迟升序
+    # 排序: 延迟升序优先 -> 住宅优先 -> 稳定降序 -> 在线时长降序 -> mbps 降序
     def sort_key(r):
-        return (0 if r['tag'] != 'dc' else 1, -r.get('streak', 0), -(r['mbps'] or 0), r['latency_ms'] or 99999)
+        return (r['latency_ms'] or 99999, 0 if r['tag'] != 'dc' else 1, -r.get('streak', 0), -(r.get('uptime_ms') or 0), -(r['mbps'] or 0))
     ok.sort(key=sort_key)
     # Per-country cap (KR: max 20, first by sort_key above); others unlimited.
     # Cap ok itself so nodes.txt/stable.txt/summary.json stay consistent;
@@ -792,7 +792,7 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
             capped.append(r)
     ok = capped
 
-    # 按国家分组（数量多的国家靠前），组内按 tag+速度
+    # 按国家分组（数量多的国家靠前），组内按 sort_key（延迟优先）
     by_country = {}
     for r in ok:
         by_country.setdefault(r['code'], []).append(r)
