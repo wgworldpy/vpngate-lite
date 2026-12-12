@@ -1,9 +1,7 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn295344785.opengw.net,1676,US,United States,True,home,4,0,2.75,13.86,ipv4.download.thinkbroadband.com,1941,184.16.129.161,Frontier Communications Solutions,Chesterton,speed,timeout waiting for SSTP data
-vpn391985756.opengw.net,1495,US,United States,True,dc,4,0,1.22,6.28,ipv4.download.thinkbroadband.com,1734,50.35.89.231,Wholesail networks LLC,Bothell,speed,timeout waiting for SSTP data
-vpn615343043.opengw.net,1600,US,United States,True,dc,1,72015451,1.41,5.07,ipv4.download.thinkbroadband.com,2598,47.229.129.14,Charter Communications,Riverside,speed,timeout waiting for SSTP data
-vpn625877873.opengw.net,1868,US,United States,True,dc,3,58547337,0.48,,ipv4.download.thinkbroadband.com,2668,174.85.219.107,Charter Communications,Opelika,speed,timeout waiting for SSTP data
-vpn147763388.opengw.net,1698,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn329648374.opengw.net,995,US,United States,False,,0,0,,,,,,,,sstp,node closed connection
-vpn799794865.opengw.net,1919,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn993748122.opengw.net,1564,US,United States,False,,0,149260451,,,,,,,,tls,_ssl.c:1001: The handshake operation timed out
+vpn491348575.opengw.net,1697,CA,Canada,True,home,1,4110176076,1.89,9.95,ipv4.download.thinkbroadband.com,1787,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn584855640.opengw.net,1893,US,United States,True,dc,1,35339076,1.66,8.52,ipv4.download.thinkbroadband.com,2107,174.85.114.42,Charter Communications,San Luis Obispo,speed,timeout waiting for SSTP data
+vpn625877873.opengw.net,1868,US,United States,True,dc,4,58547337,0.51,,ipv4.download.thinkbroadband.com,1954,174.85.219.107,Charter Communications,Opelika,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn295344785.opengw.net,1676,US,United States,False,,0,0,,,,,,,,sstp,node closed connection
+vpn391985756.opengw.net,1495,US,United States,False,,0,0,,,,,,,,sstp,node closed connection
+vpn615343043.opengw.net,1600,US,United States,False,,0,72015451,,,,,,,,tcp,timed out
