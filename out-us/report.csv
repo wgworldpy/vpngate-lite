@@ -1,11 +1,13 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn239039185.opengw.net,1867,CA,Canada,True,home,2,0,2.18,,ipv4.download.thinkbroadband.com,1645,70.50.200.243,Bell Canada,Stoney Creek,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
-vpn491348575.opengw.net,1697,CA,Canada,True,home,10,4110176076,1.5,5.79,ipv4.download.thinkbroadband.com,2271,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn311746592.opengw.net,1288,US,United States,True,dc,3,9822535,0.94,4.17,ipv4.download.thinkbroadband.com,6688,69.9.132.207,Hunter Communications,Eugene,speed,timeout waiting for SSTP data
-vpn395062778.opengw.net,1538,US,United States,True,dc,1,0,2.4,7.56,ipv4.download.thinkbroadband.com,2273,184.14.209.125,Frontier Communications Solutions,Shinnston,speed,timeout waiting for SSTP data
-vpn420445663.opengw.net,1570,US,United States,True,home,5,172784170,2.43,,ipv4.download.thinkbroadband.com,1452,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
-vpn562993494.opengw.net,1343,US,United States,True,dc,1,53144655,,1.02,,5389,50.123.111.7,Wholesail networks LLC,Bothell,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn687236425.opengw.net,1976,US,United States,True,dc,4,36744205,1.28,5.41,ipv4.download.thinkbroadband.com,1575,24.63.175.35,Comcast Cable Communications,Brockton,speed,timeout waiting for SSTP data
-vpn703635536.opengw.net,995,US,United States,True,home,1,0,,,,1750,35.150.141.62,Charter Communications,Glendale,speed,timeout waiting for SSTP data
-vpn802410318.opengw.net,443,US,United States,False,,0,223607655,,,,,,,,tls,_ssl.c:1001: The handshake operation timed out
-vpn932993769.opengw.net,1785,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn491348575.opengw.net,1697,CA,Canada,True,home,11,4110176076,2.09,14.36,ipv4.download.thinkbroadband.com,1800,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn311746592.opengw.net,1288,US,United States,True,,4,9822535,0.07,1.86,ipv4.download.thinkbroadband.com,3831,,,,info,Extra data: line 1 column 231 (char 230)
+vpn420445663.opengw.net,1570,US,United States,True,home,6,172784170,2.2,6.75,ipv4.download.thinkbroadband.com,1806,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
+vpn562993494.opengw.net,1343,US,United States,True,dc,2,75237828,2.54,11.82,ipv4.download.thinkbroadband.com,1805,50.123.111.7,Wholesail networks LLC,Bothell,speed,timeout waiting for SSTP data
+vpn810885209.opengw.net,1564,US,United States,True,,1,0,,,,3310,,,,info,PPP TCP connect timeout
+vpn863806502.opengw.net,1329,US,United States,True,home,1,146482828,2.16,12.5,ipv4.download.thinkbroadband.com,1945,38.13.11.64,"Starry, Inc.",Los Angeles,speed,timeout waiting for SSTP data
+vpn239039185.opengw.net,1867,CA,Canada,False,,0,0,,,,,,,,tcp,timed out
+vpn395062778.opengw.net,1538,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn687236425.opengw.net,1976,US,United States,False,,0,36744205,,,,,,,,tcp,timed out
+vpn703635536.opengw.net,995,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn724109804.opengw.net,1380,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn802410318.opengw.net,992,US,United States,False,,0,245700828,,,,,,,,tcp,timed out
