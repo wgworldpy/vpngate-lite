@@ -50,7 +50,9 @@ UP_BYTES = 1_000_000
 DEFAULT_EDGE_POOL = ['saas.sin.fan:443', 'cdn.204910.best:443', 'www.mfyx.cn:443',
                      'p.etime.vip:443', 'cdn.ctn32.us.kg:443', 'spring.io:443']
 
-COUNTRY_LIMITS = {'KR': 20}  # per-country output cap; unlisted = unlimited
+COUNTRY_LIMITS = {}  # per-country output cap override
+DEFAULT_COUNTRY_LIMIT = 15  # 单地区保留15个快的
+EXCLUDE_COUNTRIES = {'RU'}  # 排除俄罗斯
 COUNTRY_ZH = {
     'JP': '日本', 'KR': '韩国', 'RU': '俄罗斯', 'US': '美国', 'TH': '泰国', 'VN': '越南',
     'TW': '台湾', 'HK': '香港', 'SG': '新加坡', 'DE': '德国', 'FR': '法国', 'GB': '英国',
@@ -777,6 +779,7 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
     dc_found = [r for r in ok_all if r['tag'] == 'dc']
     # 默认排除机房节点; report.csv 仍保留全量供审计
     ok = ok_all if include_dc else [r for r in ok_all if r['tag'] != 'dc']
+    ok = [r for r in ok if r['code'] not in EXCLUDE_COUNTRIES]
     # 排序: 延迟升序优先 -> 住宅优先 -> 稳定降序 -> 在线时长降序 -> mbps 降序
     def sort_key(r):
         return (r['latency_ms'] or 99999, 0 if r['tag'] != 'dc' else 1, -r.get('streak', 0), -(r.get('uptime_ms') or 0), -(r['mbps'] or 0))
@@ -787,7 +790,7 @@ def build_outputs(results, edge_pool, out_dir, include_dc=False):
     capped, counts = [], {}
     for r in ok:
         counts[r['code']] = counts.get(r['code'], 0) + 1
-        limit = COUNTRY_LIMITS.get(r['code'])
+        limit = COUNTRY_LIMITS.get(r['code'], DEFAULT_COUNTRY_LIMIT)
         if limit is None or counts[r['code']] <= limit:
             capped.append(r)
     ok = capped
@@ -927,14 +930,26 @@ def main():
         keep = {c.strip().upper() for c in args.country.split(',') if c.strip()}
         rows = [r for r in rows if r['code'] in keep]
         log('[parse] 国家过滤后 %d 个' % len(rows))
-    rows.sort(key=lambda r: r['ping'])
-    rows = rows[:args.max]
+    rows = [r for r in rows if r['code'] not in EXCLUDE_COUNTRIES]
+    # 区域尽量多: 按国家轮转取候选(组内 ping 升序), 而非全局 ping 前N
+    from collections import defaultdict, deque
+    groups = defaultdict(list)
+    for r in sorted(rows, key=lambda r: r['ping']):
+        groups[r['code']].append(r)
+    queues = deque(sorted(groups.values(), key=len, reverse=True))
+    picked = []
+    while queues and len(picked) < args.max:
+        q = queues.popleft()
+        picked.append(q.pop(0))
+        if q:
+            queues.append(q)
+    rows = picked
 
     # 存活记忆: 上轮活着的、不在本轮 API 名单里的节点，补进候选（按存活轮数降序）
     rows_keys = {'%s:%d' % (r['host'].lower(), r['port']) for r in rows}
     extras = []
     for k, v in sorted(state.items(), key=lambda kv: -kv[1].get('streak', 0)):
-        if v.get('streak', 0) < 1 or k in rows_keys:
+        if v.get('streak', 0) < 1 or k in rows_keys or v.get('code') in EXCLUDE_COUNTRIES:
             continue
         h, _, p = k.rpartition(':')
         extras.append({'host': h, 'port': int(p), 'code': v.get('code', '?'),
