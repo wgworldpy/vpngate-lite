@@ -1,7 +1,7 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn421416087.opengw.net,995,CA,Canada,True,,9,7772622761,0.71,,ipv4.download.thinkbroadband.com,2491,,,,info,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,24,4766462507,1.48,3.08,ipv4.download.thinkbroadband.com,1734,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn463069125.opengw.net,1957,US,United States,True,dc,5,0,1.22,4.05,ipv4.download.thinkbroadband.com,2128,69.178.55.98,General Communication,Anchorage,speed,timeout waiting for SSTP data
-vpn718892088.opengw.net,1590,US,United States,True,,7,16903445,,,,4623,,,,info,Extra data: line 1 column 244 (char 243)
-vpn820407497.opengw.net,1258,US,United States,True,home,1,1000,1.07,4.19,ipv4.download.thinkbroadband.com,1752,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,10,7772622761,,,,4954,70.79.228.184,Shaw Communications,Richmond,speed,PPP TCP connect timeout
+vpn491348575.opengw.net,1697,CA,Canada,True,home,25,4766462507,1.82,5.53,ipv4.download.thinkbroadband.com,1217,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,2,1000,0.4,,ipv4.download.thinkbroadband.com,2092,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn463069125.opengw.net,1957,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn718892088.opengw.net,1590,US,United States,False,,0,16903445,,,,,,,,sstp,node closed connection
 vpn802410318.opengw.net,443,US,United States,False,,0,453271905,,,,,,,,sstp,timeout on SSTP HTTP handshake
