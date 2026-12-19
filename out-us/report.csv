@@ -1,10 +1,6 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn421416087.opengw.net,995,CA,Canada,True,home,6,7772622761,0.75,,ipv4.download.thinkbroadband.com,2288,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,21,4110176076,1.41,,ipv4.download.thinkbroadband.com,1995,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn463069125.opengw.net,1957,US,United States,True,dc,2,0,1.51,6.1,ipv4.download.thinkbroadband.com,1616,69.178.55.98,General Communication,Anchorage,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn718892088.opengw.net,1590,US,United States,True,home,4,16903445,2.86,18.52,ipv4.download.thinkbroadband.com,1260,142.56.3.54,Allo Communications LLC,Lincoln,speed,timeout waiting for SSTP data
-vpn157939184.opengw.net,1488,US,United States,False,,0,12552507,,,,,,,,tcp,timed out
-vpn216791788.opengw.net,1750,US,United States,False,,0,51265237,,,,,,,,tcp,timed out
-vpn420445663.opengw.net,1570,US,United States,False,,0,172784170,,,,,,,,tcp,timed out
+vpn421416087.opengw.net,995,CA,Canada,True,home,7,7772622761,,,,2010,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,22,4766462507,1.29,,ipv4.download.thinkbroadband.com,1702,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn463069125.opengw.net,1957,US,United States,True,dc,3,0,1.26,3.97,ipv4.download.thinkbroadband.com,2033,69.178.55.98,General Communication,Anchorage,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn718892088.opengw.net,1590,US,United States,True,home,5,16903445,2.52,11.77,ipv4.download.thinkbroadband.com,1453,142.56.3.54,Allo Communications LLC,Lincoln,speed,timeout waiting for SSTP data
 vpn802410318.opengw.net,443,US,United States,False,,0,439486507,,,,,,,,sstp,timeout on SSTP HTTP handshake
-vpn972505557.opengw.net,1971,US,United States,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
