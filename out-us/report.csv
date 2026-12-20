@@ -1,12 +1,9 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn421416087.opengw.net,995,CA,Canada,True,home,14,7772622761,1.93,,ipv4.download.thinkbroadband.com,1238,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,29,4766462507,1.37,6.82,ipv4.download.thinkbroadband.com,1215,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn216791788.opengw.net,1750,US,United States,True,home,1,0,1.44,5.15,ipv4.download.thinkbroadband.com,12798,72.35.125.140,"Matanuska Telecom Association, Incorporated",Palmer,speed,PPP TCP connect timeout
-vpn495122656.opengw.net,1714,US,United States,True,,2,0,,,,1802,,,,info,PPP TCP connect timeout
-vpn794258520.opengw.net,1720,US,United States,True,home,2,0,1.42,,ipv4.download.thinkbroadband.com,1762,173.24.175.184,Mediacom Communications Corp,Dubuque,speed,timeout waiting for SSTP data
-vpn810828445.opengw.net,1841,US,United States,True,home,2,0,2.21,14.28,ipv4.download.thinkbroadband.com,2966,47.158.154.33,Frontier Communications Corporation,La Quinta,speed,timeout waiting for SSTP data
-vpn820407497.opengw.net,1258,US,United States,True,home,6,1000,0.46,0.59,ipv4.download.thinkbroadband.com,2544,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn229423702.opengw.net,1725,CA,Canada,False,,0,0,,,,,,,,tcp,timed out
-vpn551090423.opengw.net,1971,US,United States,False,,0,24555778,,,,,,,,tcp,[Errno 113] No route to host
-vpn674119431.opengw.net,1676,US,United States,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
-vpn802410318.opengw.net,443,US,United States,False,,0,499570389,,,,,,,,sstp,timeout on SSTP HTTP handshake
+vpn421416087.opengw.net,995,CA,Canada,True,home,15,7772622761,1.59,,ipv4.download.thinkbroadband.com,1432,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,30,4766462507,1.91,10.3,ipv4.download.thinkbroadband.com,1208,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn794258520.opengw.net,1720,US,United States,True,home,3,0,1.46,,ipv4.download.thinkbroadband.com,1821,173.24.175.184,Mediacom Communications Corp,Dubuque,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn820407497.opengw.net,1258,US,United States,True,home,7,1000,,0.75,,2209,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn216791788.opengw.net,1750,US,United States,False,,0,51265237,,,,,,,,tcp,[Errno 113] No route to host
+vpn495122656.opengw.net,1714,US,United States,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn802410318.opengw.net,443,US,United States,False,,0,511707397,,,,,,,,sstp,timeout on SSTP HTTP handshake
+vpn810828445.opengw.net,1841,US,United States,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
