@@ -1,5 +1,11 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn421416087.opengw.net,995,CA,Canada,True,home,12,7772622761,1.23,,ipv4.download.thinkbroadband.com,2413,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,27,4766462507,1.35,4.7,ipv4.download.thinkbroadband.com,2231,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn820407497.opengw.net,1258,US,United States,True,home,4,1000,0.76,3.93,ipv4.download.thinkbroadband.com,1434,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn802410318.opengw.net,443,US,United States,False,,0,466856425,,,,,,,,sstp,timeout on SSTP HTTP handshake
+vpn229423702.opengw.net,1725,CA,Canada,True,home,1,0,2.23,6.61,ipv4.download.thinkbroadband.com,2286,184.144.175.252,Bell Canada,Québec,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,13,7772622761,1.74,,ipv4.download.thinkbroadband.com,1408,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,28,4766462507,2.13,12.14,ipv4.download.thinkbroadband.com,1213,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn495122656.opengw.net,1714,US,United States,True,home,1,0,,,,2194,73.251.85.171,"Comcast Cable Communications, LLC",Warrenton,speed,PPP TCP connect timeout
+vpn551090423.opengw.net,1971,US,United States,True,dc,1,24555778,,0.49,,2037,141.239.222.239,Hawaiian Telcom Services Company,Honolulu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn674119431.opengw.net,1676,US,United States,True,home,1,0,1.68,,ipv4.download.thinkbroadband.com,1401,38.88.65.49,Cogent Communications,Clayburn,speed,[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1018)
+vpn794258520.opengw.net,1720,US,United States,True,home,1,0,1.41,,ipv4.download.thinkbroadband.com,1740,173.24.175.184,Mediacom Communications Corp,Dubuque,speed,timeout waiting for SSTP data
+vpn810828445.opengw.net,1841,US,United States,True,home,1,0,2.15,13.49,ipv4.download.thinkbroadband.com,3176,47.158.154.33,Frontier Communications Corporation,La Quinta,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,5,1000,0.76,1.1,ipv4.download.thinkbroadband.com,1918,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn802410318.opengw.net,443,US,United States,False,,0,477826778,,,,,,,,sstp,timeout on SSTP HTTP handshake
