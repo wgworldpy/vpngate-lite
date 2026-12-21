@@ -1,10 +1,10 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,home,6,206502748,2.09,7.47,ipv4.download.thinkbroadband.com,2670,74.14.22.225,Bell Canada,Toronto,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,home,22,7772622761,,,,1237,70.79.228.184,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn491348575.opengw.net,1697,CA,Canada,True,home,37,4865154740,1.97,12.73,ipv4.download.thinkbroadband.com,1585,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn205202255.opengw.net,1289,US,United States,True,home,2,0,0.38,,ipv4.download.thinkbroadband.com,2638,75.138.181.35,Charter Communications,Southbridge,speed,TLS read timeout
-vpn793900501.opengw.net,1387,US,United States,True,home,3,0,0.28,2.2,ipv4.download.thinkbroadband.com,2761,46.110.67.14,Metronet,Batavia,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn820407497.opengw.net,1258,US,United States,True,home,14,1000,0.81,1.76,ipv4.download.thinkbroadband.com,1858,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn130978328.opengw.net,1257,US,United States,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
-vpn151297916.opengw.net,1782,US,United States,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn290313208.opengw.net,1997,CA,Canada,True,home,7,206502748,1.32,2.54,ipv4.download.thinkbroadband.com,1876,74.14.22.225,Bell Canada,Toronto,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,23,7772622761,,,,2611,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,38,4865154740,1.69,4.73,ipv4.download.thinkbroadband.com,2081,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn445345831.opengw.net,1982,US,United States,True,home,1,0,,6.0,,2146,35.135.43.241,Charter Communications,Pasco,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn629407907.opengw.net,1396,US,United States,True,home,1,0,,28.2,,1885,47.147.53.250,Frontier Communications Corporation,Norwalk,speed,timeout waiting for SSTP data
+vpn793900501.opengw.net,1387,US,United States,True,home,4,0,2.06,7.54,ipv4.download.thinkbroadband.com,1703,46.110.67.14,Metronet,Batavia,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,15,1000,0.75,0.54,ipv4.download.thinkbroadband.com,2374,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn205202255.opengw.net,1289,US,United States,False,,0,0,,,,,,,,tcp,timed out
 vpn802410318.opengw.net,443,US,United States,False,,0,558089748,,,,,,,,sstp,timeout on SSTP HTTP handshake
