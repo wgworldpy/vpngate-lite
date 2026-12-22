@@ -1,5 +1,8 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,home,15,206502748,1.02,,ipv4.download.thinkbroadband.com,1626,74.14.22.225,Bell Canada,Toronto,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn320086889.opengw.net,1886,CA,Canada,True,dc,3,1660857850,2.06,7.06,ipv4.download.thinkbroadband.com,1573,142.122.104.113,Bell Canada,Scarborough,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,home,31,7719744850,0.16,,ipv4.download.thinkbroadband.com,2006,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,46,4865154740,2.09,14.44,ipv4.download.thinkbroadband.com,1765,184.68.30.115,Shaw Communications,Vancouver,speed,PPP TCP connect timeout
+vpn290313208.opengw.net,1997,CA,Canada,True,home,16,206502748,2.05,6.71,ipv4.download.thinkbroadband.com,1579,74.14.22.225,Bell Canada,Toronto,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn320086889.opengw.net,1886,CA,Canada,True,dc,4,1660857850,1.92,6.91,ipv4.download.thinkbroadband.com,3586,142.122.104.113,Bell Canada,Scarborough,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,32,7719744850,0.66,,ipv4.download.thinkbroadband.com,1415,70.79.228.184,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,47,4865154740,2.2,9.04,ipv4.download.thinkbroadband.com,1298,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn606410142.opengw.net,1489,US,United States,True,dc,1,0,1.88,11.11,ipv4.download.thinkbroadband.com,1413,68.225.241.214,Cox Communications Inc.,Irvine,speed,timeout waiting for SSTP data
+vpn151297916.opengw.net,1782,US,United States,False,,0,0,,,,,,,,sstp,node closed connection
+vpn802410318.opengw.net,443,US,United States,False,,0,645395612,,,,,,,,sstp,timeout on SSTP HTTP handshake
