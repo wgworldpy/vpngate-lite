@@ -1,6 +1,9 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,home,24,315502197,,,,1536,74.14.22.225,Bell Canada,Toronto,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn421416087.opengw.net,995,CA,Canada,True,home,40,7719744850,,,,1808,70.79.246.53,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,55,4865154740,1.83,,ipv4.download.thinkbroadband.com,1800,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn445617380.opengw.net,1841,US,United States,True,home,4,264283828,2.09,12.37,ipv4.download.thinkbroadband.com,1298,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn938138407.opengw.net,1813,US,United States,True,dc,1,0,1.71,9.17,ipv4.download.thinkbroadband.com,2094,98.176.195.140,Cox Communications Inc.,Oceanside,speed,timeout waiting for SSTP data
+vpn290313208.opengw.net,1997,CA,Canada,True,home,25,315502197,,,,3411,74.14.22.225,Bell Canada,Toronto,speed,PPP TCP connect timeout
+vpn421416087.opengw.net,995,CA,Canada,True,home,41,7719744850,,,,1795,70.79.246.53,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn491348575.opengw.net,1697,CA,Canada,True,home,56,4865154740,1.95,12.59,ipv4.download.thinkbroadband.com,1794,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn445617380.opengw.net,1841,US,United States,True,home,5,264283828,2.05,10.1,ipv4.download.thinkbroadband.com,1352,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn938138407.opengw.net,1813,US,United States,True,dc,2,0,,,,5694,98.176.195.140,Cox Communications Inc.,Oceanside,speed,timeout waiting for SSTP data
+vpn461403665.opengw.net,1451,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn543962200.opengw.net,995,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn802410318.opengw.net,443,US,United States,False,,0,725679262,,,,,,,,sstp,timeout on SSTP HTTP handshake
