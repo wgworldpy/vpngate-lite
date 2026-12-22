@@ -1,9 +1,7 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,home,21,315502197,,,,3398,74.14.22.225,Bell Canada,Toronto,speed,PPP TCP connect timeout
-vpn421416087.opengw.net,995,CA,Canada,True,home,37,7719744850,1.32,,ipv4.download.thinkbroadband.com,2478,70.79.246.53,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,52,4865154740,1.79,,ipv4.download.thinkbroadband.com,2086,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn311746592.opengw.net,1288,US,United States,True,,5,213818197,0.16,0.5,ipv4.download.thinkbroadband.com,6230,,,,info,Extra data: line 1 column 231 (char 230)
-vpn445617380.opengw.net,1841,US,United States,True,home,1,264283828,2.29,17.93,ipv4.download.thinkbroadband.com,1783,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn135305760.opengw.net,443,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn750532477.opengw.net,1254,US,United States,False,,0,153039828,,,,,,,,tcp,timed out
-vpn802410318.opengw.net,443,US,United States,False,,0,691217828,,,,,,,,sstp,timeout on SSTP HTTP handshake
+vpn290313208.opengw.net,1997,CA,Canada,True,home,22,315502197,1.51,,ipv4.download.thinkbroadband.com,2366,74.14.22.225,Bell Canada,Toronto,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn421416087.opengw.net,995,CA,Canada,True,home,38,7719744850,,,,1502,70.79.246.53,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn491348575.opengw.net,1697,CA,Canada,True,home,53,4865154740,1.78,,ipv4.download.thinkbroadband.com,1437,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn445617380.opengw.net,1841,US,United States,True,home,2,264283828,0.69,12.12,ipv4.download.thinkbroadband.com,1307,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn311746592.opengw.net,1288,US,United States,False,,0,213818197,,,,,,,,tcp,timed out
+vpn802410318.opengw.net,443,US,United States,False,,0,705193360,,,,,,,,sstp,timeout on SSTP HTTP handshake
