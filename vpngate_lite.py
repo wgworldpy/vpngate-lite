@@ -16,6 +16,7 @@ vpngate_lite.py — 抓取 VPN Gate 节点，本地完成 SSTP 检测 + 测速�
 """
 
 import argparse
+import hashlib
 import base64
 import csv
 import json
@@ -168,6 +169,65 @@ def parse_rows(text, include_official=False):
         out.append(r)
     return out
 
+
+
+ROLLING_LATEST = 'https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/pool/latest.json'
+ROLLING_RAW = 'https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/%s/pool/servers.json'
+
+def fetch_rolling_pool(proxy, timeout=60):
+    """第三方滚动池候选源(只读数据): 近12h实拨verified、排除RU。任何失败返回[]不影响主流程。"""
+    try:
+        def get(url):
+            req = Request(url, headers={'User-Agent': 'Mozilla/5.0 (vpngate-lite)'})
+            if proxy:
+                opener = build_opener(ProxyHandler({'http': proxy, 'https': proxy}))
+                return opener.open(req, timeout=timeout).read()
+            return urlopen(req, timeout=timeout).read()
+        latest = json.loads(get(ROLLING_LATEST).decode('utf-8'))
+        meta = (latest.get('files') or {}).get('pool/servers.json') or {}
+        raw = get(ROLLING_RAW % latest['data_commit'])
+        if len(raw) != meta.get('bytes') or hashlib.sha256(raw).hexdigest() != meta.get('sha256'):
+            log('[rolling] servers.json 哈希/大小不符, 跳过本源')
+            return []
+        servers = json.loads(raw.decode('utf-8')).get('servers') or []
+        cut = datetime.now(timezone.utc) - timedelta(hours=12)
+        rows = []
+        for s in servers:
+            vp = s.get('vpn_probe') or {}
+            if vp.get('status') != 'verified' or vp.get('protocol') != 'tcp':
+                continue
+            ls = vp.get('last_success_at')
+            if not ls:
+                continue
+            try:
+                t = datetime.fromisoformat(ls.replace('Z', '+00:00'))
+            except ValueError:
+                continue
+            if t < cut:
+                continue
+            code = (s.get('country_code') or '?').upper()
+            host = (s.get('hostname') or '').strip()
+            if code in EXCLUDE_COUNTRIES or not host or re.match(r'^public-vpn', host):
+                continue
+            targets = s.get('probe_targets') or []
+            if not targets or not targets[0].get('port'):
+                continue
+            entry = host if host.endswith('.opengw.net') else host + '.opengw.net'
+            rows.append({'host': entry, 'port': int(targets[0]['port']), 'code': code,
+                         'country': s.get('country_name') or code,
+                         'ping': int(s.get('ping_ms') or 9999), 'uptime_ms': 0})
+        seen, out = set(), []
+        for r in rows:
+            key = (r['host'].lower(), r['port'])
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(r)
+        log('[rolling] 滚动池 verified12 候选 %d 个 (池总量 %d)' % (len(out), len(servers)))
+        return out
+    except Exception as e:
+        log('[rolling] 拉取失败, 跳过本源: %s' % short_err(e))
+        return []
 
 # ---------------------------------------------------------------------------
 # 代理 socket / TLS
@@ -916,6 +976,7 @@ def main():
     ap.add_argument('--no-info', action='store_true', help='跳过出口 IP 查询 (更快)')
     ap.add_argument('--no-speed', action='store_true', help='跳过测速 (更快)')
     ap.add_argument('--no-up', action='store_true', help='跳过上传测速 (更快)')
+    ap.add_argument('--no-rolling', action='store_true', help='不接第三方滚动池候选源')
     args = ap.parse_args()
 
     state_path = os.path.join(args.out, 'state.json')
@@ -925,6 +986,12 @@ def main():
     text = fetch_api(args.proxy)
     rows = parse_rows(text, include_official=args.include_official)
     log('[parse] TCP 节点 %d 个' % len(rows))
+    if not args.no_rolling:
+        rolling = fetch_rolling_pool(args.proxy)
+        keys = {'%s:%d' % (r['host'].lower(), r['port']) for r in rows}
+        added = [r for r in rolling if '%s:%d' % (r['host'].lower(), r['port']) not in keys]
+        rows = rows + added
+        log('[rolling] 合并去重后新增 %d 个, 候选共 %d 个' % (len(added), len(rows)))
 
     if args.country:
         keep = {c.strip().upper() for c in args.country.split(',') if c.strip()}
