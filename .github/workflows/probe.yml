@@ -2,7 +2,7 @@ name: vpngate-lite probe
 
 on:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -25,8 +25,8 @@ jobs:
 
       - name: Probe VPN Gate nodes (SSTP handshake + speed)
         run: |
-          python vpngate_lite.py --out out --concurrency 6
-          python vpngate_lite.py --out out-us --concurrency 6 --country US,CA --max 60
+          python vpngate_lite.py --out out --concurrency 12
+          python vpngate_lite.py --out out-us --concurrency 12 --country US,CA --max 60
 
       - name: Commit results
         run: |
