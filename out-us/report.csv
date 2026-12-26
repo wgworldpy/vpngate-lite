@@ -1,18 +1,22 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,home,33,710932886,0.53,,ipv4.download.thinkbroadband.com,2321,74.14.22.225,Bell Canada,Toronto,speed,TLS read timeout
-vpn396939205.opengw.net,1797,CA,Canada,True,dc,12,1880961037,,19.13,,1142,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,home,112,7766395503,2.25,15.35,ipv4.download.thinkbroadband.com,2477,70.79.246.53,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,127,5339701503,1.65,,ipv4.download.thinkbroadband.com,2354,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn115726570.opengw.net,1583,US,United States,True,dc,40,81418968,1.39,8.36,ipv4.download.thinkbroadband.com,2144,216.189.136.50,West Central Telephone Assn,Menahga,speed,timeout waiting for SSTP data
-vpn199996561.opengw.net,1417,US,United States,True,home,10,81418968,,7.82,,1332,192.184.239.25,Sonic Telecom LLC,Oakland,speed,timeout waiting for SSTP data
-vpn321483021.opengw.net,1858,US,United States,True,home,19,0,1.9,6.9,ipv4.download.thinkbroadband.com,1750,135.135.212.212,TDS TELECOM,Wausau,speed,timeout waiting for SSTP data
-vpn514077236.opengw.net,1887,US,United States,True,dc,26,0,1.87,,ipv4.download.thinkbroadband.com,1826,174.181.94.226,"Comcast Cable Communications, LLC",Greensburg,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn591337875.opengw.net,1556,US,United States,True,home,54,0,,,,1853,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
-vpn691589710.opengw.net,1862,US,United States,True,dc,49,82767234,1.69,4.05,ipv4.download.thinkbroadband.com,1819,172.115.239.180,Charter Communications,Garden Grove,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn820407497.opengw.net,1258,US,United States,True,home,54,1000,0.62,1.9,ipv4.download.thinkbroadband.com,2009,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
-vpn862489432.opengw.net,1986,US,United States,True,home,14,0,,4.16,,2079,73.92.11.182,Comcast Cable Communications,Hayward,speed,EOF during TLS handshake
-vpn932993769.opengw.net,1785,US,United States,True,home,3,0,1.92,12.4,ipv4.download.thinkbroadband.com,2239,47.150.222.73,Frontier Communications Solutions,Huntington Beach,speed,timeout waiting for SSTP data
-vpn988046136.opengw.net,1575,US,United States,True,dc,50,0,2.14,14.32,ipv4.download.thinkbroadband.com,1750,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,timeout waiting for SSTP data
+vpn290313208.opengw.net,1997,CA,Canada,True,home,34,710932886,1.54,,ipv4.download.thinkbroadband.com,1533,74.14.22.225,Bell Canada,Toronto,speed,timeout waiting for SSTP data
+vpn396939205.opengw.net,1797,CA,Canada,True,dc,13,1880961037,,12.16,,1172,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,113,7766395503,1.81,,ipv4.download.thinkbroadband.com,1803,70.79.246.53,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,128,5339701503,2.07,,ipv4.download.thinkbroadband.com,1781,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn802679548.opengw.net,1999,CA,Canada,True,home,1,0,0.23,,ipv4.download.thinkbroadband.com,2640,209.161.204.130,"TekSavvy Solutions, Inc.",Montreal,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn115726570.opengw.net,1583,US,United States,True,dc,41,81418968,0.88,5.17,ipv4.download.thinkbroadband.com,1869,216.189.136.50,West Central Telephone Assn,Menahga,speed,timeout waiting for SSTP data
+vpn150035752.opengw.net,1838,US,United States,True,home,1,0,,5.64,,2083,70.189.147.129,Cox Communications Inc.,Las Vegas,speed,timeout waiting for SSTP data
+vpn199996561.opengw.net,1417,US,United States,True,home,11,81418968,,13.61,,1254,192.184.239.25,Sonic Telecom LLC,Oakland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn321483021.opengw.net,1858,US,United States,True,home,20,0,1.98,7.31,ipv4.download.thinkbroadband.com,2522,135.135.212.212,TDS TELECOM,Wausau,speed,timeout waiting for SSTP data
+vpn445617380.opengw.net,1841,US,United States,True,home,1,101771353,1.86,11.11,ipv4.download.thinkbroadband.com,1976,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn514077236.opengw.net,1887,US,United States,True,dc,27,0,1.87,,ipv4.download.thinkbroadband.com,1757,174.181.94.226,"Comcast Cable Communications, LLC",Greensburg,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn591337875.opengw.net,1556,US,United States,True,home,55,0,,,,1974,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
+vpn691589710.opengw.net,1862,US,United States,True,dc,50,82767234,1.76,3.21,ipv4.download.thinkbroadband.com,1388,172.115.239.180,Charter Communications,Garden Grove,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,55,1000,0.51,0.84,ipv4.download.thinkbroadband.com,1791,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn862489432.opengw.net,1986,US,United States,True,,15,0,,,,1598,,,,info,Extra data: line 1 column 257 (char 256)
+vpn932993769.opengw.net,1785,US,United States,True,home,4,0,2.07,11.71,ipv4.download.thinkbroadband.com,1955,47.150.222.73,Frontier Communications Solutions,Huntington Beach,speed,timeout waiting for SSTP data
+vpn988046136.opengw.net,1575,US,United States,True,dc,51,0,,,,1277,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,timeout waiting for SSTP data
 vpn435819101.opengw.net,1845,US,United States,False,,0,0,,,,,,,,tcp,timed out
 vpn567739921.opengw.net,1246,US,United States,False,,0,0,,,,,,,,tcp,timed out
 vpn650277260.opengw.net,1380,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn842598450.opengw.net,1601,US,United States,False,,0,0,,,,,,,,tcp,timed out
