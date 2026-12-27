@@ -1,19 +1,17 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn290313208.opengw.net,1997,CA,Canada,True,,66,739969283,,,,6084,,,,info,timeout waiting for SSTP data
-vpn396939205.opengw.net,1797,CA,Canada,True,dc,45,1880961037,,13.0,,1791,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,,145,7766395503,0.59,,ipv4.download.thinkbroadband.com,4050,,,,info,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,160,5339701503,1.43,5.36,ipv4.download.thinkbroadband.com,2145,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn199996561.opengw.net,1417,US,United States,True,home,43,146019654,2.66,,ipv4.download.thinkbroadband.com,1203,192.184.239.25,Sonic Telecom LLC,Oakland,speed,timeout waiting for SSTP data
-vpn398413002.opengw.net,1730,US,United States,True,dc,11,77041374,2.18,,ipv4.download.thinkbroadband.com,1906,24.35.93.219,Wave Broadband,Seattle,speed,only 4674 bytes
-vpn420445663.opengw.net,1570,US,United States,True,home,22,0,2.12,7.0,ipv4.download.thinkbroadband.com,1786,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
-vpn445617380.opengw.net,1841,US,United States,True,home,29,158459374,2.25,,ipv4.download.thinkbroadband.com,2041,47.149.127.50,Frontier Communications Solutions,Redlands,speed,only 4682 bytes
-vpn591337875.opengw.net,1556,US,United States,True,home,87,0,,,,2650,66.8.236.243,Charter Communications Inc,Honolulu,speed,only 4674 bytes
-vpn691589710.opengw.net,1862,US,United States,True,dc,82,0,1.79,,ipv4.download.thinkbroadband.com,2297,172.115.239.180,Charter Communications,Garden Grove,speed,only 4693 bytes
-vpn718892088.opengw.net,1590,US,United States,True,,14,134093311,2.28,,ipv4.download.thinkbroadband.com,2442,,,,info,PPP TCP connect timeout
-vpn742762483.opengw.net,1871,US,United States,True,,28,228786654,,,,2489,,,,info,Extra data: line 1 column 228 (char 227)
-vpn793900501.opengw.net,1387,US,United States,True,home,26,0,2.25,8.51,ipv4.download.thinkbroadband.com,1894,46.110.67.14,Metronet,Batavia,speed,timeout waiting for SSTP data
-vpn801494251.opengw.net,1929,US,United States,True,dc,19,0,1.7,,ipv4.download.thinkbroadband.com,2455,47.188.79.92,Verizon Business,Lewisville,speed,PPP TCP connect timeout
-vpn820407497.opengw.net,1258,US,United States,True,home,87,1000,0.8,0.81,ipv4.download.thinkbroadband.com,2577,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn988046136.opengw.net,1575,US,United States,True,dc,83,0,2.48,,ipv4.download.thinkbroadband.com,1748,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,only 4684 bytes
-vpn802679548.opengw.net,1999,CA,Canada,False,,0,31874367,,,,,,,,tcp,timed out
-vpn293722787.opengw.net,1918,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn290313208.opengw.net,1997,CA,Canada,True,home,67,739969283,1.7,,ipv4.download.thinkbroadband.com,2374,74.14.22.225,Bell Canada,Toronto,speed,only 4679 bytes
+vpn396939205.opengw.net,1797,CA,Canada,True,dc,46,1880961037,1.37,6.87,ipv4.download.thinkbroadband.com,2284,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,146,7766395503,,,,2359,70.79.246.53,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn491348575.opengw.net,1697,CA,Canada,True,home,161,5339701503,0.45,,ipv4.download.thinkbroadband.com,2359,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn199996561.opengw.net,1417,US,United States,True,home,44,146019654,,,,2171,192.184.239.25,Sonic Telecom LLC,Oakland,speed,timeout waiting for SSTP data
+vpn398413002.opengw.net,1730,US,United States,True,dc,12,77041374,1.04,,ipv4.download.thinkbroadband.com,2299,24.35.93.219,Wave Broadband,Seattle,speed,only 4679 bytes
+vpn420445663.opengw.net,1570,US,United States,True,home,23,0,2.69,9.97,ipv4.download.thinkbroadband.com,1607,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
+vpn445617380.opengw.net,1841,US,United States,True,home,30,158459374,2.04,,ipv4.download.thinkbroadband.com,1411,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn591337875.opengw.net,1556,US,United States,True,home,88,0,1.22,,ipv4.download.thinkbroadband.com,2718,66.8.236.243,Charter Communications Inc,Honolulu,speed,only 4681 bytes
+vpn718892088.opengw.net,1590,US,United States,True,,15,134093311,,,,1939,,,,info,PPP TCP connect timeout
+vpn742762483.opengw.net,1871,US,United States,True,,29,228786654,,,,3960,,,,info,timeout waiting for SSTP data
+vpn793900501.opengw.net,1387,US,United States,True,home,27,0,2.37,10.07,ipv4.download.thinkbroadband.com,1474,46.110.67.14,Metronet,Batavia,speed,timeout waiting for SSTP data
+vpn801494251.opengw.net,1929,US,United States,True,dc,20,0,,,,1947,47.188.79.92,Verizon Business,Lewisville,speed,only 4685 bytes
+vpn820407497.opengw.net,1258,US,United States,True,home,88,1000,1.45,2.72,ipv4.download.thinkbroadband.com,2247,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn988046136.opengw.net,1575,US,United States,True,dc,84,0,1.84,,ipv4.download.thinkbroadband.com,2243,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,only 4684 bytes
+vpn691589710.opengw.net,1862,US,United States,False,,0,0,,,,,,,,tcp,timed out
