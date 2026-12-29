@@ -26,7 +26,7 @@ jobs:
       - name: Probe VPN Gate nodes (SSTP handshake + speed)
         run: |
           python vpngate_lite.py --out out --concurrency 12
-          python vpngate_lite.py --out out-us --concurrency 12 --country US,CA --max 60
+          python vpngate_lite.py --out out-us --concurrency 12 --country US,CA --max 200
 
       - name: Commit results
         run: |
