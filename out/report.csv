@@ -1,599 +1,583 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn934453056.opengw.net,1756,AR,Argentina,True,home,5,0,0.83,2.6,ipv4.download.thinkbroadband.com,3694,190.247.88.5,Telecom Argentina S.A,Don Torcuato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn409309789.opengw.net,1893,AU,Australia,True,home,20,0,0.46,,ipv4.download.thinkbroadband.com,3243,120.154.25.87,Telstra Internet,Sydney,speed,timeout waiting for SSTP data
-vpn817194643.opengw.net,1487,AU,Australia,True,home,170,0,0.66,,ipv4.download.thinkbroadband.com,3537,167.179.191.247,Aussie Broadband,Brisbane,speed,only 4698 bytes
-vpn396939205.opengw.net,1797,CA,Canada,True,dc,117,1880961037,1.26,8.13,ipv4.download.thinkbroadband.com,2250,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,home,248,7772646313,,,,2185,70.79.246.53,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,244,5603950670,1.54,,ipv4.download.thinkbroadband.com,2140,184.68.30.115,Shaw Communications,Vancouver,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn862822760.opengw.net,1726,CA,Canada,True,home,47,0,3.0,11.6,ipv4.download.thinkbroadband.com,2231,142.126.207.243,Bell Canada,Orléans,speed,timeout waiting for SSTP data
-vpn622314572.opengw.net,1754,CO,Colombia,True,home,4,0,1.37,3.23,ipv4.download.thinkbroadband.com,2562,186.154.3.42,ETB - Colombia,Bogotá,speed,[SSL] record layer failure (_ssl.c:2592)
-snmarron.opengw.net,992,FR,France,True,dc,114,2323895197,1.8,3.02,ipv4.download.thinkbroadband.com,2957,45.152.19.83,Adista SAS,Paris,speed,timeout waiting for SSTP data
-vpn377933331.opengw.net,1235,FR,France,True,home,142,0,2.01,1.58,ipv4.download.thinkbroadband.com,3306,82.232.16.94,Proxad / Free SAS,La Madeleine,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn546413545.opengw.net,1789,FR,France,True,dc,32,0,2.38,4.13,ipv4.download.thinkbroadband.com,2820,88.187.43.71,Proxad / Free SAS,Châtillon,speed,timeout waiting for SSTP data
-vpn853315731.opengw.net,1718,FR,France,True,home,9,0,1.18,3.11,ipv4.download.thinkbroadband.com,2787,86.206.138.121,France Telecom,Toulouse,speed,timeout waiting for SSTP data
-vpn237167023.opengw.net,1731,GB,United Kingdom,True,home,63,0,1.32,1.62,ipv4.download.thinkbroadband.com,2818,86.149.25.118,BT Public Internet Service,Rugby,speed,timeout waiting for SSTP data
-vpn714526585.opengw.net,1406,GB,United Kingdom,True,home,8,1000,2.24,3.9,ipv4.download.thinkbroadband.com,2739,84.68.240.192,Vodafone Limited,Glasgow,speed,timeout waiting for SSTP data
-diamondgnd.opengw.net,443,GD,Grenada,True,dc,2,2927442313,1.08,,ipv4.download.thinkbroadband.com,2304,74.122.88.200,Columbus Communications Grenada Ltd.,Grenville,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn642353587.opengw.net,1855,HU,Hungary,True,,32,0,1.62,3.0,ipv4.download.thinkbroadband.com,3002,,,,info,PPP TCP connect timeout
-vpn161468644.opengw.net,1407,ID,Indonesia,True,home,9,173725286,,1.63,,3776,118.137.98.228,Linknet-Fastnet ASN,North Jakarta,speed,timeout waiting for SSTP data
-vpn680632222.opengw.net,1531,ID,Indonesia,True,home,46,0,,,,3805,118.137.235.16,Linknet-Fastnet ASN,Tangerang,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn359610091.opengw.net,995,IN,India,True,dc,14,0,,1.95,,4070,103.172.220.133,Wide Netcom India,Prayagraj,speed,timeout waiting for SSTP data
-vpn398736484.opengw.net,1723,IT,Italy,True,dc,260,351404510,1.09,,ipv4.download.thinkbroadband.com,2492,45.89.183.66,Retelit Digital Services S.p.A.,Carrara,speed,[SSL] record layer failure (_ssl.c:2592)
-2i6.opengw.net,443,JP,Japan,True,dc,203,673964793,0.84,,ipv4.download.thinkbroadband.com,3114,103.152.178.63,Ayao Takata,Tottori Shi,speed,timeout waiting for SSTP data
-laud.opengw.net,443,JP,Japan,True,dc,263,5501911461,,,,2721,187.15.134.156,GSL Networks Pty LTD,Tokyo,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn104320118.opengw.net,1453,JP,Japan,True,dc,44,0,0.93,,ipv4.download.thinkbroadband.com,2969,219.54.189.18,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn104717671.opengw.net,1419,JP,Japan,True,dc,125,1697341660,0.86,3.23,ipv4.download.thinkbroadband.com,2892,36.13.6.150,Kddi Corporation,Asaka,speed,timeout waiting for SSTP data
-vpn106236784.opengw.net,1475,JP,Japan,True,home,22,970465924,,2.41,,3178,203.76.85.171,Kurashiki Cable TV,Kurashiki,speed,timeout waiting for SSTP data
-vpn108030929.opengw.net,1940,JP,Japan,True,dc,34,897099660,0.84,2.98,ipv4.download.thinkbroadband.com,2960,118.156.222.242,Kddi Corporation,Adachi,speed,timeout waiting for SSTP data
-vpn110472687.opengw.net,1418,JP,Japan,True,dc,11,0,0.74,,ipv4.download.thinkbroadband.com,2559,36.12.228.153,Kddi Corporation,Tagara,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn110639311.opengw.net,1764,JP,Japan,True,dc,173,2898976461,,2.97,,3018,106.153.16.152,Kddi Corporation,Kanazawa,speed,timeout waiting for SSTP data
-vpn127203103.opengw.net,1621,JP,Japan,True,home,25,0,0.89,3.2,ipv4.download.thinkbroadband.com,2989,121.81.60.205,OPTAGE Inc.,Mattaomiya,speed,timeout waiting for SSTP data
-vpn138801186.opengw.net,1671,JP,Japan,True,dc,54,0,,3.19,,2993,59.143.36.99,DION (KDDI CORPORATION),Chiyoda City,speed,timeout waiting for SSTP data
-vpn146183221.opengw.net,1968,JP,Japan,True,home,17,572124670,0.82,,ipv4.download.thinkbroadband.com,2782,124.212.251.101,DION (KDDI CORPORATION),Kitaku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn147580804.opengw.net,1234,JP,Japan,True,home,160,1079078987,0.89,3.08,ipv4.download.thinkbroadband.com,3013,60.99.101.110,SoftBank Corp.,Minato-ku,speed,[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1018)
-vpn152857105.opengw.net,1924,JP,Japan,True,dc,76,1488794510,,3.35,,2945,222.6.221.181,Kddi Corporation,Noda,speed,timeout waiting for SSTP data
-vpn156555613.opengw.net,1386,JP,Japan,True,dc,50,0,0.84,3.13,ipv4.download.thinkbroadband.com,3164,106.156.229.156,Kddi Corporation,Kiryū,speed,timeout waiting for SSTP data
-vpn156725420.opengw.net,1362,JP,Japan,True,dc,2,0,,,,3006,60.104.109.86,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn167421173.opengw.net,1771,JP,Japan,True,dc,9,239791197,0.94,3.35,ipv4.download.thinkbroadband.com,2881,122.16.186.38,NTT Communications Corporation,Chiba,speed,timeout waiting for SSTP data
-vpn170126745.opengw.net,1452,JP,Japan,True,home,47,416457313,0.88,2.05,ipv4.download.thinkbroadband.com,2458,218.228.233.73,OPTAGE Inc.,Kyoto,speed,timeout waiting for SSTP data
-vpn176867213.opengw.net,1334,JP,Japan,True,dc,70,601423811,0.52,1.11,ipv4.download.thinkbroadband.com,3157,101.111.238.162,its communications Inc.,Saginuma,speed,timeout waiting for SSTP data
-vpn176878445.opengw.net,1393,JP,Japan,True,dc,52,206917461,0.87,,ipv4.download.thinkbroadband.com,3311,60.71.4.56,SoftBank Corp.,Oyama,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn182621256.opengw.net,1517,JP,Japan,True,home,7,321209197,0.89,3.24,ipv4.download.thinkbroadband.com,2919,131.213.90.186,Sony Network Communications Inc.,Funabashi,speed,timeout waiting for SSTP data
-vpn196889402.opengw.net,1896,JP,Japan,True,dc,72,448123267,0.87,2.64,ipv4.download.thinkbroadband.com,3119,180.16.35.7,NTT Communications Corporation,Fukuoka,speed,timeout waiting for SSTP data
-vpn213335463.opengw.net,1601,JP,Japan,True,dc,159,324441626,0.87,2.15,ipv4.download.thinkbroadband.com,2906,111.111.20.245,Kddi Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn219429935.opengw.net,1640,JP,Japan,True,home,17,216153660,0.9,3.15,ipv4.download.thinkbroadband.com,3323,180.198.201.15,"Chubu Telecommunications Company, Inc.",Nagoya,speed,timeout waiting for SSTP data
-vpn221983504.opengw.net,1299,JP,Japan,True,dc,60,125499461,0.65,2.33,ipv4.download.thinkbroadband.com,3021,125.29.103.65,DION (KDDI CORPORATION),Hyakuninchō,speed,only 4687 bytes
-vpn223447734.opengw.net,1655,JP,Japan,True,home,54,0,0.56,2.97,ipv4.download.thinkbroadband.com,3871,60.110.57.205,SoftBank Corp.,Kōnan,speed,timeout waiting for SSTP data
-vpn225306834.opengw.net,1935,JP,Japan,True,home,16,0,0.47,1.98,ipv4.download.thinkbroadband.com,2984,119.230.255.73,OPTAGE Inc.,Torimichō,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn240054995.opengw.net,1746,JP,Japan,True,home,14,0,0.82,2.68,ipv4.download.thinkbroadband.com,2967,182.164.250.70,OPTAGE Inc.,Sakai,speed,timeout waiting for SSTP data
-vpn240954549.opengw.net,1273,JP,Japan,True,dc,67,1073231609,0.93,,ipv4.download.thinkbroadband.com,2976,221.34.8.163,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn254588575.opengw.net,1856,JP,Japan,True,dc,246,7732493987,0.86,3.27,ipv4.download.thinkbroadband.com,2898,159.28.242.14,Sony Network Communications Inc,Arakawa,speed,timeout waiting for SSTP data
-vpn254625614.opengw.net,1728,JP,Japan,True,home,19,252272313,0.92,3.19,ipv4.download.thinkbroadband.com,2937,118.106.215.226,"Chubu Telecommunications Company, Inc.",Toyohashi,speed,timeout waiting for SSTP data
-vpn256949185.opengw.net,1282,JP,Japan,True,home,63,0,0.49,2.9,ipv4.download.thinkbroadband.com,3055,133.155.30.179,"ITEC Hankyu Hanshin Co., Ltd.",Sakuragawa,speed,timeout waiting for SSTP data
-vpn258242456.opengw.net,1659,JP,Japan,True,dc,211,4055596507,0.35,2.76,ipv4.download.thinkbroadband.com,3204,113.154.38.15,DION (KDDI CORPORATION),Kameido,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn258563631.opengw.net,1423,JP,Japan,True,home,29,0,0.76,2.95,ipv4.download.thinkbroadband.com,3011,153.232.32.101,NTT Communications Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn259839631.opengw.net,1624,JP,Japan,True,dc,31,216153660,0.91,3.34,ipv4.download.thinkbroadband.com,2938,147.192.116.48,Sony Network Communications Inc,Moriya,speed,timeout waiting for SSTP data
-vpn262026207.opengw.net,1673,JP,Japan,True,home,2,0,0.88,3.09,ipv4.download.thinkbroadband.com,3150,126.24.191.55,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn284288740.opengw.net,1340,JP,Japan,True,home,46,0,0.91,,ipv4.download.thinkbroadband.com,2946,118.104.237.87,"Chubu Telecommunications Company, Inc.",Nagoya,speed,timeout waiting for SSTP data
-vpn284945165.opengw.net,1676,JP,Japan,True,dc,28,1596702307,0.65,3.19,ipv4.download.thinkbroadband.com,3014,211.14.226.154,KATCH Network Inc.,Kariya,speed,timeout waiting for SSTP data
-vpn285486729.opengw.net,1291,JP,Japan,True,dc,67,103537267,0.61,3.16,ipv4.download.thinkbroadband.com,3381,116.82.239.43,Sony Network Communications Inc,Nagoya,speed,timeout waiting for SSTP data
-vpn291007099.opengw.net,1522,JP,Japan,True,home,16,0,0.85,2.92,ipv4.download.thinkbroadband.com,2535,126.62.77.28,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn297437138.opengw.net,1648,JP,Japan,True,dc,3,175231313,0.87,3.29,ipv4.download.thinkbroadband.com,2924,106.165.34.211,Kddi Corporation,Koga,speed,timeout waiting for SSTP data
-vpn304914558.opengw.net,1366,JP,Japan,True,home,37,0,0.92,2.94,ipv4.download.thinkbroadband.com,5524,118.110.46.104,BIGLOBE Inc.,Osaka,speed,timeout waiting for SSTP data
-vpn306037816.opengw.net,1724,JP,Japan,True,dc,232,1529113670,0.62,2.98,ipv4.download.thinkbroadband.com,2851,59.142.40.235,DION (KDDI CORPORATION),Osaka,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn307414701.opengw.net,1481,JP,Japan,True,dc,11,0,0.85,3.4,ipv4.download.thinkbroadband.com,2911,59.138.72.186,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
-vpn308777803.opengw.net,1247,JP,Japan,True,,11,0,,3.35,,6214,,,,info,PPP TCP connect timeout
-vpn311200465.opengw.net,1387,JP,Japan,True,dc,22,0,0.85,3.38,ipv4.download.thinkbroadband.com,2906,59.138.1.219,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
-vpn311904526.opengw.net,1377,JP,Japan,True,dc,199,2036911924,0.89,3.1,ipv4.download.thinkbroadband.com,3014,60.122.72.195,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn313136357.opengw.net,1253,JP,Japan,True,dc,12,1879188670,0.73,2.43,ipv4.download.thinkbroadband.com,3534,118.156.137.250,Kddi Corporation,Kanamechō,speed,only 4693 bytes
-vpn318278401.opengw.net,1294,JP,Japan,True,dc,37,0,0.91,3.12,ipv4.download.thinkbroadband.com,2969,60.91.128.15,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn319917391.opengw.net,1646,JP,Japan,True,home,68,1686818924,0.81,3.27,ipv4.download.thinkbroadband.com,2917,121.107.15.233,Kddi Corporation,Narashino Shi,speed,timeout waiting for SSTP data
-vpn327481064.opengw.net,1230,JP,Japan,True,dc,57,125499461,0.93,,ipv4.download.thinkbroadband.com,2957,60.95.76.42,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn329987705.opengw.net,1483,JP,Japan,True,dc,35,1517728660,0.83,1.5,ipv4.download.thinkbroadband.com,2949,120.74.54.109,Sony Network Communications Inc,Kyoto,speed,timeout waiting for SSTP data
-vpn334775606.opengw.net,1215,JP,Japan,True,dc,141,1332291838,0.63,3.21,ipv4.download.thinkbroadband.com,3091,60.132.252.39,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn337946909.opengw.net,1282,JP,Japan,True,dc,191,0,0.26,2.41,ipv4.download.thinkbroadband.com,3449,60.132.214.64,SoftBank Corp.,Minato-ku,speed,TLS read timeout
-vpn342403714.opengw.net,1992,JP,Japan,True,home,5,216153660,0.91,3.24,ipv4.download.thinkbroadband.com,2937,119.150.56.180,"ASAHI Net, Inc.",Kawaguchi,speed,timeout waiting for SSTP data
-vpn345560266.opengw.net,1440,JP,Japan,True,dc,242,0,0.92,,ipv4.download.thinkbroadband.com,4724,221.49.38.126,SoftBank Corp.,Minato,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
-vpn349283646.opengw.net,1800,JP,Japan,True,home,73,93515764,0.69,3.28,ipv4.download.thinkbroadband.com,2969,180.198.220.50,"Chubu Telecommunications Company, Inc.",Gifu,speed,timeout waiting for SSTP data
-vpn349489107.opengw.net,1826,JP,Japan,True,home,58,81418968,0.88,3.12,ipv4.download.thinkbroadband.com,2588,126.75.155.146,SoftBank Corp.,Minato,speed,PPP TCP connect timeout
-vpn350871054.opengw.net,1592,JP,Japan,True,home,15,123538283,0.93,,ipv4.download.thinkbroadband.com,3129,126.141.19.65,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn352310698.opengw.net,1755,JP,Japan,True,dc,33,0,,3.32,,2912,106.176.25.38,Kddi Corporation,Higashiikebukuro,speed,timeout waiting for SSTP data
-vpn355703068.opengw.net,1752,JP,Japan,True,dc,140,321209197,0.93,3.1,ipv4.download.thinkbroadband.com,3317,60.86.178.76,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn356607128.opengw.net,1617,JP,Japan,True,dc,177,1202490313,0.91,3.22,ipv4.download.thinkbroadband.com,2955,180.198.151.58,"Chubu Telecommunications Company, Inc.",Kakamigahara,speed,timeout waiting for SSTP data
-vpn365690426.opengw.net,1729,JP,Japan,True,home,38,0,0.76,,ipv4.download.thinkbroadband.com,2928,180.53.69.80,NTT Communications Corporation,Bukkōchō,speed,timeout waiting for SSTP data
-vpn366404208.opengw.net,1921,JP,Japan,True,dc,38,175231313,0.91,3.37,ipv4.download.thinkbroadband.com,2873,159.28.192.37,Sony Network Communications Inc,Takasaki,speed,timeout waiting for SSTP data
-vpn373113722.opengw.net,1412,JP,Japan,True,dc,3,0,0.7,3.38,ipv4.download.thinkbroadband.com,2944,43.233.105.3,ARTERIA Networks Corporation,Ichikawa,speed,timeout waiting for SSTP data
-vpn374031107.opengw.net,1896,JP,Japan,True,home,1,0,0.87,3.23,ipv4.download.thinkbroadband.com,2948,111.217.174.43,Sony Network Communications Inc,Sakai,speed,timeout waiting for SSTP data
-vpn376743751.opengw.net,1555,JP,Japan,True,dc,13,0,0.89,2.31,ipv4.download.thinkbroadband.com,3293,119.230.197.249,OPTAGE Inc.,Neyagawa,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn379611862.opengw.net,1357,JP,Japan,True,home,19,801386267,0.87,3.02,ipv4.download.thinkbroadband.com,2942,153.203.73.29,NTT Communications Corporation,Osaka,speed,only 4686 bytes
-vpn385114327.opengw.net,1797,JP,Japan,True,dc,228,1574714924,0.89,3.38,ipv4.download.thinkbroadband.com,2885,121.3.173.85,Sony Network Communications Inc.,Ebara,speed,timeout waiting for SSTP data
-vpn389621244.opengw.net,1338,JP,Japan,True,dc,149,514747234,0.7,3.22,ipv4.download.thinkbroadband.com,3046,124.219.147.24,Sony Network Communications Inc.,Edogawa,speed,timeout waiting for SSTP data
-vpn390088297.opengw.net,995,JP,Japan,True,home,213,874774313,,,,2945,114.163.101.144,NTT Communications Corporation,Machida,speed,only 4688 bytes
-vpn393802235.opengw.net,1908,JP,Japan,True,home,1,0,0.9,3.2,ipv4.download.thinkbroadband.com,2943,14.132.31.103,"Chubu Telecommunications Company, Inc.",Komaki,speed,only 4685 bytes
-vpn393849744.opengw.net,1903,JP,Japan,True,dc,220,3635768350,0.56,2.99,ipv4.download.thinkbroadband.com,3072,60.108.221.44,SoftBank Corp.,Minato-ku,speed,TLS read timeout
-vpn394007501.opengw.net,1903,JP,Japan,True,dc,80,796227286,0.43,1.28,ipv4.download.thinkbroadband.com,3283,106.168.67.207,Kddi Corporation,Yokohama,speed,timeout waiting for SSTP data
-vpn397250750.opengw.net,1460,JP,Japan,True,home,150,1513062367,0.7,1.42,ipv4.download.thinkbroadband.com,3105,150.249.55.99,Sony Network Communications Inc.,Abiko,speed,timeout waiting for SSTP data
-vpn400267652.opengw.net,1283,JP,Japan,True,dc,2,0,,,,2990,60.127.31.208,SoftBank Corp.,Niigata,speed,timeout waiting for SSTP data
-vpn413896691.opengw.net,1472,JP,Japan,True,dc,5,4030161197,0.75,3.31,ipv4.download.thinkbroadband.com,2932,59.129.41.98,Kddi Corporation,Tama,speed,timeout waiting for SSTP data
-vpn416390555.opengw.net,1204,JP,Japan,True,home,47,0,0.62,3.12,ipv4.download.thinkbroadband.com,3138,221.103.122.118,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn418693954.opengw.net,1983,JP,Japan,True,home,18,0,0.7,3.45,ipv4.download.thinkbroadband.com,3143,113.36.110.42,ARTERIA Networks Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn433650989.opengw.net,1903,JP,Japan,True,dc,160,1240098461,0.66,,ipv4.download.thinkbroadband.com,2968,114.19.166.236,DION (KDDI CORPORATION),Kurosunadai,speed,only 4688 bytes
-vpn440551613.opengw.net,1591,JP,Japan,True,home,176,0,0.62,3.04,ipv4.download.thinkbroadband.com,3023,126.21.9.136,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn449287030.opengw.net,995,JP,Japan,True,home,190,531805510,0.43,,ipv4.download.thinkbroadband.com,2964,114.163.101.144,NTT Communications Corporation,Machida,speed,only 4692 bytes
-vpn449972528.opengw.net,1917,JP,Japan,True,dc,68,109977843,,,,3156,60.71.44.227,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn462278742.opengw.net,1465,JP,Japan,True,dc,250,3203859267,0.42,2.61,ipv4.download.thinkbroadband.com,2996,115.37.56.228,"Chubu Telecommunications Company, Inc.",Nisshin,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn463711899.opengw.net,1551,JP,Japan,True,dc,15,0,0.87,3.11,ipv4.download.thinkbroadband.com,2927,223.132.252.176,So-net Entertainment Corporation,Nakano City,speed,timeout waiting for SSTP data
-vpn464496826.opengw.net,1671,JP,Japan,True,home,74,77041374,0.87,3.06,ipv4.download.thinkbroadband.com,3003,126.108.192.48,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn468416634.opengw.net,1667,JP,Japan,True,home,37,0,0.71,3.42,ipv4.download.thinkbroadband.com,2901,125.197.96.63,BIGLOBE Inc.,Tōyō,speed,timeout waiting for SSTP data
-vpn468833361.opengw.net,1259,JP,Japan,True,dc,3,252272313,0.85,,ipv4.download.thinkbroadband.com,2969,60.108.251.162,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn470489867.opengw.net,1490,JP,Japan,True,dc,30,117217609,0.88,2.68,ipv4.download.thinkbroadband.com,2953,149.54.201.110,"ITEC HANKYU HANSHIN CO., LTD.",Itami,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn475680815.opengw.net,1376,JP,Japan,True,dc,73,3121760811,0.86,2.82,ipv4.download.thinkbroadband.com,3065,126.34.160.86,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn479162981.opengw.net,1744,JP,Japan,True,dc,47,0,0.59,3.02,ipv4.download.thinkbroadband.com,3075,180.4.89.81,NTT Communications Corporation,Suzuka,speed,timeout waiting for SSTP data
-vpn479407213.opengw.net,1367,JP,Japan,True,dc,39,0,0.86,3.2,ipv4.download.thinkbroadband.com,2449,36.13.158.166,Kddi Corporation,Ogura,speed,timeout waiting for SSTP data
-vpn481575539.opengw.net,1425,JP,Japan,True,home,20,1226966811,0.66,3.27,ipv4.download.thinkbroadband.com,2999,180.144.148.219,OPTAGE Inc.,Hirakata,speed,timeout waiting for SSTP data
-vpn482319525.opengw.net,1676,JP,Japan,True,dc,25,0,0.63,3.17,ipv4.download.thinkbroadband.com,3064,60.96.54.34,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
-vpn487722457.opengw.net,1778,JP,Japan,True,home,231,1004626197,0.92,,ipv4.download.thinkbroadband.com,2936,180.53.106.100,NTT Communications Corporation,Yokohama,speed,timeout waiting for SSTP data
-vpn495179031.opengw.net,1426,JP,Japan,True,dc,72,191395843,0.9,3.0,ipv4.download.thinkbroadband.com,3040,119.244.114.221,BIGLOBE Inc.,Fukuoka,speed,timeout waiting for SSTP data
-vpn500578298.opengw.net,1538,JP,Japan,True,dc,46,835956197,0.5,2.53,ipv4.download.thinkbroadband.com,3238,118.156.130.103,Kddi Corporation,Maenochō,speed,timeout waiting for SSTP data
-vpn511544335.opengw.net,1841,JP,Japan,True,home,62,726039267,0.64,2.4,ipv4.download.thinkbroadband.com,3064,180.145.119.77,OPTAGE Inc.,Neyagawa,speed,timeout waiting for SSTP data
-vpn514413293.opengw.net,1412,JP,Japan,True,home,104,531805510,0.91,3.44,ipv4.download.thinkbroadband.com,2912,110.67.129.31,Sony Network Communications Inc,Kokuryōchō,speed,timeout waiting for SSTP data
-vpn520620934.opengw.net,1278,JP,Japan,True,home,15,0,0.86,2.11,ipv4.download.thinkbroadband.com,2834,125.53.59.79,DION (KDDI CORPORATION),Adachi,speed,timeout waiting for SSTP data
-vpn527341570.opengw.net,1600,JP,Japan,True,dc,5,0,0.92,3.19,ipv4.download.thinkbroadband.com,2955,219.54.205.137,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn528064170.opengw.net,1955,JP,Japan,True,home,57,0,0.9,3.25,ipv4.download.thinkbroadband.com,2958,112.70.251.160,OPTAGE Inc.,Kyoto,speed,timeout waiting for SSTP data
-vpn528768743.opengw.net,1205,JP,Japan,True,dc,54,2209603461,0.88,2.99,ipv4.download.thinkbroadband.com,2502,112.68.252.129,OPTAGE Inc.,Hirakata,speed,timeout waiting for SSTP data
-vpn534120936.opengw.net,1998,JP,Japan,True,dc,1,252272313,,1.43,,2910,106.161.34.210,Kddi Corporation,Nerima City,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn544980346.opengw.net,1910,JP,Japan,True,dc,28,0,0.93,3.33,ipv4.download.thinkbroadband.com,2922,111.234.171.25,"ASAHI Net, Inc.",Funabashi,speed,timeout waiting for SSTP data
-vpn550739592.opengw.net,1554,JP,Japan,True,home,2,0,0.86,3.23,ipv4.download.thinkbroadband.com,2954,121.104.130.103,DION (KDDI CORPORATION),Odawara,speed,timeout waiting for SSTP data
-vpn550964176.opengw.net,995,JP,Japan,True,home,56,0,0.35,,ipv4.download.thinkbroadband.com,3493,125.14.179.248,JCOM Co,Asagayakita,speed,timeout waiting for SSTP data
-vpn553734099.opengw.net,1855,JP,Japan,True,dc,60,213972262,0.74,2.51,ipv4.download.thinkbroadband.com,3196,111.107.47.57,Kddi Corporation,Esu,speed,timeout waiting for SSTP data
-vpn555510505.opengw.net,1982,JP,Japan,True,dc,37,0,0.66,3.24,ipv4.download.thinkbroadband.com,2993,60.95.184.243,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
-vpn570604960.opengw.net,1868,JP,Japan,True,dc,240,2311642670,0.89,3.18,ipv4.download.thinkbroadband.com,3033,36.2.152.214,ARTERIA Networks Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn578671283.opengw.net,1833,JP,Japan,True,dc,18,175231313,0.84,3.1,ipv4.download.thinkbroadband.com,3535,27.89.23.138,Kddi Corporation,Ōtsu,speed,timeout waiting for SSTP data
-vpn579347997.opengw.net,1606,JP,Japan,True,dc,5,563933311,0.9,1.42,ipv4.download.thinkbroadband.com,2902,118.240.129.23,Sony Network Communications Inc,Tokyo,speed,timeout waiting for SSTP data
-vpn584377130.opengw.net,1822,JP,Japan,True,dc,35,2805759670,0.82,3.37,ipv4.download.thinkbroadband.com,3298,14.14.148.93,TTV,Tama,speed,timeout waiting for SSTP data
-vpn587729045.opengw.net,1871,JP,Japan,True,home,2,0,0.91,3.12,ipv4.download.thinkbroadband.com,2977,126.66.196.114,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn590952084.opengw.net,1241,JP,Japan,True,dc,21,139112660,0.85,3.37,ipv4.download.thinkbroadband.com,2873,27.92.196.60,Kddi Corporation,Fussa,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn591509589.opengw.net,1944,JP,Japan,True,dc,60,454563843,0.77,3.42,ipv4.download.thinkbroadband.com,3067,113.154.67.10,DION (KDDI CORPORATION),Ichikawa,speed,only 4686 bytes
-vpn592778118.opengw.net,1807,JP,Japan,True,dc,8,0,0.85,2.57,ipv4.download.thinkbroadband.com,2475,153.195.183.76,NTT Communications Corporation,Funabashi,speed,timeout waiting for SSTP data
-vpn595476537.opengw.net,1405,JP,Japan,True,home,57,13585425,0.91,3.26,ipv4.download.thinkbroadband.com,2898,118.106.229.134,"Chubu Telecommunications Company, Inc.",Kariya,speed,timeout waiting for SSTP data
-vpn603234016.opengw.net,1768,JP,Japan,True,dc,257,3709245654,0.84,2.75,ipv4.download.thinkbroadband.com,4824,220.109.55.183,NTT Communications Corporation,Sapporo,speed,timeout waiting for SSTP data
-vpn603860794.opengw.net,1704,JP,Japan,True,dc,2,0,0.89,,ipv4.download.thinkbroadband.com,2889,153.242.195.138,NTT Communications Corporation,Edogawa,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
-vpn604676767.opengw.net,1463,JP,Japan,True,home,1,0,0.93,3.3,ipv4.download.thinkbroadband.com,3117,180.53.88.29,NTT Communications Corporation,Fujisawa,speed,timeout waiting for SSTP data
-vpn608698995.opengw.net,995,JP,Japan,True,home,8,0,0.91,,ipv4.download.thinkbroadband.com,2981,219.28.199.191,SoftBank Corp.,Minato,speed,[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1018)
-vpn615046637.opengw.net,1341,JP,Japan,True,home,195,758737793,0.82,3.05,ipv4.download.thinkbroadband.com,2910,133.203.26.64,BIGLOBE Inc.,Nakano City,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn619352566.opengw.net,1498,JP,Japan,True,dc,116,175231313,0.9,3.35,ipv4.download.thinkbroadband.com,3001,39.111.1.5,Sony Network Communications Inc,Katsushika,speed,timeout waiting for SSTP data
-vpn621007110.opengw.net,1891,JP,Japan,True,home,22,239791197,0.89,3.22,ipv4.download.thinkbroadband.com,2982,60.135.113.200,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn630461743.opengw.net,1378,JP,Japan,True,dc,222,1378616374,0.88,3.19,ipv4.download.thinkbroadband.com,2959,223.133.135.144,Sony Network Communications Inc,Komaki,speed,timeout waiting for SSTP data
-vpn635273976.opengw.net,1677,JP,Japan,True,home,56,0,0.69,3.31,ipv4.download.thinkbroadband.com,2965,61.21.129.143,"JCOM Co., Ltd.",Edogawa City,speed,timeout waiting for SSTP data
-vpn660751848.opengw.net,995,JP,Japan,True,home,21,0,0.85,3.14,ipv4.download.thinkbroadband.com,3000,210.235.46.232,"IMIZU CABLE NETWORK CO., LTD.",Imizu Shi,speed,timeout waiting for SSTP data
-vpn661982.opengw.net,7551,JP,Japan,True,dc,253,0,0.86,3.16,ipv4.download.thinkbroadband.com,3181,14.10.120.193,Kddi Corporation,Amagasaki,speed,timeout waiting for SSTP data
-vpn662821307.opengw.net,1819,JP,Japan,True,dc,9,239791197,0.95,,ipv4.download.thinkbroadband.com,2408,126.221.221.240,SoftBank Corp.,Matsudo,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn664227637.opengw.net,1988,JP,Japan,True,dc,9,344586968,0.93,3.22,ipv4.download.thinkbroadband.com,5489,60.90.73.13,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn667739311.opengw.net,995,JP,Japan,True,home,54,470085461,0.42,,ipv4.download.thinkbroadband.com,3295,119.173.142.31,"JCOM Co., Ltd.",Nukui,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn671350283.opengw.net,1820,JP,Japan,True,home,212,0,0.95,3.38,ipv4.download.thinkbroadband.com,2920,153.166.63.67,NTT Communications Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn673622597.opengw.net,1592,JP,Japan,True,dc,76,308956670,0.9,,ipv4.download.thinkbroadband.com,2989,60.121.223.189,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn679329164.opengw.net,1768,JP,Japan,True,home,92,64601654,0.84,2.82,ipv4.download.thinkbroadband.com,3070,223.216.65.75,NTT Communications Corporation,Kumamoto,speed,timeout waiting for SSTP data
-vpn698111062.opengw.net,1727,JP,Japan,True,dc,4,933218313,0.9,3.12,ipv4.download.thinkbroadband.com,2993,60.153.240.76,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn699884073.opengw.net,1556,JP,Japan,True,home,159,874774313,0.75,3.21,ipv4.download.thinkbroadband.com,2994,60.103.48.50,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn702077810.opengw.net,1390,JP,Japan,True,dc,3,0,0.92,,ipv4.download.thinkbroadband.com,2946,218.112.80.95,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn711674780.opengw.net,1603,JP,Japan,True,dc,262,7772179197,0.73,2.68,ipv4.download.thinkbroadband.com,3069,124.32.30.64,ARTERIA Networks Corporation,Higashiosaka,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn711677985.opengw.net,1730,JP,Japan,True,dc,30,6684647924,0.9,3.14,ipv4.download.thinkbroadband.com,2991,60.126.0.2,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn716187063.opengw.net,1632,JP,Japan,True,dc,36,7772646313,0.92,3.42,ipv4.download.thinkbroadband.com,2913,133.114.90.172,Sony Network Communications Inc.,Minaminakano,speed,timeout waiting for SSTP data
-vpn721529125.opengw.net,1896,JP,Japan,True,dc,220,1667783987,0.73,,ipv4.download.thinkbroadband.com,4108,219.211.237.23,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn722645980.opengw.net,1847,JP,Japan,True,dc,26,0,0.87,2.99,ipv4.download.thinkbroadband.com,3029,60.74.4.175,SoftBank Corp.,Kasaoka,speed,timeout waiting for SSTP data
-vpn727714043.opengw.net,1312,JP,Japan,True,home,8,1301708313,0.9,3.1,ipv4.download.thinkbroadband.com,2974,60.84.21.126,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn736504438.opengw.net,1834,JP,Japan,True,home,38,173725286,0.9,3.18,ipv4.download.thinkbroadband.com,2979,126.21.58.15,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn736640607.opengw.net,1772,JP,Japan,True,home,1,763530313,0.66,3.13,ipv4.download.thinkbroadband.com,2984,121.85.136.212,OPTAGE Inc.,Sakai,speed,timeout waiting for SSTP data
-vpn738369133.opengw.net,1960,JP,Japan,True,,30,538844609,0.58,2.43,ipv4.download.thinkbroadband.com,3011,,,,info,timeout waiting for SSTP data
-vpn745358899.opengw.net,1281,JP,Japan,True,dc,4,77041374,0.9,3.09,ipv4.download.thinkbroadband.com,3005,126.234.242.57,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn746169971.opengw.net,1806,JP,Japan,True,home,161,1245000482,0.79,2.92,ipv4.download.thinkbroadband.com,3016,118.16.55.224,NTT Communications Corporation,Hiroshima,speed,timeout waiting for SSTP data
-vpn748367065.opengw.net,1642,JP,Japan,True,home,160,289684461,,2.65,,3033,60.150.170.138,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn753423835.opengw.net,1572,JP,Japan,True,,11,0,0.69,3.38,ipv4.download.thinkbroadband.com,2982,,,,info,PPP TCP connect timeout
-vpn757848378.opengw.net,1362,JP,Japan,True,dc,135,6904511670,0.86,3.01,ipv4.download.thinkbroadband.com,2887,59.129.4.77,Kddi Corporation,Sakaechō,speed,timeout waiting for SSTP data
-vpn758610310.opengw.net,1891,JP,Japan,True,dc,29,0,0.94,3.31,ipv4.download.thinkbroadband.com,2935,114.178.90.182,NTT Communications Corporation,Imai,speed,timeout waiting for SSTP data
-vpn760147126.opengw.net,1502,JP,Japan,True,dc,159,1542809286,,3.41,,2964,27.95.227.170,Kddi Corporation,Shimotsuruma,speed,timeout waiting for SSTP data
-vpn761093832.opengw.net,1958,JP,Japan,True,home,145,1574714924,0.75,2.5,ipv4.download.thinkbroadband.com,3501,121.102.145.28,Internet Initiative Japan Inc.,Tokyo,speed,timeout waiting for SSTP data
-vpn762670417.opengw.net,1989,JP,Japan,True,home,47,0,0.4,2.63,ipv4.download.thinkbroadband.com,2982,160.13.82.223,Internet Initiative Japan Inc.,Tokyo,speed,timeout waiting for SSTP data
-vpn765536599.opengw.net,1797,JP,Japan,True,home,206,762556429,0.84,2.58,ipv4.download.thinkbroadband.com,3158,118.109.228.227,BIGLOBE Inc.,Sapporo,speed,timeout waiting for SSTP data
-vpn773202079.opengw.net,1602,JP,Japan,True,dc,1,777142313,0.85,3.18,ipv4.download.thinkbroadband.com,2990,126.114.183.30,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn774927062.opengw.net,1776,JP,Japan,True,home,133,333690313,0.91,,ipv4.download.thinkbroadband.com,2965,115.37.56.240,"Chubu Telecommunications Company, Inc.",Nisshin,speed,only 4688 bytes
-vpn800952121.opengw.net,1730,JP,Japan,True,home,159,0,,3.45,,2914,106.139.130.246,Kddi Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn819073110.opengw.net,1460,JP,Japan,True,dc,6,403976197,0.85,,ipv4.download.thinkbroadband.com,2896,175.129.177.154,Kddi Corporation,Ogura,speed,only 4694 bytes
-vpn825186256.opengw.net,1352,JP,Japan,True,dc,60,1240098461,0.84,3.02,ipv4.download.thinkbroadband.com,2980,14.101.10.239,Kddi Corporation,Aizu-wakamatsu Shi,speed,timeout waiting for SSTP data
-vpn831105538.opengw.net,1329,JP,Japan,True,dc,9,0,0.89,,ipv4.download.thinkbroadband.com,3173,118.240.70.11,Sony Network Communications Inc,Sachigaoka,speed,timeout waiting for SSTP data
-vpn839240895.opengw.net,1806,JP,Japan,True,home,54,115514307,0.84,2.69,ipv4.download.thinkbroadband.com,2399,118.16.55.224,NTT Communications Corporation,Hiroshima,speed,timeout waiting for SSTP data
-vpn841038279.opengw.net,1287,JP,Japan,True,dc,67,369815924,0.91,3.02,ipv4.download.thinkbroadband.com,3026,126.214.203.87,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn849797263.opengw.net,1368,JP,Japan,True,home,16,0,,2.57,,2933,113.147.89.151,DION (KDDI CORPORATION),Kamikodanaka,speed,timeout waiting for SSTP data
-vpn849985359.opengw.net,1773,JP,Japan,True,dc,27,150497670,0.88,3.27,ipv4.download.thinkbroadband.com,2895,175.132.127.244,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
-vpn851348410.opengw.net,1241,JP,Japan,True,dc,23,321209197,0.93,,ipv4.download.thinkbroadband.com,2978,60.95.67.209,SoftBank Corp.,Minato-ku,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
-vpn854025244.opengw.net,1615,JP,Japan,True,home,161,391723670,0.89,3.19,ipv4.download.thinkbroadband.com,2976,60.125.195.98,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn858819988.opengw.net,1257,JP,Japan,True,dc,16,1577655843,0.89,3.39,ipv4.download.thinkbroadband.com,3023,110.67.14.151,Sony Network Communications Inc,Funabashi,speed,timeout waiting for SSTP data
-vpn875043530.opengw.net,995,JP,Japan,True,home,28,48458461,0.78,1.37,ipv4.download.thinkbroadband.com,2938,121.105.65.117,DION (KDDI CORPORATION),Togashira,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn876748329.opengw.net,1740,JP,Japan,True,dc,213,4240601271,0.71,,ipv4.download.thinkbroadband.com,3117,175.128.18.25,Kddi Corporation,Ōshū,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn877821761.opengw.net,1222,JP,Japan,True,dc,95,908484670,0.82,2.78,ipv4.download.thinkbroadband.com,3005,106.150.251.198,Kddi Corporation,Funabashi,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn891849150.opengw.net,1895,JP,Japan,True,dc,7,0,0.91,3.2,ipv4.download.thinkbroadband.com,2928,118.104.103.185,"Chubu Telecommunications Company, Inc.",Toyohashi,speed,timeout waiting for SSTP data
-vpn892785171.opengw.net,1209,JP,Japan,True,home,150,0,0.61,2.85,ipv4.download.thinkbroadband.com,3469,110.67.13.220,Sony Network Communications Inc,Funabashi,speed,timeout waiting for SSTP data
-vpn898436612.opengw.net,1507,JP,Japan,True,home,37,731987609,0.89,3.2,ipv4.download.thinkbroadband.com,2980,126.124.246.43,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn902538745.opengw.net,1237,JP,Japan,True,home,2,175231313,0.85,3.29,ipv4.download.thinkbroadband.com,2943,222.11.3.103,DION (KDDI CORPORATION),Tōgane,speed,timeout waiting for SSTP data
-vpn911251431.opengw.net,1661,JP,Japan,True,home,45,228786654,0.9,3.19,ipv4.download.thinkbroadband.com,3246,126.59.94.17,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn914058380.opengw.net,1296,JP,Japan,True,dc,47,353845337,0.84,2.8,ipv4.download.thinkbroadband.com,3167,60.109.54.100,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn928190785.opengw.net,1284,JP,Japan,True,,45,279699307,0.62,,ipv4.download.thinkbroadband.com,3351,,,,info,PPP TCP connect timeout
-vpn928700309.opengw.net,1894,JP,Japan,True,home,59,0,0.92,,ipv4.download.thinkbroadband.com,6477,60.86.187.164,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn933086634.opengw.net,1958,JP,Japan,True,dc,14,0,0.89,,ipv4.download.thinkbroadband.com,2990,60.119.210.134,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn933450169.opengw.net,1309,JP,Japan,True,dc,178,626772307,0.59,,ipv4.download.thinkbroadband.com,2986,106.153.7.87,Kddi Corporation,Sakura,speed,only 4684 bytes
-vpn934350931.opengw.net,1270,JP,Japan,True,dc,31,194258609,,1.26,,4075,106.159.47.126,Kddi Corporation,Toride,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn938522983.opengw.net,1822,JP,Japan,True,home,148,337910286,0.92,3.12,ipv4.download.thinkbroadband.com,3080,180.29.42.201,NTT Communications Corporation,Osaka,speed,timeout waiting for SSTP data
-vpn944078823.opengw.net,1918,JP,Japan,True,dc,34,0,,1.35,,3632,139.101.173.133,"Kintetsu Cable Network Co., Ltd.",Kujōchō,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn947610909.opengw.net,5555,JP,Japan,True,dc,218,3915869461,0.85,2.72,ipv4.download.thinkbroadband.com,2684,126.235.87.202,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn948951892.opengw.net,1329,JP,Japan,True,dc,1,848437313,0.87,3.11,ipv4.download.thinkbroadband.com,3005,60.134.20.213,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn953486659.opengw.net,1539,JP,Japan,True,dc,19,216153660,0.9,3.01,ipv4.download.thinkbroadband.com,2969,124.18.216.146,"Chubu Telecommunications Company, Inc.",Inazawa,speed,timeout waiting for SSTP data
-vpn953960224.opengw.net,1223,JP,Japan,True,dc,173,470085461,0.81,3.05,ipv4.download.thinkbroadband.com,3008,106.173.94.75,Kddi Corporation,Nagano,speed,timeout waiting for SSTP data
-vpn956795587.opengw.net,1867,JP,Japan,True,dc,159,1494098740,0.65,3.07,ipv4.download.thinkbroadband.com,2971,126.21.52.190,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
-vpn960273320.opengw.net,1571,JP,Japan,True,home,89,1202490313,0.85,,ipv4.download.thinkbroadband.com,2920,122.132.7.212,NEC BIGLOBE Ltd.,Chiba,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn965634273.opengw.net,1702,JP,Japan,True,dc,101,194258609,0.87,1.34,ipv4.download.thinkbroadband.com,2968,60.119.28.180,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn966358282.opengw.net,995,JP,Japan,True,dc,247,0,0.55,3.23,ipv4.download.thinkbroadband.com,3022,162.43.67.81,XSERVER Inc.,Chiyoda City,speed,timeout waiting for SSTP data
-vpn967296710.opengw.net,1359,JP,Japan,True,dc,8,0,0.85,3.21,ipv4.download.thinkbroadband.com,2963,221.119.75.211,DION (KDDI CORPORATION),Koga,speed,timeout waiting for SSTP data
-vpn969156711.opengw.net,1767,JP,Japan,True,dc,19,0,0.48,,ipv4.download.thinkbroadband.com,2991,60.93.146.33,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
-vpn969396333.opengw.net,1623,JP,Japan,True,home,238,200105987,0.95,3.38,ipv4.download.thinkbroadband.com,2878,153.166.63.67,NTT Communications Corporation,Tokyo,speed,timeout waiting for SSTP data
-vpn971457718.opengw.net,1469,JP,Japan,True,dc,10,0,0.94,3.41,ipv4.download.thinkbroadband.com,2891,124.219.150.206,Sony Network Communications Inc.,Ayase,speed,timeout waiting for SSTP data
-vpn990198929.opengw.net,1228,JP,Japan,True,dc,31,0,0.91,3.15,ipv4.download.thinkbroadband.com,2987,203.174.205.235,Community Network Center Incorporated.,Owariasahi,speed,only 4697 bytes
-vpn991511852.opengw.net,1720,JP,Japan,True,dc,16,0,0.69,3.39,ipv4.download.thinkbroadband.com,3003,118.154.11.119,DION (KDDI CORPORATION),Minamiogikubo,speed,timeout waiting for SSTP data
-vpn571765258.opengw.net,1194,KG,Kyrgyzstan,True,dc,1,416457313,0.37,1.71,ipv4.download.thinkbroadband.com,2900,213.109.64.130,AKNET Ltd.,Bishkek,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn103379316.opengw.net,1727,KR,Korea Republic of,True,dc,59,206917461,0.79,1.26,ipv4.download.thinkbroadband.com,3175,58.127.236.242,SK Broadband Co Ltd,Dongdaemun,speed,timeout waiting for SSTP data
-vpn109989237.opengw.net,995,KR,Korea Republic of,True,home,74,77041374,0.78,2.94,ipv4.download.thinkbroadband.com,3126,59.5.131.26,Korea Telecom,Dobong-gu,speed,timeout waiting for SSTP data
-vpn110532732.opengw.net,995,KR,Korea Republic of,True,home,45,991294838,,2.66,,3519,61.75.205.223,Korea Telecom,Yeonsan-dong,speed,timeout waiting for SSTP data
-vpn114841840.opengw.net,1585,KR,Korea Republic of,True,home,68,103537267,0.84,2.96,ipv4.download.thinkbroadband.com,3114,122.128.130.21,CJ Hello Co,Bucheon-si,speed,timeout waiting for SSTP data
-vpn128353262.opengw.net,1763,KR,Korea Republic of,True,home,65,890334461,,1.02,,3188,125.132.34.207,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn133538653.opengw.net,995,KR,Korea Republic of,True,home,11,0,,2.89,,3080,59.0.112.144,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
-vpn136893575.opengw.net,1998,KR,Korea Republic of,True,dc,2,252272313,0.82,2.93,ipv4.download.thinkbroadband.com,3137,211.59.179.59,SK Broadband Co Ltd,Seocho-gu,speed,timeout waiting for SSTP data
-vpn138569675.opengw.net,1652,KR,Korea Republic of,True,dc,20,175231313,0.72,2.62,ipv4.download.thinkbroadband.com,3117,121.148.48.93,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
-vpn141224383.opengw.net,1214,KR,Korea Republic of,True,home,63,0,,1.37,,3124,121.149.192.55,Korea Telecom,Suncheon-si,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn141353891.opengw.net,1632,KR,Korea Republic of,True,dc,23,641266267,0.86,2.99,ipv4.download.thinkbroadband.com,3075,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
-vpn141739010.opengw.net,1386,KR,Korea Republic of,True,dc,49,470085461,0.79,2.71,ipv4.download.thinkbroadband.com,3270,61.73.137.48,Korea Telecom,Mapo-gu,speed,timeout waiting for SSTP data
-vpn144440524.opengw.net,995,KR,Korea Republic of,True,home,217,1287830313,,2.95,,3100,121.139.54.121,Korea Telecom,Anyang-si,speed,timeout waiting for SSTP data
-vpn151821463.opengw.net,1487,KR,Korea Republic of,True,dc,187,788014811,0.77,2.92,ipv4.download.thinkbroadband.com,3134,175.198.234.16,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
-vpn154861873.opengw.net,995,KR,Korea Republic of,True,home,24,470085461,,2.91,,3071,183.107.123.109,Korea Telecom,Gwanak-gu,speed,timeout waiting for SSTP data
-vpn156724838.opengw.net,1963,KR,Korea Republic of,True,home,19,0,,2.83,,3132,211.225.65.200,Korea Telecom,Cheonan,speed,timeout waiting for SSTP data
-vpn189305209.opengw.net,1550,KR,Korea Republic of,True,dc,239,2983376307,0.75,2.86,ipv4.download.thinkbroadband.com,3206,221.154.167.228,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
-vpn189346831.opengw.net,1737,KR,Korea Republic of,True,dc,171,3539299764,1.94,2.83,ipv4.download.thinkbroadband.com,3300,182.226.193.209,LG POWERCOMM,Songpa-gu,speed,timeout waiting for SSTP data
-vpn191032110.opengw.net,1905,KR,Korea Republic of,True,dc,22,112651407,0.8,2.95,ipv4.download.thinkbroadband.com,3097,210.91.19.57,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn195809939.opengw.net,1632,KR,Korea Republic of,True,dc,13,1434871670,0.81,2.94,ipv4.download.thinkbroadband.com,3112,221.165.229.38,Korea Telecom,Pocheon-si,speed,timeout waiting for SSTP data
-vpn197312827.opengw.net,1648,KR,Korea Republic of,True,dc,222,1366871313,0.78,2.87,ipv4.download.thinkbroadband.com,3290,121.156.82.27,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn206750735.opengw.net,995,KR,Korea Republic of,True,home,1,0,,2.9,,3097,112.165.92.145,Korea Telecom,Daegu,speed,timeout waiting for SSTP data
-vpn210064848.opengw.net,1784,KR,Korea Republic of,True,home,157,572124670,,2.83,,3115,61.76.11.83,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn210599978.opengw.net,995,KR,Korea Republic of,True,home,31,0,,2.94,,2799,220.89.214.125,Korea Telecom,Jung-gu,speed,timeout waiting for SSTP data
-vpn215791012.opengw.net,1274,KR,Korea Republic of,True,dc,259,7202394843,,,,4210,118.33.153.180,Korea Telecom,Namyangju,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn217552564.opengw.net,1414,KR,Korea Republic of,True,dc,71,0,0.56,2.97,ipv4.download.thinkbroadband.com,2663,222.232.103.200,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
-vpn218369883.opengw.net,1266,KR,Korea Republic of,True,dc,130,817181793,0.73,2.64,ipv4.download.thinkbroadband.com,3119,221.159.176.55,Korea Telecom,Jeonju,speed,timeout waiting for SSTP data
-vpn219152711.opengw.net,995,KR,Korea Republic of,True,home,2,0,0.77,2.95,ipv4.download.thinkbroadband.com,3114,14.37.223.15,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
-vpn226365648.opengw.net,1202,KR,Korea Republic of,True,home,159,0,,2.9,,3100,118.38.15.247,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn231490477.opengw.net,995,KR,Korea Republic of,True,home,159,862293197,0.79,,ipv4.download.thinkbroadband.com,3121,119.202.83.189,Korea Telecom,Pohang,speed,only 4688 bytes
-vpn239949919.opengw.net,995,KR,Korea Republic of,True,home,49,48458461,1.9,3.04,ipv4.download.thinkbroadband.com,3268,182.218.30.18,LG POWERCOMM,Daegu,speed,timeout waiting for SSTP data
-vpn247592511.opengw.net,995,KR,Korea Republic of,True,home,92,653243307,,2.82,,3014,125.139.176.170,Korea Telecom,Iksan,speed,timeout waiting for SSTP data
-vpn249684712.opengw.net,1613,KR,Korea Republic of,True,dc,27,0,,2.96,,3080,169.211.223.189,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn255960269.opengw.net,995,KR,Korea Republic of,True,dc,15,0,,,,3131,14.45.12.241,Korea Telecom,Daegu,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn258961784.opengw.net,1870,KR,Korea Republic of,True,dc,35,700580569,0.73,2.95,ipv4.download.thinkbroadband.com,3079,125.130.136.215,Korea Telecom,Suwon,speed,timeout waiting for SSTP data
-vpn264553414.opengw.net,995,KR,Korea Republic of,True,home,22,225436772,,2.88,,3087,211.105.120.152,Korea Telecom,Dalseo-gu,speed,timeout waiting for SSTP data
-vpn271901051.opengw.net,995,KR,Korea Republic of,True,home,252,7772646313,,2.95,,3056,112.172.66.114,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
-vpn274400950.opengw.net,995,KR,Korea Republic of,True,home,75,730500924,0.79,2.07,ipv4.download.thinkbroadband.com,3170,59.0.138.82,Korea Telecom,Buk-gu,speed,timeout waiting for SSTP data
-vpn276871149.opengw.net,995,KR,Korea Republic of,True,home,41,0,,2.58,,2737,59.19.195.143,Korea Telecom,Buk-gu,speed,timeout waiting for SSTP data
-vpn277478068.opengw.net,1712,KR,Korea Republic of,True,dc,13,0,0.79,2.84,ipv4.download.thinkbroadband.com,3114,59.3.169.228,Korea Telecom,Mokpo,speed,timeout waiting for SSTP data
-vpn289683841.opengw.net,995,KR,Korea Republic of,True,home,220,3001015670,,2.93,,3084,14.38.129.116,Korea Telecom,Paju,speed,timeout waiting for SSTP data
-vpn292059862.opengw.net,1401,KR,Korea Republic of,True,dc,19,0,0.8,2.84,ipv4.download.thinkbroadband.com,3111,59.21.104.173,Korea Telecom,Nam-gu,speed,timeout waiting for SSTP data
-vpn302973296.opengw.net,1333,KR,Korea Republic of,True,dc,56,6085951267,,2.92,,3110,61.82.162.106,Korea Telecom,Geumcheon-gu,speed,timeout waiting for SSTP data
-vpn305114740.opengw.net,995,KR,Korea Republic of,True,dc,6,7772179197,,2.9,,3119,121.187.145.165,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
-vpn309937355.opengw.net,995,KR,Korea Republic of,True,home,55,4369195307,,2.89,,3139,118.34.249.240,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
-vpn312291996.opengw.net,995,KR,Korea Republic of,True,home,147,3661273609,,2.5,,3463,220.92.176.69,Korea Telecom,Jinju,speed,timeout waiting for SSTP data
-vpn312407486.opengw.net,1584,KR,Korea Republic of,True,home,1,0,0.55,2.96,ipv4.download.thinkbroadband.com,3525,175.118.28.153,SK Broadband Co Ltd,Anyang-si,speed,timeout waiting for SSTP data
-vpn313325973.opengw.net,995,KR,Korea Republic of,True,home,13,0,0.81,2.84,ipv4.download.thinkbroadband.com,2619,112.163.125.234,Korea Telecom,Changwon,speed,timeout waiting for SSTP data
-vpn325202957.opengw.net,1772,KR,Korea Republic of,True,dc,68,448123267,0.72,2.94,ipv4.download.thinkbroadband.com,3111,121.135.160.138,Korea Telecom,Gangnam-gu,speed,timeout waiting for SSTP data
-vpn331848338.opengw.net,995,KR,Korea Republic of,True,home,8,0,0.55,2.97,ipv4.download.thinkbroadband.com,3110,220.80.9.2,Korea Telecom,Buk-gu,speed,timeout waiting for SSTP data
-vpn341429104.opengw.net,995,KR,Korea Republic of,True,home,24,550216924,,2.72,,3124,121.168.148.160,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
-vpn348020903.opengw.net,1400,KR,Korea Republic of,True,dc,19,0,,1.49,,3569,211.184.24.38,Korea Telecom,Suwon,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn351753345.opengw.net,1206,KR,Korea Republic of,True,home,25,0,,2.92,,3127,59.18.186.195,Korea Telecom,Suwon,speed,timeout waiting for SSTP data
-vpn351894110.opengw.net,995,KR,Korea Republic of,True,home,2,175231313,,2.89,,3062,121.181.42.100,Korea Telecom,Gyeongsan-si,speed,timeout waiting for SSTP data
-vpn364498122.opengw.net,995,KR,Korea Republic of,True,home,16,0,,2.94,,3310,121.136.210.88,Korea Telecom,Suwon,speed,timeout waiting for SSTP data
-vpn371502084.opengw.net,1762,KR,Korea Republic of,True,home,124,596858313,1.76,2.92,ipv4.download.thinkbroadband.com,3228,124.5.88.88,DLIVE,Nowon-gu,speed,timeout waiting for SSTP data
-vpn373873974.opengw.net,995,KR,Korea Republic of,True,dc,224,2948211377,0.52,2.9,ipv4.download.thinkbroadband.com,3124,121.67.7.101,LG DACOM Corporation,Yongsan-dong,speed,timeout waiting for SSTP data
-vpn378892831.opengw.net,995,KR,Korea Republic of,True,home,7,0,,,,3081,59.187.216.72,LG DACOM Corporation,Dongjak-gu,speed,timeout waiting for SSTP data
-vpn385422650.opengw.net,1546,KR,Korea Republic of,True,home,10,0,0.77,2.87,ipv4.download.thinkbroadband.com,3116,211.223.123.159,Korea Telecom,Suncheon,speed,timeout waiting for SSTP data
-vpn385550111.opengw.net,1571,KR,Korea Republic of,True,dc,62,1584725267,,2.94,,3133,222.110.115.50,Korea Telecom,Eunpyeong-gu,speed,timeout waiting for SSTP data
-vpn386813367.opengw.net,1509,KR,Korea Republic of,True,home,21,0,0.54,2.85,ipv4.download.thinkbroadband.com,3117,211.194.240.41,Korea Telecom,Daegu,speed,timeout waiting for SSTP data
-vpn398277332.opengw.net,1609,KR,Korea Republic of,True,dc,25,903479924,0.75,2.78,ipv4.download.thinkbroadband.com,3111,121.152.58.166,Korea Telecom,Asan,speed,timeout waiting for SSTP data
-vpn402044879.opengw.net,995,KR,Korea Republic of,True,home,30,550216924,0.75,2.8,ipv4.download.thinkbroadband.com,3150,211.185.142.93,Korea Telecom,Samcheok,speed,timeout waiting for SSTP data
-vpn403790020.opengw.net,1833,KR,Korea Republic of,True,dc,49,0,0.46,2.85,ipv4.download.thinkbroadband.com,3229,221.158.213.241,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
-vpn408435278.opengw.net,1418,KR,Korea Republic of,True,dc,175,2657334197,0.8,2.82,ipv4.download.thinkbroadband.com,3115,183.106.84.223,Korea Telecom,Nam-gu,speed,timeout waiting for SSTP data
-vpn410657771.opengw.net,1791,KR,Korea Republic of,True,dc,23,1000,0.8,2.98,ipv4.download.thinkbroadband.com,3083,123.108.169.215,HYUNDAI COMMUNICATIONS & NETWORK,Yongsan-dong,speed,timeout waiting for SSTP data
-vpn416596627.opengw.net,995,KR,Korea Republic of,True,home,40,1263096670,0.78,2.9,ipv4.download.thinkbroadband.com,3106,121.184.120.52,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
-vpn421534166.opengw.net,995,KR,Korea Republic of,True,home,2,252272313,0.77,2.97,ipv4.download.thinkbroadband.com,3088,125.130.45.151,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
-vpn427063416.opengw.net,1453,KR,Korea Republic of,True,dc,224,2199618307,0.86,2.85,ipv4.download.thinkbroadband.com,3153,222.232.103.200,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
-vpn428888787.opengw.net,995,KR,Korea Republic of,True,home,16,0,,2.84,,3210,183.103.131.210,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn433540982.opengw.net,1580,KR,Korea Republic of,True,dc,54,0,0.8,2.95,ipv4.download.thinkbroadband.com,3256,203.241.208.136,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn439257550.opengw.net,1709,KR,Korea Republic of,True,home,4,416457313,0.8,2.87,ipv4.download.thinkbroadband.com,3105,210.105.176.238,Korea Telecom,Gumi,speed,timeout waiting for SSTP data
-vpn457943270.opengw.net,1741,KR,Korea Republic of,True,dc,61,26496267,,1.23,,4157,175.198.244.29,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
-vpn459624604.opengw.net,995,KR,Korea Republic of,True,home,47,0,,1.79,,3111,211.38.57.123,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
-vpn464598114.opengw.net,995,KR,Korea Republic of,True,home,8,0,,2.82,,3088,211.114.212.123,Korea Telecom,Anyang-si,speed,timeout waiting for SSTP data
-vpn466239180.opengw.net,1922,KR,Korea Republic of,True,dc,49,2703720461,0.74,,ipv4.download.thinkbroadband.com,3508,110.15.2.128,SK Broadband Co Ltd,Goyang-si,speed,timeout waiting for SSTP data
-vpn469950194.opengw.net,995,KR,Korea Republic of,True,home,229,1480598811,1.92,3.01,ipv4.download.thinkbroadband.com,3144,49.166.171.15,LG POWERCOMM,Gyeonggi-do,speed,timeout waiting for SSTP data
-vpn479589151.opengw.net,1640,KR,Korea Republic of,True,dc,2,0,0.83,2.96,ipv4.download.thinkbroadband.com,3087,116.126.25.228,SK Broadband Co Ltd,Suwon,speed,timeout waiting for SSTP data
-vpn504695010.opengw.net,1845,KR,Korea Republic of,True,home,165,434751811,0.83,2.73,ipv4.download.thinkbroadband.com,3329,211.111.234.8,ABN,Seongnam-si,speed,timeout waiting for SSTP data
-vpn506366024.opengw.net,995,KR,Korea Republic of,True,home,226,1151072307,0.7,,ipv4.download.thinkbroadband.com,3091,112.161.1.3,Korea Telecom,Paju,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn507247316.opengw.net,1721,KR,Korea Republic of,True,home,34,0,0.55,2.94,ipv4.download.thinkbroadband.com,3108,222.99.171.55,Korea Telecom,Pyeongtaek-si,speed,timeout waiting for SSTP data
-vpn509138757.opengw.net,995,KR,Korea Republic of,True,home,22,0,,2.96,,3119,112.171.106.56,Korea Telecom,Jowon-dong,speed,timeout waiting for SSTP data
-vpn518772026.opengw.net,995,KR,Korea Republic of,True,home,75,115514307,0.78,2.85,ipv4.download.thinkbroadband.com,3081,211.192.54.219,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
-vpn529149528.opengw.net,1506,KR,Korea Republic of,True,dc,45,0,0.55,2.98,ipv4.download.thinkbroadband.com,3099,61.76.149.193,Korea Telecom,Haeundae-gu,speed,timeout waiting for SSTP data
-vpn535457630.opengw.net,1757,KR,Korea Republic of,True,dc,185,2356342322,1.93,3.06,ipv4.download.thinkbroadband.com,3203,49.174.213.183,LG POWERCOMM,Seocho-gu,speed,timeout waiting for SSTP data
-vpn537213471.opengw.net,1346,KR,Korea Republic of,True,dc,192,0,0.8,2.83,ipv4.download.thinkbroadband.com,3108,203.228.110.251,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn548061161.opengw.net,1410,KR,Korea Republic of,True,dc,17,727411660,0.77,2.94,ipv4.download.thinkbroadband.com,3132,175.193.150.198,Korea Telecom,Mapo-gu,speed,timeout waiting for SSTP data
-vpn549895847.opengw.net,995,KR,Korea Republic of,True,home,24,0,,2.82,,3116,118.47.255.29,Korea Telecom,Miryang,speed,timeout waiting for SSTP data
-vpn550692616.opengw.net,1945,KR,Korea Republic of,True,home,78,274162843,,2.91,,3131,210.90.135.221,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn550810886.opengw.net,995,KR,Korea Republic of,True,home,15,0,,2.86,,3344,121.148.207.9,Korea Telecom,Gwangsan-gu,speed,timeout waiting for SSTP data
-vpn561067742.opengw.net,1363,KR,Korea Republic of,True,home,223,969138811,1.9,1.25,ipv4.download.thinkbroadband.com,3145,1.223.216.162,LG DACOM Corporation,Yongsan-dong,speed,timeout waiting for SSTP data
-vpn561545998.opengw.net,1716,KR,Korea Republic of,True,dc,68,868372267,0.51,0.9,ipv4.download.thinkbroadband.com,3169,61.79.157.138,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
-vpn576927482.opengw.net,1964,KR,Korea Republic of,True,dc,2,0,0.81,2.86,ipv4.download.thinkbroadband.com,3132,121.175.175.84,Korea Telecom,Geumjeong-gu,speed,timeout waiting for SSTP data
-vpn578518022.opengw.net,995,KR,Korea Republic of,True,home,19,0,,2.95,,3088,125.142.125.146,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
-vpn579502788.opengw.net,1954,KR,Korea Republic of,True,dc,220,2885241461,0.59,0.9,ipv4.download.thinkbroadband.com,3125,211.216.167.19,Korea Telecom,Bucheon-si,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn581884957.opengw.net,1524,KR,Korea Republic of,True,dc,263,3084015660,0.73,2.96,ipv4.download.thinkbroadband.com,3173,121.140.235.198,Korea Telecom,Dongjak-gu,speed,timeout waiting for SSTP data
-vpn587535377.opengw.net,995,KR,Korea Republic of,True,home,32,596858313,0.79,2.88,ipv4.download.thinkbroadband.com,3145,14.53.158.138,Korea Telecom,Gapyeong County,speed,timeout waiting for SSTP data
-vpn590327685.opengw.net,1921,KR,Korea Republic of,True,dc,46,1232801968,0.52,2.9,ipv4.download.thinkbroadband.com,3143,118.43.195.20,Korea Telecom,Jeju City,speed,timeout waiting for SSTP data
-vpn595298283.opengw.net,995,KR,Korea Republic of,True,home,53,367715740,0.86,2.76,ipv4.download.thinkbroadband.com,3932,1.247.231.142,SK Broadband Co Ltd,Sancheong-gun,speed,timeout waiting for SSTP data
-vpn597231384.opengw.net,1224,KR,Korea Republic of,True,dc,20,0,0.79,2.93,ipv4.download.thinkbroadband.com,3114,119.203.229.108,Korea Telecom,Sejong,speed,timeout waiting for SSTP data
-vpn598832486.opengw.net,1918,KR,Korea Republic of,True,dc,218,1437810793,0.76,2.91,ipv4.download.thinkbroadband.com,3108,222.120.134.151,Korea Telecom,Yangju,speed,timeout waiting for SSTP data
-vpn603192043.opengw.net,1410,KR,Korea Republic of,True,dc,229,1761627843,1.93,3.03,ipv4.download.thinkbroadband.com,3091,49.166.176.121,LG POWERCOMM,Asan,speed,timeout waiting for SSTP data
-vpn605991753.opengw.net,995,KR,Korea Republic of,True,home,4,0,,2.82,,3127,121.149.203.229,Korea Telecom,Suncheon-si,speed,timeout waiting for SSTP data
-vpn607155856.opengw.net,995,KR,Korea Republic of,True,home,243,7700989811,0.77,2.96,ipv4.download.thinkbroadband.com,3281,211.197.16.109,KORNET,Gwangmyeong,speed,timeout waiting for SSTP data
-vpn608895111.opengw.net,995,KR,Korea Republic of,True,home,6,0,,2.94,,3093,14.38.75.112,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn609211715.opengw.net,1679,KR,Korea Republic of,True,dc,63,1956780461,,2.74,,3132,125.139.26.49,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn610721549.opengw.net,1375,KR,Korea Republic of,True,home,68,191395843,0.76,1.27,ipv4.download.thinkbroadband.com,3133,222.103.62.241,Korea Telecom,Dalseo-gu,speed,timeout waiting for SSTP data
-vpn612090265.opengw.net,1917,KR,Korea Republic of,True,dc,116,1185671793,0.87,2.97,ipv4.download.thinkbroadband.com,3083,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
-vpn615376617.opengw.net,995,KR,Korea Republic of,True,home,14,1903922313,,2.87,,3112,220.95.44.221,Korea Telecom,Gwangsan-gu,speed,timeout waiting for SSTP data
-vpn621901453.opengw.net,1327,KR,Korea Republic of,True,dc,146,0,,2.95,,3149,125.130.97.89,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
-vpn627806105.opengw.net,995,KR,Korea Republic of,True,home,68,460100307,,2.89,,3259,59.6.107.54,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
-vpn637208406.opengw.net,995,KR,Korea Republic of,True,dc,231,2199618307,0.53,2.99,ipv4.download.thinkbroadband.com,3106,175.207.173.82,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
-vpn649304756.opengw.net,995,KR,Korea Republic of,True,home,17,0,0.65,2.67,ipv4.download.thinkbroadband.com,3208,59.13.215.34,Korea Telecom,Hanam,speed,timeout waiting for SSTP data
-vpn652408428.opengw.net,1267,KR,Korea Republic of,True,dc,201,718283407,0.85,2.2,ipv4.download.thinkbroadband.com,3110,211.177.79.22,SK Broadband Co Ltd,Yeongdeungpo-gu,speed,timeout waiting for SSTP data
-vpn654677818.opengw.net,1724,KR,Korea Republic of,True,dc,14,0,,2.89,,3123,121.162.159.115,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn658559967.opengw.net,995,KR,Korea Republic of,True,dc,148,1642841811,0.78,2.84,ipv4.download.thinkbroadband.com,3462,222.118.238.58,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
-vpn663803059.opengw.net,995,KR,Korea Republic of,True,home,28,0,,2.9,,3113,121.155.166.7,Korea Telecom,Cheongju-si,speed,timeout waiting for SSTP data
-vpn665972135.opengw.net,995,KR,Korea Republic of,True,home,210,807826843,0.76,2.94,ipv4.download.thinkbroadband.com,3104,175.211.179.58,Korea Telecom,Tŏkyang-gu,speed,timeout waiting for SSTP data
-vpn669303350.opengw.net,995,KR,Korea Republic of,True,home,4,333690313,0.77,2.93,ipv4.download.thinkbroadband.com,3076,220.125.196.207,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn673197455.opengw.net,1323,KR,Korea Republic of,True,dc,6,0,0.8,2.97,ipv4.download.thinkbroadband.com,3103,220.126.84.181,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
-vpn676945411.opengw.net,1236,KR,Korea Republic of,True,dc,260,5581274461,,2.53,,3091,182.226.193.209,LG POWERCOMM,Songpa-gu,speed,timeout waiting for SSTP data
-vpn677195097.opengw.net,1903,KR,Korea Republic of,True,dc,15,0,,2.95,,3113,121.160.178.247,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
-vpn679853140.opengw.net,995,KR,Korea Republic of,True,dc,134,1086453793,0.71,1.58,ipv4.download.thinkbroadband.com,3416,112.186.140.145,Korea Telecom,Cheongju-si,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn687879259.opengw.net,1653,KR,Korea Republic of,True,dc,176,711801262,,0.7,,3123,112.170.171.155,Korea Telecom,Ansan-si,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn688587406.opengw.net,1574,KR,Korea Republic of,True,home,109,196932307,,2.78,,3100,211.106.85.242,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn715953533.opengw.net,995,KR,Korea Republic of,True,home,221,7772179197,,2.73,,3110,220.90.237.122,KORNET,Taean-gun,speed,timeout waiting for SSTP data
-vpn716109838.opengw.net,995,KR,Korea Republic of,True,,25,3352594313,,,,3092,,,,info,PPP TCP connect timeout
-vpn720545167.opengw.net,995,KR,Korea Republic of,True,home,17,297571660,,2.75,,3175,211.217.145.235,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn723985611.opengw.net,1287,KR,Korea Republic of,True,home,24,0,0.7,2.89,ipv4.download.thinkbroadband.com,3105,210.99.145.142,PUBNET,Siheung-si,speed,timeout waiting for SSTP data
-vpn727893093.opengw.net,1292,KR,Korea Republic of,True,dc,256,5139617461,0.6,1.35,ipv4.download.thinkbroadband.com,3133,121.149.141.149,Korea Telecom,Suncheon,speed,timeout waiting for SSTP data
-vpn739881260.opengw.net,995,KR,Korea Republic of,True,home,3,333690313,,2.82,,3113,211.251.209.153,Korea Telecom,Naju,speed,timeout waiting for SSTP data
-vpn761966954.opengw.net,1853,KR,Korea Republic of,True,home,64,184955267,0.83,2.62,ipv4.download.thinkbroadband.com,2651,115.140.150.214,LG POWERCOMM,Jeonju,speed,timeout waiting for SSTP data
-vpn768409895.opengw.net,995,KR,Korea Republic of,True,home,17,0,0.72,2.9,ipv4.download.thinkbroadband.com,3108,125.140.161.2,Korea Telecom,Yuseong-gu,speed,timeout waiting for SSTP data
-vpn768864831.opengw.net,1762,KR,Korea Republic of,True,dc,19,0,0.77,2.83,ipv4.download.thinkbroadband.com,3125,115.22.223.14,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn780412633.opengw.net,1232,KR,Korea Republic of,True,dc,4,933218313,,2.91,,3115,183.97.153.219,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
-vpn780884596.opengw.net,995,KR,Korea Republic of,True,home,177,0,,2.88,,2976,59.15.132.215,Korea Telecom,Yangcheon-gu,speed,timeout waiting for SSTP data
-vpn782202640.opengw.net,1456,KR,Korea Republic of,True,dc,56,1252315307,0.77,2.92,ipv4.download.thinkbroadband.com,3110,175.192.209.129,Korea Telecom,Seongbuk-gu,speed,timeout waiting for SSTP data
-vpn783575401.opengw.net,1414,KR,Korea Republic of,True,home,252,0,,2.92,,3216,121.159.190.20,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
-vpn783575401.opengw.net,995,KR,Korea Republic of,True,home,235,2915841670,,2.6,,2464,121.159.190.20,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
-vpn790256904.opengw.net,1249,KR,Korea Republic of,True,dc,56,1087368482,0.83,2.98,ipv4.download.thinkbroadband.com,3095,211.117.54.119,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
-vpn792304730.opengw.net,995,KR,Korea Republic of,True,home,37,175231313,,2.87,,3094,112.166.136.204,Korea Telecom,Jangdaedong,speed,timeout waiting for SSTP data
-vpn798812388.opengw.net,995,KR,Korea Republic of,True,home,80,206917461,0.78,2.69,ipv4.download.thinkbroadband.com,3106,121.132.21.121,Korea Telecom,Goyang-si,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn799731089.opengw.net,995,KR,Korea Republic of,True,home,244,6743865811,,0.91,,3134,61.81.51.19,Korea Telecom,Jung-gu,speed,timeout waiting for SSTP data
-vpn801841079.opengw.net,1627,KR,Korea Republic of,True,,28,4186800461,,2.84,,3106,,,,info,Expecting value: line 1 column 1 (char 0)
-vpn802629635.opengw.net,1878,KR,Korea Republic of,True,dc,232,4614929843,1.78,2.9,ipv4.download.thinkbroadband.com,3162,112.223.241.142,LG DACOM Corporation,Gangseo-gu,speed,timeout waiting for SSTP data
-vpn805501458.opengw.net,995,KR,Korea Republic of,True,home,9,790001313,,2.82,,3114,221.161.52.51,Korea Telecom,Ulju-gun,speed,timeout waiting for SSTP data
-vpn813440287.opengw.net,1604,KR,Korea Republic of,True,dc,215,886576924,0.8,2.98,ipv4.download.thinkbroadband.com,3107,119.196.23.11,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn818512537.opengw.net,995,KR,Korea Republic of,True,home,221,1274730461,,2.94,,3108,121.131.240.81,KORNET,Mapo-gu,speed,timeout waiting for SSTP data
-vpn820941839.opengw.net,1491,KR,Korea Republic of,True,dc,55,0,,2.92,,3128,121.172.145.70,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn825829141.opengw.net,1952,KR,Korea Republic of,True,home,46,0,0.77,2.95,ipv4.download.thinkbroadband.com,3090,112.165.183.127,Korea Telecom,Cheongju-si,speed,timeout waiting for SSTP data
-vpn841245340.opengw.net,995,KR,Korea Republic of,True,home,255,3459680811,0.85,1.22,ipv4.download.thinkbroadband.com,3217,39.122.7.119,SK Broadband Co Ltd,Busan,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn842570382.opengw.net,995,KR,Korea Republic of,True,home,32,0,0.79,2.91,ipv4.download.thinkbroadband.com,3101,119.203.38.90,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
-vpn850495323.opengw.net,1469,KR,Korea Republic of,True,home,23,0,0.52,2.92,ipv4.download.thinkbroadband.com,3150,220.123.36.88,Korea Telecom,Boryeong,speed,timeout waiting for SSTP data
-vpn853332775.opengw.net,1964,KR,Korea Republic of,True,dc,19,0,0.79,2.7,ipv4.download.thinkbroadband.com,3154,211.39.74.124,Korea Telecom,Naju,speed,timeout waiting for SSTP data
-vpn854946375.opengw.net,1456,KR,Korea Republic of,True,home,173,596858313,0.73,2.95,ipv4.download.thinkbroadband.com,3197,175.209.135.226,Korea Telecom,Seocho-gu,speed,timeout waiting for SSTP data
-vpn855340230.opengw.net,1295,KR,Korea Republic of,True,dc,20,897099660,0.77,2.36,ipv4.download.thinkbroadband.com,3100,210.178.97.55,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
-vpn857876262.opengw.net,995,KR,Korea Republic of,True,home,53,206917461,0.71,2.78,ipv4.download.thinkbroadband.com,3541,221.144.247.197,Korea Telecom,Jeongseon-gun,speed,timeout waiting for SSTP data
-vpn857950478.opengw.net,995,KR,Korea Republic of,True,home,55,38473307,,2.84,,3095,121.161.248.188,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
-vpn859005905.opengw.net,1800,KR,Korea Republic of,True,dc,192,2286924660,,2.91,,3106,210.97.103.109,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn866653506.opengw.net,1534,KR,Korea Republic of,True,dc,176,2168478262,0.54,2.91,ipv4.download.thinkbroadband.com,3145,175.197.40.106,Korea Telecom,Geumcheon-gu,speed,timeout waiting for SSTP data
-vpn867088117.opengw.net,1598,KR,Korea Republic of,True,dc,71,877737748,0.79,2.77,ipv4.download.thinkbroadband.com,3134,211.213.226.149,SK Broadband Co Ltd,Suseong-gu,speed,timeout waiting for SSTP data
-vpn871038610.opengw.net,1403,KR,Korea Republic of,True,dc,74,0,0.55,2.95,ipv4.download.thinkbroadband.com,3116,1.242.92.71,SK Broadband Co Ltd,Ansan-si,speed,timeout waiting for SSTP data
-vpn875631489.opengw.net,1352,KR,Korea Republic of,True,home,16,0,0.77,2.86,ipv4.download.thinkbroadband.com,2735,183.109.190.26,Korea Telecom,Jeonju,speed,timeout waiting for SSTP data
-vpn878303378.opengw.net,995,KR,Korea Republic of,True,home,2,0,,2.82,,3101,222.96.64.101,Korea Telecom,Buk-gu,speed,timeout waiting for SSTP data
-vpn883356300.opengw.net,995,KR,Korea Republic of,True,home,62,1426050924,0.79,2.88,ipv4.download.thinkbroadband.com,3105,220.80.129.191,Korea Telecom,Nam-gu,speed,timeout waiting for SSTP data
-vpn884817225.opengw.net,1920,KR,Korea Republic of,True,dc,47,0,0.85,2.95,ipv4.download.thinkbroadband.com,3332,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
-vpn886191021.opengw.net,1814,KR,Korea Republic of,True,dc,26,150497670,0.78,2.87,ipv4.download.thinkbroadband.com,3177,211.104.71.136,Korea Telecom,Wŏnju,speed,timeout waiting for SSTP data
-vpn887613862.opengw.net,1524,KR,Korea Republic of,True,dc,46,0,0.76,2.4,ipv4.download.thinkbroadband.com,3369,211.194.138.171,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
-vpn890613352.opengw.net,995,KR,Korea Republic of,True,home,230,2849251764,0.84,2.76,ipv4.download.thinkbroadband.com,2646,110.13.26.111,SK Broadband Co Ltd,Incheon,speed,timeout waiting for SSTP data
-vpn892616735.opengw.net,1523,KR,Korea Republic of,True,home,43,0,0.75,2.44,ipv4.download.thinkbroadband.com,3144,118.45.110.177,Korea Telecom,Gumi,speed,timeout waiting for SSTP data
-vpn892904401.opengw.net,995,KR,Korea Republic of,True,home,8,764661197,0.75,2.91,ipv4.download.thinkbroadband.com,3092,121.153.167.120,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
-vpn893972689.opengw.net,1934,KR,Korea Republic of,True,dc,92,4103421283,0.76,2.87,ipv4.download.thinkbroadband.com,3116,121.186.118.191,Korea Telecom,Jeonju,speed,timeout waiting for SSTP data
-vpn895630926.opengw.net,1904,KR,Korea Republic of,True,dc,162,1323957267,0.79,2.85,ipv4.download.thinkbroadband.com,2677,61.96.70.113,CCS,Namyangju,speed,timeout waiting for SSTP data
-vpn899921492.opengw.net,1293,KR,Korea Republic of,True,dc,194,875204609,0.81,2.95,ipv4.download.thinkbroadband.com,3108,121.138.244.175,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn909668993.opengw.net,1792,KR,Korea Republic of,True,dc,92,103537267,0.71,2.92,ipv4.download.thinkbroadband.com,3078,125.129.19.187,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
-vpn911199571.opengw.net,995,KR,Korea Republic of,True,home,100,0,,2.64,,3306,59.20.232.27,Korea Telecom,Jung-gu,speed,timeout waiting for SSTP data
-vpn916299088.opengw.net,995,KR,Korea Republic of,True,home,17,753882660,0.81,2.95,ipv4.download.thinkbroadband.com,3307,175.214.84.80,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
-vpn917723222.opengw.net,995,KR,Korea Republic of,True,home,71,158459374,,2.96,,3056,121.138.92.212,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
-vpn928731604.opengw.net,1681,KR,Korea Republic of,True,dc,172,4003159838,0.55,2.93,ipv4.download.thinkbroadband.com,3130,221.154.201.165,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
-vpn931099694.opengw.net,995,KR,Korea Republic of,True,home,29,386276266,0.21,1.61,ipv4.download.thinkbroadband.com,4472,220.71.118.181,Korea Telecom,Buk-gu,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn934916935.opengw.net,1480,KR,Korea Republic of,True,dc,17,216153660,0.75,2.99,ipv4.download.thinkbroadband.com,3281,121.141.50.246,Korea Telecom,Gangseo-gu,speed,timeout waiting for SSTP data
-vpn934987136.opengw.net,1403,KR,Korea Republic of,True,dc,222,206917461,0.77,2.95,ipv4.download.thinkbroadband.com,3129,119.192.210.134,Korea Telecom,Seodaemun-gu,speed,timeout waiting for SSTP data
-vpn937509069.opengw.net,995,KR,Korea Republic of,True,home,249,2121506772,,1.13,,3118,222.121.5.240,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn941088687.opengw.net,995,KR,Korea Republic of,True,home,41,1417089307,,,,3061,221.161.215.78,Korea Telecom,Busan,speed,timeout waiting for SSTP data
-vpn942772599.opengw.net,995,KR,Korea Republic of,True,home,5,0,,2.95,,3083,220.118.175.219,Korea Telecom,Yeongdeungpo-gu,speed,timeout waiting for SSTP data
-vpn948322276.opengw.net,1236,KR,Korea Republic of,True,dc,248,7268037271,0.83,,ipv4.download.thinkbroadband.com,3112,116.123.14.251,SK Broadband Co Ltd,Gangdong-gu,speed,[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1018)
-vpn949770989.opengw.net,1879,KR,Korea Republic of,True,dc,62,1386783267,0.52,2.89,ipv4.download.thinkbroadband.com,3167,221.147.62.73,Korea Telecom,Mapo-gu,speed,timeout waiting for SSTP data
-vpn957218909.opengw.net,1814,KR,Korea Republic of,True,dc,67,180627360,0.75,,ipv4.download.thinkbroadband.com,3258,123.248.163.147,CJ Hello Co,Tongyeong,speed,timeout waiting for SSTP data
-vpn966533712.opengw.net,1941,KR,Korea Republic of,True,dc,207,2940575313,0.77,2.97,ipv4.download.thinkbroadband.com,3082,59.6.114.202,Korea Telecom,Songpa-gu,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn967488120.opengw.net,995,KR,Korea Republic of,True,home,31,162750197,,2.92,,3092,119.205.168.156,Korea Telecom,Donghae-si,speed,timeout waiting for SSTP data
-vpn969638237.opengw.net,995,KR,Korea Republic of,True,home,16,0,,2.97,,3098,59.6.232.65,Korea Telecom,Yongsan-gu,speed,timeout waiting for SSTP data
-vpn976389252.opengw.net,1341,KR,Korea Republic of,True,dc,18,0,,2.96,,3082,220.93.26.44,Korea Telecom,Gangseo-gu,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn980000522.opengw.net,995,KR,Korea Republic of,True,home,102,0,0.79,2.98,ipv4.download.thinkbroadband.com,3109,121.162.69.71,Korea Telecom,Yongsan-gu,speed,timeout waiting for SSTP data
-vpn981185492.opengw.net,995,KR,Korea Republic of,True,home,51,289684461,1.86,,ipv4.download.thinkbroadband.com,3089,180.211.17.224,Ulsan Jung-Ang Broadcasting Network,Ulju-gun,speed,timeout waiting for SSTP data
-vpn989011939.opengw.net,1840,KR,Korea Republic of,True,dc,201,1161057461,,0.46,,3145,118.40.122.139,Korea Telecom,Seo-gu,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn989831977.opengw.net,995,KR,Korea Republic of,True,home,229,1224576843,0.76,2.87,ipv4.download.thinkbroadband.com,3086,222.99.60.85,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
-vpn842243824.opengw.net,995,LV,Latvia,True,home,12,280331569,1.46,3.57,ipv4.download.thinkbroadband.com,2947,188.112.177.212,BALTKOM,Riga,speed,timeout waiting for SSTP data
-vpn-omari.opengw.net,5555,MA,Morocco,True,dc,253,0,,3.67,,2802,154.144.236.31,CASA 4G MarocTelecom,Temara,speed,timeout waiting for SSTP data
-cetsssa.opengw.net,992,MX,Mexico,True,home,78,2099374924,,0.97,,4874,187.149.99.126,Uninet S.A. de C.V.,Culiacán,speed,timeout waiting for SSTP data
-vpn438512076.opengw.net,1636,NL,Netherlands,True,dc,13,0,2.43,4.35,ipv4.download.thinkbroadband.com,2814,87.210.141.57,Odido WBA Services,Hengelo,speed,timeout waiting for SSTP data
-vpn862208115.opengw.net,1718,NO,Norway,True,dc,63,0,1.56,3.49,ipv4.download.thinkbroadband.com,2766,84.49.148.241,NextGenTel Network,Moss,speed,timeout waiting for SSTP data
-vpn743273359.opengw.net,1941,PA,Panama,True,dc,4,0,1.1,,ipv4.download.thinkbroadband.com,2610,186.74.138.23,Cable & Wireless Panama,Panama City,speed,timeout waiting for SSTP data
-vpn423652482.opengw.net,992,PE,Peru,True,dc,41,0,1.26,,ipv4.download.thinkbroadband.com,3225,190.117.30.185,America Movil Peru S.A.C.,Arequipa,speed,timeout waiting for SSTP data
-opengw.opengw.net,443,RO,Romania,True,dc,161,333690313,1.41,3.29,ipv4.download.thinkbroadband.com,2548,187.15.134.156,GSL Networks Pty LTD,Tokyo,speed,timeout waiting for SSTP data
-fing.opengw.net,992,SA,Saudi Arabia,True,home,220,0,,1.94,,3652,188.54.50.0,Saudinet,Riyadh,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn297038521.opengw.net,1990,SG,Singapore,True,home,64,1243694609,0.27,2.23,ipv4.download.thinkbroadband.com,3583,118.200.133.91,"Singapore Telecommunications Ltd, Magix Services",Singapore,speed,timeout waiting for SSTP data
-vpn113281460.opengw.net,1589,TH,Thailand,True,home,41,252272313,0.82,2.07,ipv4.download.thinkbroadband.com,3725,58.136.229.226,AIS-Fibre,Bangkok,speed,timeout waiting for SSTP data
-vpn431746462.opengw.net,1964,TH,Thailand,True,home,12,416457313,0.83,2.06,ipv4.download.thinkbroadband.com,3699,184.82.149.64,AIS-Fibre,Hua Hin,speed,timeout waiting for SSTP data
-vpn477871353.opengw.net,1832,TH,Thailand,True,home,9,239791197,,2.09,,3689,171.5.33.176,TRIPLETNET,Rayong,speed,timeout waiting for SSTP data
-vpn515969624.opengw.net,1562,TH,Thailand,True,home,9,106043838,0.84,2.09,ipv4.download.thinkbroadband.com,3710,58.136.85.151,AIS-Fibre,Chon Buri,speed,timeout waiting for SSTP data
-vpn558150618.opengw.net,1703,TH,Thailand,True,home,9,0,0.84,2.09,ipv4.download.thinkbroadband.com,3657,184.82.254.141,AIS-Fibre,Bangkok,speed,timeout waiting for SSTP data
-vpn605489791.opengw.net,1441,TH,Thailand,True,home,101,765267670,0.83,1.26,ipv4.download.thinkbroadband.com,3640,180.183.154.195,Advanced Wireless Network Company Limited,Bangkok,speed,timeout waiting for SSTP data
-vpn812934891.opengw.net,1837,TH,Thailand,True,home,4,0,0.77,1.99,ipv4.download.thinkbroadband.com,3740,58.136.80.242,AIS-Fibre,Chon Buri,speed,timeout waiting for SSTP data
-vpn859010009.opengw.net,1397,TH,Thailand,True,home,19,0,0.83,1.99,ipv4.download.thinkbroadband.com,3742,223.206.48.169,TRIPLETNET,Bang Lamung,speed,timeout waiting for SSTP data
-vpn313985146.opengw.net,5555,UA,Ukraine,True,dc,57,596858313,,1.9,,2781,31.43.129.131,Corbina Telecom Llc,Kyiv,speed,timeout waiting for SSTP data
-vpn161458544.opengw.net,1762,US,United States,True,dc,4,0,2.56,7.81,ipv4.download.thinkbroadband.com,2066,73.112.247.31,Comcast Cable Communications,Egg Harbor Township,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn288975910.opengw.net,1793,US,United States,True,dc,27,0,1.44,6.63,ipv4.download.thinkbroadband.com,2218,75.134.243.0,Charter Communications,Chicopee,speed,timeout waiting for SSTP data
-vpn321483021.opengw.net,1858,US,United States,True,,31,0,,,,1939,,,,info,PPP TCP connect timeout
-vpn420445663.opengw.net,1570,US,United States,True,home,94,150497670,2.58,,ipv4.download.thinkbroadband.com,2067,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
-vpn445617380.opengw.net,1841,US,United States,True,home,16,297571660,1.86,8.5,ipv4.download.thinkbroadband.com,2267,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn481128042.opengw.net,1547,US,United States,True,dc,33,0,,,,3779,71.74.246.47,Charter Communications,Stow,speed,PPP TCP connect timeout
-vpn488865103.opengw.net,1625,US,United States,True,dc,11,0,1.0,,ipv4.download.thinkbroadband.com,2064,68.193.4.74,Cablevision Systems Corp.,The Bronx,speed,timeout waiting for SSTP data
-vpn728385403.opengw.net,1949,US,United States,True,dc,57,0,1.62,,ipv4.download.thinkbroadband.com,2209,71.193.15.231,"Comcast Cable Communications, LLC",Sacramento,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn801494251.opengw.net,1929,US,United States,True,dc,90,0,2.7,22.54,ipv4.download.thinkbroadband.com,1809,47.188.79.92,Verizon Business,Lewisville,speed,timeout waiting for SSTP data
-vpn820407497.opengw.net,1258,US,United States,True,home,159,1000,1.24,1.5,ipv4.download.thinkbroadband.com,2446,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
-vpn885542106.opengw.net,1974,US,United States,True,dc,23,0,1.69,3.5,ipv4.download.thinkbroadband.com,2157,47.213.211.1,Suddenlink Communications,Greenwood,speed,timeout waiting for SSTP data
-vpn993195583.opengw.net,1612,US,United States,True,,24,0,1.07,5.55,ipv4.download.thinkbroadband.com,2225,,,,info,PPP TCP connect timeout
-vpn178239969.opengw.net,1634,VN,Viet Nam,True,home,171,0,,2.17,,3717,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn516642203.opengw.net,1548,VN,Viet Nam,True,home,17,0,,2.04,,4219,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
-vpn665155582.opengw.net,1337,VN,Viet Nam,True,home,17,0,,,,3625,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
-vpn680648840.opengw.net,1684,VN,Viet Nam,True,home,23,175231313,,1.72,,3580,1.52.150.46,FPTDYNAMICIP,Hanoi,speed,timeout waiting for SSTP data
-vpn709515351.opengw.net,1603,VN,Viet Nam,True,home,2,0,,1.89,,3584,42.115.104.200,FPT Telecom Company,Hanoi,speed,timeout waiting for SSTP data
-vpn771740154.opengw.net,1317,VN,Viet Nam,True,home,9,835956197,,1.92,,3595,1.53.33.58,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
-vpn809278086.opengw.net,1356,VN,Viet Nam,True,home,213,0,,,,3594,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn842914014.opengw.net,1329,VN,Viet Nam,True,home,17,0,,2.03,,3607,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
-vpn923730258.opengw.net,1343,VN,Viet Nam,True,home,13,1695216670,,1.92,,3660,113.22.125.144,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
-vpn949158831.opengw.net,1660,VN,Viet Nam,True,home,11,0,,1.43,,3543,42.118.231.23,FPT Telecom Company,Hanoi,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn982262633.opengw.net,1296,VN,Viet Nam,True,dc,161,1376769670,,2.02,,3552,115.75.13.5,VIETELxdsl,Bien Hoa,speed,timeout waiting for SSTP data
-vpn470255222.opengw.net,1324,AU,Australia,False,,0,0,,,,,,,,tcp,timed out
-vpn727329064.opengw.net,1821,AU,Australia,False,,0,0,,,,,,,,tcp,timed out
-vpn478254268.opengw.net,1619,ID,Indonesia,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
-vpn119456018.opengw.net,1926,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn934453056.opengw.net,1756,AR,Argentina,True,home,6,0,0.85,2.25,ipv4.download.thinkbroadband.com,3175,190.247.88.5,Telecom Argentina S.A,Don Torcuato,speed,timeout waiting for SSTP data
+vpn409309789.opengw.net,1893,AU,Australia,True,home,21,0,,1.64,,3645,120.154.25.87,Telstra Internet,Sydney,speed,TLS read timeout
+vpn817194643.opengw.net,1487,AU,Australia,True,home,171,0,0.59,,ipv4.download.thinkbroadband.com,3116,167.179.191.247,Aussie Broadband,Brisbane,speed,only 4691 bytes
+vpn396939205.opengw.net,1797,CA,Canada,True,dc,118,1880961037,1.15,5.55,ipv4.download.thinkbroadband.com,2396,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,249,7772646313,,,,2758,70.79.246.53,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn491348575.opengw.net,1697,CA,Canada,True,home,245,5603950670,0.9,,ipv4.download.thinkbroadband.com,1739,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn862822760.opengw.net,1726,CA,Canada,True,home,48,0,2.86,,ipv4.download.thinkbroadband.com,1329,142.126.207.243,Bell Canada,Orléans,speed,timeout waiting for SSTP data
+vpn622314572.opengw.net,1754,CO,Colombia,True,home,5,0,1.42,3.59,ipv4.download.thinkbroadband.com,1858,186.154.3.42,ETB - Colombia,Bogotá,speed,timeout waiting for SSTP data
+snmarron.opengw.net,992,FR,France,True,dc,115,2323895197,2.43,4.2,ipv4.download.thinkbroadband.com,2336,45.152.19.83,Adista SAS,Paris,speed,timeout waiting for SSTP data
+vpn377933331.opengw.net,1235,FR,France,True,home,143,0,2.88,5.21,ipv4.download.thinkbroadband.com,1882,82.232.16.94,Proxad / Free SAS,La Madeleine,speed,timeout waiting for SSTP data
+vpn546413545.opengw.net,1789,FR,France,True,dc,33,0,2.93,5.03,ipv4.download.thinkbroadband.com,1907,88.187.43.71,Proxad / Free SAS,Châtillon,speed,timeout waiting for SSTP data
+vpn853315731.opengw.net,1718,FR,France,True,home,10,0,1.59,4.55,ipv4.download.thinkbroadband.com,2321,86.206.138.121,France Telecom,Toulouse,speed,timeout waiting for SSTP data
+vpn237167023.opengw.net,1731,GB,United Kingdom,True,home,64,0,1.48,3.16,ipv4.download.thinkbroadband.com,1994,86.149.25.118,BT Public Internet Service,Rugby,speed,timeout waiting for SSTP data
+vpn714526585.opengw.net,1406,GB,United Kingdom,True,home,9,1000,2.77,4.85,ipv4.download.thinkbroadband.com,1948,84.68.240.192,Vodafone Limited,Glasgow,speed,timeout waiting for SSTP data
+diamondgnd.opengw.net,443,GD,Grenada,True,dc,3,2927442313,1.19,1.47,ipv4.download.thinkbroadband.com,2025,74.122.88.200,Columbus Communications Grenada Ltd.,Grenville,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn642353587.opengw.net,1855,HU,Hungary,True,,33,0,1.65,3.08,ipv4.download.thinkbroadband.com,2289,,,,info,PPP TCP connect timeout
+vpn680632222.opengw.net,1531,ID,Indonesia,True,home,47,0,,,,3680,118.137.235.16,Linknet-Fastnet ASN,Tangerang,speed,timeout waiting for SSTP data
+vpn359610091.opengw.net,995,IN,India,True,dc,15,0,,1.64,,3703,103.172.220.133,Wide Netcom India,Prayagraj,speed,timeout waiting for SSTP data
+vpn398736484.opengw.net,1723,IT,Italy,True,dc,261,351404510,1.99,3.74,ipv4.download.thinkbroadband.com,2125,45.89.183.66,Retelit Digital Services S.p.A.,Carrara,speed,timeout waiting for SSTP data
+2i6.opengw.net,443,JP,Japan,True,dc,204,673964793,0.78,,ipv4.download.thinkbroadband.com,2950,103.152.178.63,Ayao Takata,Tottori Shi,speed,timeout waiting for SSTP data
+laud.opengw.net,443,JP,Japan,True,dc,264,5501911461,1.31,2.62,ipv4.download.thinkbroadband.com,2847,187.15.134.96,GSL Networks Pty LTD,Tokyo,speed,timeout waiting for SSTP data
+vpn104320118.opengw.net,1453,JP,Japan,True,dc,45,0,0.85,2.68,ipv4.download.thinkbroadband.com,2613,219.54.189.18,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn104717671.opengw.net,1419,JP,Japan,True,dc,126,1697341660,,2.49,,2634,36.13.6.150,Kddi Corporation,Asaka,speed,timeout waiting for SSTP data
+vpn106236784.opengw.net,1475,JP,Japan,True,home,23,970465924,,,,2782,203.76.85.171,Kurashiki Cable TV,Kurashiki,speed,timeout waiting for SSTP data
+vpn108030929.opengw.net,1940,JP,Japan,True,dc,35,897099660,0.77,2.37,ipv4.download.thinkbroadband.com,3069,118.156.222.242,Kddi Corporation,Adachi,speed,timeout waiting for SSTP data
+vpn110472687.opengw.net,1418,JP,Japan,True,dc,12,0,0.49,1.49,ipv4.download.thinkbroadband.com,3057,36.12.228.153,Kddi Corporation,Tagara,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn110639311.opengw.net,1764,JP,Japan,True,dc,174,2898976461,,,,3076,106.153.16.152,Kddi Corporation,Kanazawa,speed,timeout waiting for SSTP data
+vpn133034159.opengw.net,1276,JP,Japan,True,dc,1,777142313,0.8,,ipv4.download.thinkbroadband.com,2648,58.87.159.114,Sony Network Communications Inc,Narashino Shi,speed,only 4687 bytes
+vpn138801186.opengw.net,1671,JP,Japan,True,dc,55,0,0.4,2.51,ipv4.download.thinkbroadband.com,2871,59.143.36.99,DION (KDDI CORPORATION),Chiyoda City,speed,timeout waiting for SSTP data
+vpn147580804.opengw.net,1234,JP,Japan,True,home,161,1079078987,0.84,,ipv4.download.thinkbroadband.com,3243,60.99.101.110,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn149232523.opengw.net,1270,JP,Japan,True,home,1,333690313,0.84,2.56,ipv4.download.thinkbroadband.com,2676,122.134.216.49,NEC BIGLOBE Ltd.,Inzai,speed,timeout waiting for SSTP data
+vpn150365618.opengw.net,1680,JP,Japan,True,dc,1,596858313,0.84,2.47,ipv4.download.thinkbroadband.com,3257,60.73.48.68,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn152857105.opengw.net,1924,JP,Japan,True,dc,77,1488794510,0.46,2.63,ipv4.download.thinkbroadband.com,2631,222.6.221.181,Kddi Corporation,Noda,speed,timeout waiting for SSTP data
+vpn156555613.opengw.net,1386,JP,Japan,True,dc,51,0,0.77,2.54,ipv4.download.thinkbroadband.com,2619,106.156.229.156,Kddi Corporation,Kiryū,speed,timeout waiting for SSTP data
+vpn167421173.opengw.net,1771,JP,Japan,True,dc,10,239791197,0.85,2.67,ipv4.download.thinkbroadband.com,3229,122.16.186.38,NTT Communications Corporation,Chiba,speed,timeout waiting for SSTP data
+vpn176867213.opengw.net,1334,JP,Japan,True,dc,71,601423811,0.34,0.87,ipv4.download.thinkbroadband.com,3555,101.111.238.162,its communications Inc.,Saginuma,speed,TLS read timeout
+vpn176878445.opengw.net,1393,JP,Japan,True,dc,53,206917461,0.8,2.35,ipv4.download.thinkbroadband.com,3332,60.71.4.56,SoftBank Corp.,Oyama,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn196889402.opengw.net,1896,JP,Japan,True,dc,73,448123267,0.8,2.34,ipv4.download.thinkbroadband.com,2987,180.16.35.7,NTT Communications Corporation,Fukuoka,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn213335463.opengw.net,1601,JP,Japan,True,dc,160,416457313,0.76,1.81,ipv4.download.thinkbroadband.com,2640,111.111.20.245,Kddi Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn219429935.opengw.net,1640,JP,Japan,True,home,18,216153660,,2.44,,2752,180.198.201.15,"Chubu Telecommunications Company, Inc.",Nagoya,speed,timeout waiting for SSTP data
+vpn221983504.opengw.net,1299,JP,Japan,True,dc,61,125499461,0.66,2.23,ipv4.download.thinkbroadband.com,3180,125.29.103.65,DION (KDDI CORPORATION),Hyakuninchō,speed,timeout waiting for SSTP data
+vpn223447734.opengw.net,1655,JP,Japan,True,home,55,0,0.4,1.13,ipv4.download.thinkbroadband.com,2884,60.110.57.205,SoftBank Corp.,Kōnan,speed,TLS read timeout
+vpn225306834.opengw.net,1935,JP,Japan,True,home,17,0,,1.07,,3623,119.230.255.73,OPTAGE Inc.,Torimichō,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn240954549.opengw.net,1273,JP,Japan,True,dc,68,1073231609,0.85,,ipv4.download.thinkbroadband.com,3261,221.34.8.163,SoftBank Corp.,Minato,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn254588575.opengw.net,1856,JP,Japan,True,dc,247,7732493987,0.79,2.8,ipv4.download.thinkbroadband.com,2934,159.28.242.14,Sony Network Communications Inc,Arakawa,speed,timeout waiting for SSTP data
+vpn254625614.opengw.net,1728,JP,Japan,True,home,20,252272313,0.82,2.54,ipv4.download.thinkbroadband.com,2689,118.106.215.226,"Chubu Telecommunications Company, Inc.",Toyohashi,speed,timeout waiting for SSTP data
+vpn256949185.opengw.net,1282,JP,Japan,True,home,64,0,,,,3057,133.155.30.179,"ITEC Hankyu Hanshin Co., Ltd.",Sakuragawa,speed,TLS read timeout
+vpn258242456.opengw.net,1659,JP,Japan,True,dc,212,4055596507,0.26,1.89,ipv4.download.thinkbroadband.com,2744,113.154.38.15,DION (KDDI CORPORATION),Kameido,speed,TLS read timeout
+vpn258563631.opengw.net,1423,JP,Japan,True,home,30,0,0.7,,ipv4.download.thinkbroadband.com,2596,153.232.32.101,NTT Communications Corporation,Tokyo,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn259839631.opengw.net,1624,JP,Japan,True,dc,32,216153660,0.81,2.79,ipv4.download.thinkbroadband.com,2692,147.192.116.48,Sony Network Communications Inc,Moriya,speed,timeout waiting for SSTP data
+vpn284288740.opengw.net,1340,JP,Japan,True,home,47,0,0.83,2.67,ipv4.download.thinkbroadband.com,2630,118.104.237.87,"Chubu Telecommunications Company, Inc.",Nagoya,speed,timeout waiting for SSTP data
+vpn284945165.opengw.net,1676,JP,Japan,True,dc,29,1596702307,0.43,2.59,ipv4.download.thinkbroadband.com,2775,211.14.226.154,KATCH Network Inc.,Kariya,speed,timeout waiting for SSTP data
+vpn285486729.opengw.net,1291,JP,Japan,True,dc,68,103537267,0.47,2.57,ipv4.download.thinkbroadband.com,3189,116.82.239.43,Sony Network Communications Inc,Nagoya,speed,timeout waiting for SSTP data
+vpn291007099.opengw.net,1522,JP,Japan,True,home,17,0,0.68,2.67,ipv4.download.thinkbroadband.com,2710,126.62.77.28,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn297437138.opengw.net,1648,JP,Japan,True,dc,4,175231313,0.77,2.6,ipv4.download.thinkbroadband.com,2658,106.165.34.211,Kddi Corporation,Koga,speed,timeout waiting for SSTP data
+vpn304914558.opengw.net,1366,JP,Japan,True,home,38,0,0.77,2.35,ipv4.download.thinkbroadband.com,3000,118.110.46.104,BIGLOBE Inc.,Osaka,speed,timeout waiting for SSTP data
+vpn306037816.opengw.net,1724,JP,Japan,True,dc,233,1529113670,0.78,2.65,ipv4.download.thinkbroadband.com,2764,59.142.40.235,DION (KDDI CORPORATION),Osaka,speed,timeout waiting for SSTP data
+vpn307414701.opengw.net,1481,JP,Japan,True,dc,12,0,0.8,2.75,ipv4.download.thinkbroadband.com,3099,59.138.72.186,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
+vpn308777803.opengw.net,1247,JP,Japan,True,home,12,0,0.81,2.79,ipv4.download.thinkbroadband.com,3182,210.147.155.135,BIGLOBE Inc.,Kameido,speed,timeout waiting for SSTP data
+vpn311200465.opengw.net,1387,JP,Japan,True,dc,23,0,0.76,2.69,ipv4.download.thinkbroadband.com,2923,59.138.1.219,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
+vpn311904526.opengw.net,1377,JP,Japan,True,dc,200,2036911924,0.83,,ipv4.download.thinkbroadband.com,2675,60.122.72.195,SoftBank Corp.,Minato-ku,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn313136357.opengw.net,1253,JP,Japan,True,dc,13,1879188670,0.64,,ipv4.download.thinkbroadband.com,3442,118.156.137.250,Kddi Corporation,Kanamechō,speed,only 4687 bytes
+vpn315489405.opengw.net,1604,JP,Japan,True,home,1,0,0.83,2.72,ipv4.download.thinkbroadband.com,2807,121.87.149.92,OPTAGE Inc.,Hineno,speed,timeout waiting for SSTP data
+vpn318278401.opengw.net,1294,JP,Japan,True,dc,38,0,0.83,,ipv4.download.thinkbroadband.com,2695,60.91.128.15,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn319917391.opengw.net,1646,JP,Japan,True,home,69,1686818924,0.79,2.28,ipv4.download.thinkbroadband.com,3263,121.107.15.233,Kddi Corporation,Narashino Shi,speed,timeout waiting for SSTP data
+vpn327481064.opengw.net,1230,JP,Japan,True,dc,58,125499461,0.84,,ipv4.download.thinkbroadband.com,2647,60.95.76.42,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn329987705.opengw.net,1483,JP,Japan,True,dc,36,1517728660,0.78,2.57,ipv4.download.thinkbroadband.com,3440,120.74.54.109,Sony Network Communications Inc,Kyoto,speed,timeout waiting for SSTP data
+vpn334775606.opengw.net,1215,JP,Japan,True,dc,142,1332291838,,2.59,,2779,60.132.252.39,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn337946909.opengw.net,1282,JP,Japan,True,dc,192,0,0.28,2.06,ipv4.download.thinkbroadband.com,3299,60.132.214.64,SoftBank Corp.,Minato-ku,speed,TLS read timeout
+vpn342403714.opengw.net,1992,JP,Japan,True,home,6,216153660,,,,3341,119.150.56.180,"ASAHI Net, Inc.",Kawaguchi,speed,timeout waiting for SSTP data
+vpn345560266.opengw.net,1440,JP,Japan,True,dc,243,0,0.82,2.43,ipv4.download.thinkbroadband.com,3298,221.49.38.126,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn349283646.opengw.net,1800,JP,Japan,True,home,74,93515764,0.4,2.53,ipv4.download.thinkbroadband.com,2886,180.198.220.50,"Chubu Telecommunications Company, Inc.",Gifu,speed,timeout waiting for SSTP data
+vpn349489107.opengw.net,1826,JP,Japan,True,home,59,81418968,0.8,2.65,ipv4.download.thinkbroadband.com,2673,126.75.155.146,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn350871054.opengw.net,1592,JP,Japan,True,home,16,123538283,0.85,2.58,ipv4.download.thinkbroadband.com,2611,126.141.19.65,SoftBank Corp.,Minato-ku,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn352310698.opengw.net,1755,JP,Japan,True,dc,34,0,0.49,2.6,ipv4.download.thinkbroadband.com,2936,106.176.25.38,Kddi Corporation,Higashiikebukuro,speed,timeout waiting for SSTP data
+vpn355703068.opengw.net,1752,JP,Japan,True,dc,141,321209197,0.86,,ipv4.download.thinkbroadband.com,3206,60.86.178.76,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn356607128.opengw.net,1617,JP,Japan,True,dc,178,1202490313,0.82,2.48,ipv4.download.thinkbroadband.com,3028,180.198.151.58,"Chubu Telecommunications Company, Inc.",Kakamigahara,speed,timeout waiting for SSTP data
+vpn365690426.opengw.net,1729,JP,Japan,True,home,39,0,,,,2721,180.53.69.80,NTT Communications Corporation,Bukkōchō,speed,timeout waiting for SSTP data
+vpn373113722.opengw.net,1412,JP,Japan,True,dc,4,0,0.43,2.46,ipv4.download.thinkbroadband.com,3281,43.233.105.3,ARTERIA Networks Corporation,Ichikawa,speed,timeout waiting for SSTP data
+vpn379611862.opengw.net,1357,JP,Japan,True,home,20,801386267,0.85,2.72,ipv4.download.thinkbroadband.com,2790,153.203.73.29,NTT Communications Corporation,Osaka,speed,timeout waiting for SSTP data
+vpn385114327.opengw.net,1797,JP,Japan,True,dc,229,1574714924,0.83,2.74,ipv4.download.thinkbroadband.com,3215,121.3.173.85,Sony Network Communications Inc.,Ebara,speed,timeout waiting for SSTP data
+vpn389621244.opengw.net,1338,JP,Japan,True,dc,150,514747234,,2.64,,3113,124.219.147.24,Sony Network Communications Inc.,Edogawa,speed,timeout waiting for SSTP data
+vpn390088297.opengw.net,995,JP,Japan,True,home,214,874774313,,,,3043,114.163.101.144,NTT Communications Corporation,Machida,speed,TLS read timeout
+vpn393802235.opengw.net,1908,JP,Japan,True,home,2,26420740,0.78,,ipv4.download.thinkbroadband.com,2736,14.132.31.103,"Chubu Telecommunications Company, Inc.",Komaki,speed,only 4687 bytes
+vpn393849744.opengw.net,1903,JP,Japan,True,dc,221,3635768350,0.38,2.44,ipv4.download.thinkbroadband.com,2809,60.108.221.44,SoftBank Corp.,Minato-ku,speed,TLS read timeout
+vpn394007501.opengw.net,1903,JP,Japan,True,dc,81,796227286,,1.72,,2725,106.168.67.207,Kddi Corporation,Yokohama,speed,timeout waiting for SSTP data
+vpn397250750.opengw.net,1460,JP,Japan,True,home,151,1513062367,0.51,1.22,ipv4.download.thinkbroadband.com,2815,150.249.55.99,Sony Network Communications Inc.,Abiko,speed,timeout waiting for SSTP data
+vpn400267652.opengw.net,1283,JP,Japan,True,dc,3,0,0.82,,ipv4.download.thinkbroadband.com,2703,60.127.31.208,SoftBank Corp.,Niigata,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn413896691.opengw.net,1472,JP,Japan,True,dc,6,4030161197,0.77,2.56,ipv4.download.thinkbroadband.com,2673,59.129.41.98,Kddi Corporation,Tama,speed,timeout waiting for SSTP data
+vpn416390555.opengw.net,1204,JP,Japan,True,home,48,0,0.46,2.62,ipv4.download.thinkbroadband.com,2763,221.103.122.118,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn418693954.opengw.net,1983,JP,Japan,True,home,19,0,0.45,1.23,ipv4.download.thinkbroadband.com,2598,113.36.110.42,ARTERIA Networks Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn433650989.opengw.net,1903,JP,Japan,True,dc,161,1240098461,0.59,2.32,ipv4.download.thinkbroadband.com,3224,114.19.166.236,DION (KDDI CORPORATION),Kurosunadai,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn440551613.opengw.net,1591,JP,Japan,True,home,177,0,0.43,2.54,ipv4.download.thinkbroadband.com,2665,126.21.9.136,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn449287030.opengw.net,995,JP,Japan,True,home,191,596858313,0.68,,ipv4.download.thinkbroadband.com,3032,114.163.101.144,NTT Communications Corporation,Machida,speed,only 4688 bytes
+vpn449972528.opengw.net,1917,JP,Japan,True,dc,69,109977843,0.69,2.34,ipv4.download.thinkbroadband.com,2846,60.71.44.227,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn462278742.opengw.net,1465,JP,Japan,True,dc,251,3203859267,,,,3421,115.37.56.228,"Chubu Telecommunications Company, Inc.",Nisshin,speed,EOF during TLS handshake
+vpn463711899.opengw.net,1551,JP,Japan,True,dc,16,0,0.8,2.29,ipv4.download.thinkbroadband.com,2619,223.132.252.176,So-net Entertainment Corporation,Nakano City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn464496826.opengw.net,1671,JP,Japan,True,home,75,77041374,0.82,2.53,ipv4.download.thinkbroadband.com,2657,126.108.192.48,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn468416634.opengw.net,1667,JP,Japan,True,home,38,0,0.51,2.79,ipv4.download.thinkbroadband.com,2588,125.197.96.63,BIGLOBE Inc.,Tōyō,speed,timeout waiting for SSTP data
+vpn468833361.opengw.net,1259,JP,Japan,True,dc,4,252272313,0.81,,ipv4.download.thinkbroadband.com,2630,60.108.251.162,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn470489867.opengw.net,1490,JP,Japan,True,dc,31,117217609,0.76,1.23,ipv4.download.thinkbroadband.com,3588,149.54.201.110,"ITEC HANKYU HANSHIN CO., LTD.",Itami,speed,timeout waiting for SSTP data
+vpn475680815.opengw.net,1376,JP,Japan,True,dc,74,3121760811,0.81,2.48,ipv4.download.thinkbroadband.com,2801,126.34.160.86,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn479162981.opengw.net,1744,JP,Japan,True,dc,48,0,0.43,2.6,ipv4.download.thinkbroadband.com,2858,180.4.89.81,NTT Communications Corporation,Suzuka,speed,timeout waiting for SSTP data
+vpn479407213.opengw.net,1367,JP,Japan,True,dc,40,0,0.74,,ipv4.download.thinkbroadband.com,2864,36.13.158.166,Kddi Corporation,Ogura,speed,timeout waiting for SSTP data
+vpn481575539.opengw.net,1425,JP,Japan,True,home,21,1226966811,0.49,2.75,ipv4.download.thinkbroadband.com,2624,180.144.148.219,OPTAGE Inc.,Hirakata,speed,timeout waiting for SSTP data
+vpn482319525.opengw.net,1676,JP,Japan,True,dc,26,0,0.48,2.73,ipv4.download.thinkbroadband.com,2688,60.96.54.34,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn487722457.opengw.net,1778,JP,Japan,True,home,232,1004626197,0.84,2.35,ipv4.download.thinkbroadband.com,3186,180.53.106.100,NTT Communications Corporation,Yokohama,speed,timeout waiting for SSTP data
+vpn495179031.opengw.net,1426,JP,Japan,True,dc,73,191395843,0.78,2.6,ipv4.download.thinkbroadband.com,3298,119.244.114.221,BIGLOBE Inc.,Fukuoka,speed,timeout waiting for SSTP data
+vpn500578298.opengw.net,1538,JP,Japan,True,dc,47,835956197,0.76,1.22,ipv4.download.thinkbroadband.com,2648,118.156.130.103,Kddi Corporation,Maenochō,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn511544335.opengw.net,1841,JP,Japan,True,home,63,726039267,0.44,2.65,ipv4.download.thinkbroadband.com,2816,180.145.119.77,OPTAGE Inc.,Neyagawa,speed,TLS read timeout
+vpn514413293.opengw.net,1412,JP,Japan,True,home,105,531805510,0.84,2.85,ipv4.download.thinkbroadband.com,3165,110.67.129.31,Sony Network Communications Inc,Kokuryōchō,speed,timeout waiting for SSTP data
+vpn520620934.opengw.net,1278,JP,Japan,True,home,16,0,0.76,1.82,ipv4.download.thinkbroadband.com,2628,125.53.59.79,DION (KDDI CORPORATION),Adachi,speed,timeout waiting for SSTP data
+vpn527341570.opengw.net,1600,JP,Japan,True,dc,6,0,0.84,2.65,ipv4.download.thinkbroadband.com,2626,219.54.205.137,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn528064170.opengw.net,1955,JP,Japan,True,home,58,0,0.86,2.74,ipv4.download.thinkbroadband.com,2725,112.70.251.160,OPTAGE Inc.,Kyoto,speed,timeout waiting for SSTP data
+vpn528768743.opengw.net,1205,JP,Japan,True,dc,55,2209603461,0.61,,ipv4.download.thinkbroadband.com,2990,112.68.252.129,OPTAGE Inc.,Hirakata,speed,timeout waiting for SSTP data
+vpn534120936.opengw.net,1998,JP,Japan,True,dc,2,252272313,0.77,2.75,ipv4.download.thinkbroadband.com,2595,106.161.34.210,Kddi Corporation,Nerima City,speed,timeout waiting for SSTP data
+vpn544980346.opengw.net,1910,JP,Japan,True,dc,29,0,0.79,,ipv4.download.thinkbroadband.com,4134,111.234.171.25,"ASAHI Net, Inc.",Funabashi,speed,timeout waiting for SSTP data
+vpn550739592.opengw.net,1554,JP,Japan,True,home,3,0,0.75,2.44,ipv4.download.thinkbroadband.com,2892,121.104.130.103,DION (KDDI CORPORATION),Odawara,speed,timeout waiting for SSTP data
+vpn550964176.opengw.net,995,JP,Japan,True,home,57,0,,,,3646,125.14.179.248,JCOM Co,Asagayakita,speed,timeout waiting for SSTP data
+vpn553734099.opengw.net,1855,JP,Japan,True,dc,61,213972262,0.69,2.17,ipv4.download.thinkbroadband.com,2841,111.107.47.57,Kddi Corporation,Esu,speed,timeout waiting for SSTP data
+vpn555510505.opengw.net,1982,JP,Japan,True,dc,38,0,,2.65,,2686,60.95.184.243,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn565794336.opengw.net,1637,JP,Japan,True,dc,1,0,0.82,2.7,ipv4.download.thinkbroadband.com,2616,126.92.111.173,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn570604960.opengw.net,1868,JP,Japan,True,dc,241,2311642670,0.79,1.05,ipv4.download.thinkbroadband.com,2842,36.2.152.214,ARTERIA Networks Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn578671283.opengw.net,1833,JP,Japan,True,dc,19,175231313,0.76,2.53,ipv4.download.thinkbroadband.com,2714,27.89.23.138,Kddi Corporation,Ōtsu,speed,timeout waiting for SSTP data
+vpn579347997.opengw.net,1606,JP,Japan,True,dc,6,563933311,0.74,2.69,ipv4.download.thinkbroadband.com,2936,118.240.129.23,Sony Network Communications Inc,Tokyo,speed,timeout waiting for SSTP data
+vpn584377130.opengw.net,1822,JP,Japan,True,dc,36,2805759670,0.52,1.74,ipv4.download.thinkbroadband.com,2578,14.14.148.93,TTV,Tama,speed,timeout waiting for SSTP data
+vpn587729045.opengw.net,1871,JP,Japan,True,home,3,0,0.83,2.59,ipv4.download.thinkbroadband.com,3274,126.66.196.114,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn590952084.opengw.net,1241,JP,Japan,True,dc,22,139112660,0.75,2.62,ipv4.download.thinkbroadband.com,2652,27.92.196.60,Kddi Corporation,Fussa,speed,timeout waiting for SSTP data
+vpn591509589.opengw.net,1944,JP,Japan,True,dc,61,454563843,0.34,,ipv4.download.thinkbroadband.com,2702,113.154.67.10,DION (KDDI CORPORATION),Ichikawa,speed,timeout waiting for SSTP data
+vpn592778118.opengw.net,1807,JP,Japan,True,dc,9,0,0.83,1.19,ipv4.download.thinkbroadband.com,2896,153.195.183.76,NTT Communications Corporation,Funabashi,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn595476537.opengw.net,1405,JP,Japan,True,home,58,13585425,0.82,2.56,ipv4.download.thinkbroadband.com,3104,118.106.229.134,"Chubu Telecommunications Company, Inc.",Kariya,speed,timeout waiting for SSTP data
+vpn603234016.opengw.net,1768,JP,Japan,True,dc,258,3709245654,,2.14,,2841,220.109.55.183,NTT Communications Corporation,Sapporo,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn603860794.opengw.net,1704,JP,Japan,True,dc,3,0,0.82,2.83,ipv4.download.thinkbroadband.com,2576,153.242.195.138,NTT Communications Corporation,Edogawa,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn604676767.opengw.net,1463,JP,Japan,True,home,2,0,0.82,2.76,ipv4.download.thinkbroadband.com,3167,180.53.88.29,NTT Communications Corporation,Fujisawa,speed,timeout waiting for SSTP data
+vpn608698995.opengw.net,995,JP,Japan,True,home,9,0,0.83,,ipv4.download.thinkbroadband.com,2634,219.28.199.191,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn615046637.opengw.net,1341,JP,Japan,True,home,196,874774313,,2.64,,2650,133.203.26.64,BIGLOBE Inc.,Nakano City,speed,timeout waiting for SSTP data
+vpn621007110.opengw.net,1891,JP,Japan,True,home,23,239791197,0.81,,ipv4.download.thinkbroadband.com,3249,60.135.113.200,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn630461743.opengw.net,1378,JP,Japan,True,dc,223,1378616374,0.73,,ipv4.download.thinkbroadband.com,2861,223.133.135.144,Sony Network Communications Inc,Komaki,speed,timeout waiting for SSTP data
+vpn635273976.opengw.net,1677,JP,Japan,True,home,57,5119090510,0.43,2.59,ipv4.download.thinkbroadband.com,2743,61.21.129.143,"JCOM Co., Ltd.",Edogawa City,speed,timeout waiting for SSTP data
+vpn660751848.opengw.net,995,JP,Japan,True,home,22,0,0.76,2.41,ipv4.download.thinkbroadband.com,2709,210.235.46.232,"IMIZU CABLE NETWORK CO., LTD.",Imizu Shi,speed,timeout waiting for SSTP data
+vpn661982.opengw.net,7551,JP,Japan,True,dc,254,0,0.69,2.53,ipv4.download.thinkbroadband.com,2612,14.10.120.193,Kddi Corporation,Amagasaki,speed,timeout waiting for SSTP data
+vpn664227637.opengw.net,1988,JP,Japan,True,dc,10,344586968,0.74,2.67,ipv4.download.thinkbroadband.com,2656,60.90.73.13,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn667739311.opengw.net,995,JP,Japan,True,home,55,470085461,,,,3047,119.173.142.31,"JCOM Co., Ltd.",Nukui,speed,TLS read timeout
+vpn671350283.opengw.net,1820,JP,Japan,True,home,213,252272313,0.82,2.83,ipv4.download.thinkbroadband.com,2544,153.166.63.67,NTT Communications Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn673622597.opengw.net,1592,JP,Japan,True,dc,77,308956670,0.82,2.68,ipv4.download.thinkbroadband.com,2655,60.121.223.189,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn679329164.opengw.net,1768,JP,Japan,True,home,93,64601654,0.79,2.35,ipv4.download.thinkbroadband.com,3005,223.216.65.75,NTT Communications Corporation,Kumamoto,speed,timeout waiting for SSTP data
+vpn698111062.opengw.net,1727,JP,Japan,True,dc,5,933218313,0.82,,ipv4.download.thinkbroadband.com,2624,60.153.240.76,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn699884073.opengw.net,1556,JP,Japan,True,home,160,874774313,0.85,2.63,ipv4.download.thinkbroadband.com,2696,60.103.48.50,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn702077810.opengw.net,1390,JP,Japan,True,dc,4,0,0.87,2.68,ipv4.download.thinkbroadband.com,2627,218.112.80.95,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn711674780.opengw.net,1603,JP,Japan,True,dc,263,7772179197,0.69,2.08,ipv4.download.thinkbroadband.com,3063,124.32.30.64,ARTERIA Networks Corporation,Higashiosaka,speed,timeout waiting for SSTP data
+vpn711677985.opengw.net,1730,JP,Japan,True,dc,31,6731289313,0.83,,ipv4.download.thinkbroadband.com,2749,60.126.0.2,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn721529125.opengw.net,1896,JP,Japan,True,dc,221,1667783987,0.82,2.58,ipv4.download.thinkbroadband.com,2677,219.211.237.23,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn722645980.opengw.net,1847,JP,Japan,True,dc,27,0,0.79,2.63,ipv4.download.thinkbroadband.com,2672,60.74.4.175,SoftBank Corp.,Kasaoka,speed,timeout waiting for SSTP data
+vpn727714043.opengw.net,1312,JP,Japan,True,home,9,1301708313,0.78,2.69,ipv4.download.thinkbroadband.com,2655,60.84.21.126,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn736504438.opengw.net,1834,JP,Japan,True,home,39,173725286,0.81,2.64,ipv4.download.thinkbroadband.com,2583,126.21.58.15,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn736640607.opengw.net,1772,JP,Japan,True,home,2,763530313,0.34,2.59,ipv4.download.thinkbroadband.com,2697,121.85.136.212,OPTAGE Inc.,Sakai,speed,timeout waiting for SSTP data
+vpn738369133.opengw.net,1960,JP,Japan,True,home,31,538844609,0.59,,ipv4.download.thinkbroadband.com,3256,126.129.163.110,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn746169971.opengw.net,1806,JP,Japan,True,home,162,1245000482,,,,2873,118.16.55.224,NTT Communications Corporation,Hiroshima,speed,timeout waiting for SSTP data
+vpn747396066.opengw.net,1270,JP,Japan,True,dc,1,0,0.77,2.7,ipv4.download.thinkbroadband.com,2592,106.177.161.112,Kddi Corporation,Omitama,speed,timeout waiting for SSTP data
+vpn748367065.opengw.net,1642,JP,Japan,True,home,161,289684461,0.64,2.68,ipv4.download.thinkbroadband.com,2539,60.150.170.138,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn753423835.opengw.net,1572,JP,Japan,True,,12,0,,,,2990,,,,info,PPP TCP connect timeout
+vpn757848378.opengw.net,1362,JP,Japan,True,dc,136,6904511670,0.69,2.71,ipv4.download.thinkbroadband.com,2667,59.129.4.77,Kddi Corporation,Sakaechō,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn758610310.opengw.net,1891,JP,Japan,True,dc,30,0,0.86,2.81,ipv4.download.thinkbroadband.com,2810,114.178.90.182,NTT Communications Corporation,Imai,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn760147126.opengw.net,1502,JP,Japan,True,dc,160,1542809286,0.38,2.57,ipv4.download.thinkbroadband.com,2618,27.95.227.170,Kddi Corporation,Shimotsuruma,speed,timeout waiting for SSTP data
+vpn761093832.opengw.net,1958,JP,Japan,True,home,146,1574714924,0.63,1.76,ipv4.download.thinkbroadband.com,3334,121.102.145.28,Internet Initiative Japan Inc.,Tokyo,speed,timeout waiting for SSTP data
+vpn762670417.opengw.net,1989,JP,Japan,True,home,48,0,0.32,0.92,ipv4.download.thinkbroadband.com,3127,160.13.82.223,Internet Initiative Japan Inc.,Tokyo,speed,timeout waiting for SSTP data
+vpn765536599.opengw.net,1797,JP,Japan,True,home,207,762556429,0.75,2.15,ipv4.download.thinkbroadband.com,3065,118.109.228.227,BIGLOBE Inc.,Sapporo,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn774927062.opengw.net,1776,JP,Japan,True,home,134,333690313,0.84,,ipv4.download.thinkbroadband.com,2571,115.37.56.240,"Chubu Telecommunications Company, Inc.",Nisshin,speed,only 4687 bytes
+vpn800952121.opengw.net,1730,JP,Japan,True,home,160,0,0.46,2.7,ipv4.download.thinkbroadband.com,2945,106.139.130.246,Kddi Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn819073110.opengw.net,1460,JP,Japan,True,dc,7,403976197,0.78,,ipv4.download.thinkbroadband.com,3281,175.129.177.154,Kddi Corporation,Ogura,speed,only 4697 bytes
+vpn839240895.opengw.net,1806,JP,Japan,True,home,55,115514307,,2.51,,2696,118.16.55.224,NTT Communications Corporation,Hiroshima,speed,timeout waiting for SSTP data
+vpn841038279.opengw.net,1287,JP,Japan,True,dc,68,369815924,0.83,,ipv4.download.thinkbroadband.com,2688,126.214.203.87,SoftBank Corp.,Minato,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn847902032.opengw.net,1914,JP,Japan,True,dc,1,0,0.84,2.63,ipv4.download.thinkbroadband.com,2735,118.105.178.39,"Chubu Telecommunications Company, Inc.",Nagoya,speed,timeout waiting for SSTP data
+vpn849797263.opengw.net,1368,JP,Japan,True,home,17,0,0.46,2.68,ipv4.download.thinkbroadband.com,2621,113.147.89.151,DION (KDDI CORPORATION),Kamikodanaka,speed,timeout waiting for SSTP data
+vpn849985359.opengw.net,1773,JP,Japan,True,dc,28,150497670,0.76,2.65,ipv4.download.thinkbroadband.com,2688,175.132.127.244,Kddi Corporation,Kawaguchi,speed,timeout waiting for SSTP data
+vpn851348410.opengw.net,1241,JP,Japan,True,dc,24,321209197,0.85,2.68,ipv4.download.thinkbroadband.com,2658,60.95.67.209,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn851985116.opengw.net,1622,JP,Japan,True,dc,1,0,0.78,2.62,ipv4.download.thinkbroadband.com,2722,202.239.201.40,ARTERIA Networks Corporation,Chiyoda City,speed,timeout waiting for SSTP data
+vpn854025244.opengw.net,1615,JP,Japan,True,home,162,391723670,0.83,2.68,ipv4.download.thinkbroadband.com,2674,60.125.195.98,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn858819988.opengw.net,1257,JP,Japan,True,dc,17,1577655843,0.81,,ipv4.download.thinkbroadband.com,2615,110.67.14.151,Sony Network Communications Inc,Funabashi,speed,timeout waiting for SSTP data
+vpn875043530.opengw.net,995,JP,Japan,True,home,29,48458461,0.75,2.53,ipv4.download.thinkbroadband.com,2775,121.105.65.117,DION (KDDI CORPORATION),Togashira,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn876748329.opengw.net,1740,JP,Japan,True,dc,214,4240601271,,1.41,,3495,175.128.18.25,Kddi Corporation,Ōshū,speed,timeout waiting for SSTP data
+vpn877821761.opengw.net,1222,JP,Japan,True,dc,96,908484670,0.76,2.52,ipv4.download.thinkbroadband.com,2793,106.150.251.198,Kddi Corporation,Funabashi,speed,timeout waiting for SSTP data
+vpn891849150.opengw.net,1895,JP,Japan,True,dc,8,0,0.79,2.62,ipv4.download.thinkbroadband.com,3261,118.104.103.185,"Chubu Telecommunications Company, Inc.",Toyohashi,speed,timeout waiting for SSTP data
+vpn892785171.opengw.net,1209,JP,Japan,True,home,151,0,0.28,1.08,ipv4.download.thinkbroadband.com,2889,110.67.13.220,Sony Network Communications Inc,Funabashi,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn898436612.opengw.net,1507,JP,Japan,True,home,38,731987609,0.83,2.77,ipv4.download.thinkbroadband.com,2622,126.124.246.43,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn902538745.opengw.net,1237,JP,Japan,True,home,3,175231313,0.75,2.61,ipv4.download.thinkbroadband.com,2642,222.11.3.103,DION (KDDI CORPORATION),Tōgane,speed,timeout waiting for SSTP data
+vpn911251431.opengw.net,1661,JP,Japan,True,home,46,228786654,0.83,2.77,ipv4.download.thinkbroadband.com,2707,126.59.94.17,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn914058380.opengw.net,1296,JP,Japan,True,dc,48,353845337,0.8,2.44,ipv4.download.thinkbroadband.com,2719,60.109.54.100,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn928190785.opengw.net,1284,JP,Japan,True,home,46,279699307,0.73,,ipv4.download.thinkbroadband.com,3369,133.218.38.202,Internet Initiative Japan Inc.,Tokyo,speed,timeout waiting for SSTP data
+vpn928700309.opengw.net,1894,JP,Japan,True,home,60,0,0.85,,ipv4.download.thinkbroadband.com,2709,60.86.187.164,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn933086634.opengw.net,1958,JP,Japan,True,dc,15,0,0.82,2.7,ipv4.download.thinkbroadband.com,3245,60.119.210.134,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn933450169.opengw.net,1309,JP,Japan,True,dc,179,626772307,,,,3321,106.153.7.87,Kddi Corporation,Sakura,speed,only 4676 bytes
+vpn934350931.opengw.net,1270,JP,Japan,True,dc,32,194258609,,2.38,,2677,106.159.47.126,Kddi Corporation,Toride,speed,timeout waiting for SSTP data
+vpn938522983.opengw.net,1822,JP,Japan,True,home,149,337910286,0.84,2.64,ipv4.download.thinkbroadband.com,3060,180.29.42.201,NTT Communications Corporation,Osaka,speed,timeout waiting for SSTP data
+vpn944078823.opengw.net,1918,JP,Japan,True,dc,35,0,,,,3955,139.101.173.133,"Kintetsu Cable Network Co., Ltd.",Kujōchō,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn947610909.opengw.net,5555,JP,Japan,True,dc,219,3915869461,0.8,,ipv4.download.thinkbroadband.com,2774,126.235.87.202,SoftBank Corp.,Minato,speed,[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1018)
+vpn948951892.opengw.net,1329,JP,Japan,True,dc,2,848437313,0.82,2.7,ipv4.download.thinkbroadband.com,2589,60.134.20.213,SoftBank Corp.,Minato-ku,speed,timeout waiting for SSTP data
+vpn953960224.opengw.net,1223,JP,Japan,True,dc,174,470085461,0.76,2.54,ipv4.download.thinkbroadband.com,2664,106.173.94.75,Kddi Corporation,Nagano,speed,timeout waiting for SSTP data
+vpn956795587.opengw.net,1867,JP,Japan,True,dc,160,1494098740,0.46,2.52,ipv4.download.thinkbroadband.com,2662,126.21.52.190,SoftBank Corp.,Minato,speed,timeout waiting for SSTP data
+vpn960273320.opengw.net,1571,JP,Japan,True,home,90,1202490313,,2.57,,3101,122.132.7.212,NEC BIGLOBE Ltd.,Chiba,speed,timeout waiting for SSTP data
+vpn965634273.opengw.net,1702,JP,Japan,True,dc,102,194258609,0.84,2.67,ipv4.download.thinkbroadband.com,3249,60.119.28.180,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn966358282.opengw.net,995,JP,Japan,True,dc,248,0,,,,2622,162.43.67.81,XSERVER Inc.,Chiyoda City,speed,TLS read timeout
+vpn967296710.opengw.net,1359,JP,Japan,True,dc,9,0,0.77,2.6,ipv4.download.thinkbroadband.com,2727,221.119.75.211,DION (KDDI CORPORATION),Koga,speed,timeout waiting for SSTP data
+vpn969156711.opengw.net,1767,JP,Japan,True,dc,20,0,0.78,2.65,ipv4.download.thinkbroadband.com,3248,60.93.146.33,SoftBank Corp.,Minato-ku,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn969396333.opengw.net,1623,JP,Japan,True,home,239,252272313,0.85,2.77,ipv4.download.thinkbroadband.com,2740,153.166.63.67,NTT Communications Corporation,Tokyo,speed,timeout waiting for SSTP data
+vpn990198929.opengw.net,1228,JP,Japan,True,dc,32,0,0.83,,ipv4.download.thinkbroadband.com,2772,203.174.205.235,Community Network Center Incorporated.,Owariasahi,speed,timeout waiting for SSTP data
+vpn991511852.opengw.net,1720,JP,Japan,True,dc,17,0,0.23,1.41,ipv4.download.thinkbroadband.com,2625,118.154.11.119,DION (KDDI CORPORATION),Minamiogikubo,speed,timeout waiting for SSTP data
+vpn571765258.opengw.net,1194,KG,Kyrgyzstan,True,dc,2,416457313,0.77,1.87,ipv4.download.thinkbroadband.com,2692,213.109.64.130,AKNET Ltd.,Bishkek,speed,timeout waiting for SSTP data
+vpn103379316.opengw.net,1727,KR,Korea Republic of,True,dc,60,206917461,0.71,2.63,ipv4.download.thinkbroadband.com,2692,58.127.236.242,SK Broadband Co Ltd,Dongdaemun,speed,timeout waiting for SSTP data
+vpn109989237.opengw.net,995,KR,Korea Republic of,True,home,75,77041374,,2.34,,2935,59.5.131.26,Korea Telecom,Dobong-gu,speed,timeout waiting for SSTP data
+vpn110532732.opengw.net,995,KR,Korea Republic of,True,home,46,991294838,,2.27,,2867,61.75.205.223,Korea Telecom,Yeonsan-dong,speed,timeout waiting for SSTP data
+vpn114841840.opengw.net,1585,KR,Korea Republic of,True,home,69,103537267,,2.29,,2968,122.128.130.21,CJ Hello Co,Bucheon-si,speed,timeout waiting for SSTP data
+vpn128353262.opengw.net,1763,KR,Korea Republic of,True,home,66,890334461,,,,3076,125.132.34.207,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn133538653.opengw.net,995,KR,Korea Republic of,True,home,12,848437313,0.69,2.4,ipv4.download.thinkbroadband.com,2857,59.0.112.144,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
+vpn136893575.opengw.net,1998,KR,Korea Republic of,True,dc,3,252272313,0.79,2.51,ipv4.download.thinkbroadband.com,2861,211.59.179.59,SK Broadband Co Ltd,Seocho-gu,speed,timeout waiting for SSTP data
+vpn138569675.opengw.net,1652,KR,Korea Republic of,True,dc,21,175231313,,1.89,,2853,121.148.48.93,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
+vpn141224383.opengw.net,1214,KR,Korea Republic of,True,home,64,0,0.66,2.33,ipv4.download.thinkbroadband.com,3464,121.149.192.55,Korea Telecom,Suncheon-si,speed,timeout waiting for SSTP data
+vpn141353891.opengw.net,1632,KR,Korea Republic of,True,dc,24,641266267,0.83,2.71,ipv4.download.thinkbroadband.com,2688,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
+vpn141739010.opengw.net,1386,KR,Korea Republic of,True,dc,50,470085461,0.73,2.18,ipv4.download.thinkbroadband.com,2877,61.73.137.48,Korea Telecom,Mapo-gu,speed,timeout waiting for SSTP data
+vpn144440524.opengw.net,995,KR,Korea Republic of,True,home,218,1287830313,0.71,2.39,ipv4.download.thinkbroadband.com,3455,121.139.54.121,Korea Telecom,Anyang-si,speed,timeout waiting for SSTP data
+vpn151821463.opengw.net,1487,KR,Korea Republic of,True,dc,188,788014811,,2.38,,2841,175.198.234.16,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
+vpn154861873.opengw.net,995,KR,Korea Republic of,True,home,25,470085461,,2.35,,3432,183.107.123.109,Korea Telecom,Gwanak-gu,speed,timeout waiting for SSTP data
+vpn156724838.opengw.net,1963,KR,Korea Republic of,True,home,20,0,0.7,2.33,ipv4.download.thinkbroadband.com,2830,211.225.65.200,Korea Telecom,Cheonan,speed,timeout waiting for SSTP data
+vpn189305209.opengw.net,1550,KR,Korea Republic of,True,dc,240,2983376307,0.66,1.79,ipv4.download.thinkbroadband.com,2996,221.154.167.228,Korea Telecom,Gimpo-si,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn189346831.opengw.net,1737,KR,Korea Republic of,True,dc,172,3539299764,1.46,2.01,ipv4.download.thinkbroadband.com,2917,182.226.193.209,LG POWERCOMM,Songpa-gu,speed,timeout waiting for SSTP data
+vpn191032110.opengw.net,1905,KR,Korea Republic of,True,dc,23,112651407,0.71,2.32,ipv4.download.thinkbroadband.com,2906,210.91.19.57,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn195809939.opengw.net,1632,KR,Korea Republic of,True,dc,14,1434871670,0.72,2.37,ipv4.download.thinkbroadband.com,3465,221.165.229.38,Korea Telecom,Pocheon-si,speed,timeout waiting for SSTP data
+vpn197312827.opengw.net,1648,KR,Korea Republic of,True,dc,223,1366871313,,2.37,,2837,121.156.82.27,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn210064848.opengw.net,1784,KR,Korea Republic of,True,home,158,572124670,,2.36,,2875,61.76.11.83,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn215791012.opengw.net,1274,KR,Korea Republic of,True,dc,260,7202394843,0.46,,ipv4.download.thinkbroadband.com,3672,118.33.153.180,Korea Telecom,Namyangju,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn217552564.opengw.net,1414,KR,Korea Republic of,True,dc,72,0,0.48,2.73,ipv4.download.thinkbroadband.com,2655,222.232.103.200,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
+vpn218369883.opengw.net,1266,KR,Korea Republic of,True,dc,131,817181793,,2.35,,2830,221.159.176.55,Korea Telecom,Jeonju,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn219152711.opengw.net,995,KR,Korea Republic of,True,home,3,0,0.68,2.3,ipv4.download.thinkbroadband.com,2942,14.37.223.15,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
+vpn226365648.opengw.net,1202,KR,Korea Republic of,True,home,160,0,0.38,2.47,ipv4.download.thinkbroadband.com,2851,118.38.15.247,Korea Telecom,Busan,speed,TLS read timeout
+vpn231490477.opengw.net,995,KR,Korea Republic of,True,home,160,862293197,,,,3460,119.202.83.189,Korea Telecom,Pohang,speed,only 4688 bytes
+vpn239949919.opengw.net,995,KR,Korea Republic of,True,home,50,48458461,1.62,2.38,ipv4.download.thinkbroadband.com,2893,182.218.30.18,LG POWERCOMM,Daegu,speed,timeout waiting for SSTP data
+vpn247592511.opengw.net,995,KR,Korea Republic of,True,home,93,653243307,,2.31,,2787,125.139.176.170,Korea Telecom,Iksan,speed,timeout waiting for SSTP data
+vpn249684712.opengw.net,1613,KR,Korea Republic of,True,dc,28,0,,2.45,,2769,169.211.223.189,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn264553414.opengw.net,995,KR,Korea Republic of,True,home,23,225436772,,2.23,,2921,211.105.120.152,Korea Telecom,Dalseo-gu,speed,timeout waiting for SSTP data
+vpn271901051.opengw.net,995,KR,Korea Republic of,True,home,253,7772646313,0.72,2.43,ipv4.download.thinkbroadband.com,3928,112.172.66.114,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
+vpn274400950.opengw.net,995,KR,Korea Republic of,True,home,76,730500924,,2.17,,2782,59.0.138.82,Korea Telecom,Buk-gu,speed,timeout waiting for SSTP data
+vpn277478068.opengw.net,1712,KR,Korea Republic of,True,dc,14,0,0.74,2.37,ipv4.download.thinkbroadband.com,2834,59.3.169.228,Korea Telecom,Mokpo,speed,timeout waiting for SSTP data
+vpn289683841.opengw.net,995,KR,Korea Republic of,True,home,221,3001015670,,2.42,,3407,14.38.129.116,Korea Telecom,Paju,speed,timeout waiting for SSTP data
+vpn291709624.opengw.net,995,KR,Korea Republic of,True,home,1,0,0.66,2.31,ipv4.download.thinkbroadband.com,3204,220.85.148.65,Korea Telecom,Songpa-gu,speed,timeout waiting for SSTP data
+vpn292059862.opengw.net,1401,KR,Korea Republic of,True,dc,20,0,0.67,2.41,ipv4.download.thinkbroadband.com,2768,59.21.104.173,Korea Telecom,Nam-gu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn302973296.opengw.net,1333,KR,Korea Republic of,True,dc,57,6085951267,,2.36,,2861,61.82.162.106,Korea Telecom,Geumcheon-gu,speed,timeout waiting for SSTP data
+vpn305114740.opengw.net,995,KR,Korea Republic of,True,dc,7,7772179197,,2.35,,2876,121.187.145.165,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
+vpn309937355.opengw.net,995,KR,Korea Republic of,True,home,56,4369195307,,2.42,,2796,118.34.249.240,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
+vpn312291996.opengw.net,995,KR,Korea Republic of,True,home,148,3661273609,0.65,1.89,ipv4.download.thinkbroadband.com,3096,220.92.176.69,Korea Telecom,Jinju,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn312407486.opengw.net,1584,KR,Korea Republic of,True,home,2,0,0.45,2.69,ipv4.download.thinkbroadband.com,2668,175.118.28.153,SK Broadband Co Ltd,Anyang-si,speed,timeout waiting for SSTP data
+vpn313325973.opengw.net,995,KR,Korea Republic of,True,home,14,0,,2.49,,2717,112.163.125.234,Korea Telecom,Changwon,speed,timeout waiting for SSTP data
+vpn325202957.opengw.net,1772,KR,Korea Republic of,True,dc,69,448123267,,2.39,,2858,121.135.160.138,Korea Telecom,Gangnam-gu,speed,timeout waiting for SSTP data
+vpn341429104.opengw.net,995,KR,Korea Republic of,True,home,25,550216924,,2.37,,2869,121.168.148.160,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
+vpn348020903.opengw.net,1400,KR,Korea Republic of,True,dc,20,0,,2.26,,3403,211.184.24.38,Korea Telecom,Suwon,speed,TLS read timeout
+vpn351753345.opengw.net,1206,KR,Korea Republic of,True,home,26,0,,,,2933,59.18.186.195,Korea Telecom,Suwon,speed,TLS read timeout
+vpn351894110.opengw.net,995,KR,Korea Republic of,True,home,3,175231313,0.64,2.4,ipv4.download.thinkbroadband.com,2798,121.181.42.100,Korea Telecom,Gyeongsan-si,speed,timeout waiting for SSTP data
+vpn371502084.opengw.net,1762,KR,Korea Republic of,True,home,125,596858313,1.46,2.35,ipv4.download.thinkbroadband.com,3871,124.5.88.88,DLIVE,Nowon-gu,speed,timeout waiting for SSTP data
+vpn373873974.opengw.net,995,KR,Korea Republic of,True,dc,225,2948211377,,,,2917,121.67.7.101,LG DACOM Corporation,Yongsan-dong,speed,TLS read timeout
+vpn378892831.opengw.net,995,KR,Korea Republic of,True,home,8,0,0.7,2.38,ipv4.download.thinkbroadband.com,2847,59.187.216.72,LG DACOM Corporation,Dongjak-gu,speed,timeout waiting for SSTP data
+vpn379678640.opengw.net,1371,KR,Korea Republic of,True,home,1,0,,2.33,,2925,211.193.30.61,Korea Telecom,Gwanak-gu,speed,timeout waiting for SSTP data
+vpn385422650.opengw.net,1546,KR,Korea Republic of,True,home,11,0,0.63,2.4,ipv4.download.thinkbroadband.com,2816,211.223.123.159,Korea Telecom,Suncheon,speed,timeout waiting for SSTP data
+vpn385550111.opengw.net,1571,KR,Korea Republic of,True,dc,63,1584725267,0.35,2.4,ipv4.download.thinkbroadband.com,2899,222.110.115.50,Korea Telecom,Eunpyeong-gu,speed,timeout waiting for SSTP data
+vpn386813367.opengw.net,1509,KR,Korea Republic of,True,home,22,0,0.29,2.21,ipv4.download.thinkbroadband.com,2775,211.194.240.41,Korea Telecom,Daegu,speed,timeout waiting for SSTP data
+vpn402044879.opengw.net,995,KR,Korea Republic of,True,home,31,550216924,,2.22,,2966,211.185.142.93,Korea Telecom,Samcheok,speed,timeout waiting for SSTP data
+vpn403790020.opengw.net,1833,KR,Korea Republic of,True,dc,50,0,0.37,1.85,ipv4.download.thinkbroadband.com,3024,221.158.213.241,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
+vpn408435278.opengw.net,1418,KR,Korea Republic of,True,dc,176,2657334197,0.69,2.3,ipv4.download.thinkbroadband.com,2900,183.106.84.223,Korea Telecom,Nam-gu,speed,timeout waiting for SSTP data
+vpn410657771.opengw.net,1791,KR,Korea Republic of,True,dc,24,1000,0.72,2.41,ipv4.download.thinkbroadband.com,3446,123.108.169.215,HYUNDAI COMMUNICATIONS & NETWORK,Yongsan-dong,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn416596627.opengw.net,995,KR,Korea Republic of,True,home,41,1263096670,,2.3,,2855,121.184.120.52,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
+vpn421534166.opengw.net,995,KR,Korea Republic of,True,home,3,252272313,,2.2,,2946,125.130.45.151,Korea Telecom,Yongin-si,speed,timeout waiting for SSTP data
+vpn426559257.opengw.net,1402,KR,Korea Republic of,True,home,1,1017107313,,,,2827,211.229.212.240,Korea Telecom,Asan,speed,timeout waiting for SSTP data
+vpn427063416.opengw.net,1453,KR,Korea Republic of,True,dc,225,2199618307,0.82,2.54,ipv4.download.thinkbroadband.com,2720,222.232.103.200,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
+vpn428888787.opengw.net,995,KR,Korea Republic of,True,home,17,0,0.75,2.45,ipv4.download.thinkbroadband.com,2848,183.103.131.210,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn433540982.opengw.net,1580,KR,Korea Republic of,True,dc,55,0,0.63,2.41,ipv4.download.thinkbroadband.com,3432,203.241.208.136,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn439257550.opengw.net,1709,KR,Korea Republic of,True,home,5,416457313,,2.42,,2802,210.105.176.238,Korea Telecom,Gumi,speed,timeout waiting for SSTP data
+vpn451643961.opengw.net,995,KR,Korea Republic of,True,home,1,790001313,0.71,2.4,ipv4.download.thinkbroadband.com,2874,221.155.38.199,Korea Telecom,Pocheon-si,speed,timeout waiting for SSTP data
+vpn457943270.opengw.net,1741,KR,Korea Republic of,True,dc,62,26496267,0.69,2.23,ipv4.download.thinkbroadband.com,2888,175.198.244.29,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
+vpn459624604.opengw.net,995,KR,Korea Republic of,True,home,48,0,,,,3448,211.38.57.123,Korea Telecom,Incheon,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn464598114.opengw.net,995,KR,Korea Republic of,True,home,9,0,0.73,2.35,ipv4.download.thinkbroadband.com,3407,211.114.212.123,Korea Telecom,Anyang-si,speed,timeout waiting for SSTP data
+vpn466239180.opengw.net,1922,KR,Korea Republic of,True,dc,50,2703720461,0.68,0.93,ipv4.download.thinkbroadband.com,2657,110.15.2.128,SK Broadband Co Ltd,Goyang-si,speed,timeout waiting for SSTP data
+vpn469950194.opengw.net,995,KR,Korea Republic of,True,home,230,1480598811,1.59,2.43,ipv4.download.thinkbroadband.com,3061,49.166.171.15,LG POWERCOMM,Gyeonggi-do,speed,timeout waiting for SSTP data
+vpn504695010.opengw.net,1845,KR,Korea Republic of,True,home,166,434751811,0.73,,ipv4.download.thinkbroadband.com,3067,211.111.234.8,ABN,Seongnam-si,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn506366024.opengw.net,995,KR,Korea Republic of,True,home,227,1151072307,,2.13,,2870,112.161.1.3,Korea Telecom,Paju,speed,timeout waiting for SSTP data
+vpn507247316.opengw.net,1721,KR,Korea Republic of,True,home,35,0,0.38,1.07,ipv4.download.thinkbroadband.com,2843,222.99.171.55,Korea Telecom,Pyeongtaek-si,speed,TLS read timeout
+vpn509138757.opengw.net,995,KR,Korea Republic of,True,home,23,0,0.71,2.34,ipv4.download.thinkbroadband.com,2882,112.171.106.56,Korea Telecom,Jowon-dong,speed,timeout waiting for SSTP data
+vpn518772026.opengw.net,995,KR,Korea Republic of,True,home,76,0,0.69,2.41,ipv4.download.thinkbroadband.com,2842,211.192.54.219,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
+vpn529149528.opengw.net,1506,KR,Korea Republic of,True,dc,46,0,0.38,2.47,ipv4.download.thinkbroadband.com,2817,61.76.149.193,Korea Telecom,Haeundae-gu,speed,TLS read timeout
+vpn535457630.opengw.net,1757,KR,Korea Republic of,True,dc,186,2356342322,1.38,2.45,ipv4.download.thinkbroadband.com,3036,49.174.213.183,LG POWERCOMM,Seocho-gu,speed,timeout waiting for SSTP data
+vpn537213471.opengw.net,1346,KR,Korea Republic of,True,dc,193,0,,2.35,,2836,203.228.110.251,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn541474874.opengw.net,1929,KR,Korea Republic of,True,home,1,596858313,0.68,2.25,ipv4.download.thinkbroadband.com,2968,175.210.59.102,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
+vpn548061161.opengw.net,1410,KR,Korea Republic of,True,dc,18,727411660,0.68,2.27,ipv4.download.thinkbroadband.com,3497,175.193.150.198,Korea Telecom,Mapo-gu,speed,timeout waiting for SSTP data
+vpn549895847.opengw.net,995,KR,Korea Republic of,True,home,25,0,0.74,2.43,ipv4.download.thinkbroadband.com,2810,118.47.255.29,Korea Telecom,Miryang,speed,timeout waiting for SSTP data
+vpn550692616.opengw.net,1945,KR,Korea Republic of,True,home,79,274162843,,2.41,,2865,210.90.135.221,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn550810886.opengw.net,995,KR,Korea Republic of,True,home,16,0,0.63,2.4,ipv4.download.thinkbroadband.com,2834,121.148.207.9,Korea Telecom,Gwangsan-gu,speed,timeout waiting for SSTP data
+vpn561067742.opengw.net,1363,KR,Korea Republic of,True,home,224,969138811,1.4,2.01,ipv4.download.thinkbroadband.com,2964,1.223.216.162,LG DACOM Corporation,Yongsan-dong,speed,timeout waiting for SSTP data
+vpn561545998.opengw.net,1716,KR,Korea Republic of,True,dc,69,868372267,0.38,2.48,ipv4.download.thinkbroadband.com,2766,61.79.157.138,Korea Telecom,Yongin-si,speed,TLS read timeout
+vpn578518022.opengw.net,995,KR,Korea Republic of,True,home,20,0,,2.35,,2905,125.142.125.146,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
+vpn579502788.opengw.net,1954,KR,Korea Republic of,True,dc,221,2885241461,,1.87,,3621,211.216.167.19,Korea Telecom,Bucheon-si,speed,timeout waiting for SSTP data
+vpn581884957.opengw.net,1524,KR,Korea Republic of,True,dc,264,3084015660,,2.26,,2927,121.140.235.198,Korea Telecom,Dongjak-gu,speed,timeout waiting for SSTP data
+vpn587535377.opengw.net,995,KR,Korea Republic of,True,home,33,596858313,,2.28,,2915,14.53.158.138,Korea Telecom,Gapyeong County,speed,timeout waiting for SSTP data
+vpn590327685.opengw.net,1921,KR,Korea Republic of,True,dc,47,1232801968,,2.26,,2994,118.43.195.20,Korea Telecom,Jeju City,speed,TLS read timeout
+vpn595298283.opengw.net,995,KR,Korea Republic of,True,home,54,367715740,0.82,2.56,ipv4.download.thinkbroadband.com,3300,1.247.231.142,SK Broadband Co Ltd,Sancheong-gun,speed,timeout waiting for SSTP data
+vpn597231384.opengw.net,1224,KR,Korea Republic of,True,dc,21,0,,2.41,,2840,119.203.229.108,Korea Telecom,Sejong,speed,timeout waiting for SSTP data
+vpn598832486.opengw.net,1918,KR,Korea Republic of,True,dc,219,1437810793,0.7,,ipv4.download.thinkbroadband.com,2879,222.120.134.151,Korea Telecom,Yangju,speed,timeout waiting for SSTP data
+vpn603192043.opengw.net,1410,KR,Korea Republic of,True,dc,230,1761627843,1.56,2.43,ipv4.download.thinkbroadband.com,2961,49.166.176.121,LG POWERCOMM,Asan,speed,timeout waiting for SSTP data
+vpn605991753.opengw.net,995,KR,Korea Republic of,True,home,5,0,,2.32,,2831,121.149.203.229,Korea Telecom,Suncheon-si,speed,timeout waiting for SSTP data
+vpn607155856.opengw.net,995,KR,Korea Republic of,True,home,244,7700989811,,2.33,,2868,211.197.16.109,KORNET,Gwangmyeong,speed,timeout waiting for SSTP data
+vpn609211715.opengw.net,1679,KR,Korea Republic of,True,dc,64,1956780461,,2.37,,2904,125.139.26.49,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn610721549.opengw.net,1375,KR,Korea Republic of,True,home,69,191395843,0.68,,ipv4.download.thinkbroadband.com,2862,222.103.62.241,Korea Telecom,Dalseo-gu,speed,timeout waiting for SSTP data
+vpn612090265.opengw.net,1917,KR,Korea Republic of,True,dc,117,1185671793,0.82,2.64,ipv4.download.thinkbroadband.com,2635,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
+vpn621901453.opengw.net,1327,KR,Korea Republic of,True,dc,147,0,0.33,2.33,ipv4.download.thinkbroadband.com,2932,125.130.97.89,Korea Telecom,Yongin-si,speed,TLS read timeout
+vpn627806105.opengw.net,995,KR,Korea Republic of,True,home,69,460100307,0.72,2.45,ipv4.download.thinkbroadband.com,2765,59.6.107.54,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
+vpn629849233.opengw.net,995,KR,Korea Republic of,True,home,1,0,,2.24,,2971,175.196.148.104,Korea Telecom,Ansan-si,speed,timeout waiting for SSTP data
+vpn637208406.opengw.net,995,KR,Korea Republic of,True,dc,232,2199618307,0.36,2.47,ipv4.download.thinkbroadband.com,2831,175.207.173.82,Korea Telecom,Gimpo-si,speed,TLS read timeout
+vpn649304756.opengw.net,995,KR,Korea Republic of,True,home,18,0,,,,3451,59.13.215.34,Korea Telecom,Hanam,speed,timeout waiting for SSTP data
+vpn652408428.opengw.net,1267,KR,Korea Republic of,True,dc,202,718283407,0.79,2.52,ipv4.download.thinkbroadband.com,3269,211.177.79.22,SK Broadband Co Ltd,Yeongdeungpo-gu,speed,timeout waiting for SSTP data
+vpn654677818.opengw.net,1724,KR,Korea Republic of,True,dc,15,0,,2.36,,2846,121.162.159.115,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
+vpn658559967.opengw.net,995,KR,Korea Republic of,True,dc,149,1642841811,0.64,2.42,ipv4.download.thinkbroadband.com,2885,222.118.238.58,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
+vpn663803059.opengw.net,995,KR,Korea Republic of,True,home,29,0,,2.38,,2840,121.155.166.7,Korea Telecom,Cheongju-si,speed,timeout waiting for SSTP data
+vpn665972135.opengw.net,995,KR,Korea Republic of,True,home,211,807826843,0.73,2.42,ipv4.download.thinkbroadband.com,3329,175.211.179.58,Korea Telecom,Tŏkyang-gu,speed,timeout waiting for SSTP data
+vpn669303350.opengw.net,995,KR,Korea Republic of,True,home,5,333690313,,2.41,,2852,220.125.196.207,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn673197455.opengw.net,1323,KR,Korea Republic of,True,dc,7,0,0.68,2.32,ipv4.download.thinkbroadband.com,2914,220.126.84.181,Korea Telecom,Incheon,speed,timeout waiting for SSTP data
+vpn676945411.opengw.net,1236,KR,Korea Republic of,True,dc,261,5581274461,0.32,2.25,ipv4.download.thinkbroadband.com,3538,182.226.193.209,LG POWERCOMM,Songpa-gu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn677195097.opengw.net,1903,KR,Korea Republic of,True,dc,16,0,,2.38,,2852,121.160.178.247,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
+vpn679853140.opengw.net,995,KR,Korea Republic of,True,dc,135,1202490313,0.59,1.33,ipv4.download.thinkbroadband.com,2830,112.186.140.145,Korea Telecom,Cheongju-si,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn687879259.opengw.net,1653,KR,Korea Republic of,True,dc,177,711801262,0.17,0.63,ipv4.download.thinkbroadband.com,5131,112.170.171.155,Korea Telecom,Ansan-si,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn688587406.opengw.net,1574,KR,Korea Republic of,True,home,110,196932307,,2.31,,2867,211.106.85.242,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
+vpn715953533.opengw.net,995,KR,Korea Republic of,True,home,222,7772179197,,2.37,,3441,220.90.237.122,KORNET,Taean-gun,speed,timeout waiting for SSTP data
+vpn716109838.opengw.net,995,KR,Korea Republic of,True,home,26,3352594313,,2.39,,2875,119.205.53.241,Korea Telecom,Yeongwol-gun,speed,timeout waiting for SSTP data
+vpn720545167.opengw.net,995,KR,Korea Republic of,True,home,18,297571660,0.52,,ipv4.download.thinkbroadband.com,2797,211.217.145.235,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
+vpn723985611.opengw.net,1287,KR,Korea Republic of,True,home,25,0,0.64,2.41,ipv4.download.thinkbroadband.com,2846,210.99.145.142,PUBNET,Siheung-si,speed,timeout waiting for SSTP data
+vpn727893093.opengw.net,1292,KR,Korea Republic of,True,dc,257,5139617461,0.59,,ipv4.download.thinkbroadband.com,3166,121.149.141.149,Korea Telecom,Suncheon,speed,timeout waiting for SSTP data
+vpn737724616.opengw.net,1685,KR,Korea Republic of,True,home,1,416457313,0.74,2.39,ipv4.download.thinkbroadband.com,2705,119.198.38.10,Korea Telecom,Suyeong-gu,speed,timeout waiting for SSTP data
+vpn761966954.opengw.net,1853,KR,Korea Republic of,True,home,65,184955267,0.92,2.23,ipv4.download.thinkbroadband.com,2949,115.140.150.214,LG POWERCOMM,Jeonju,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn768409895.opengw.net,995,KR,Korea Republic of,True,home,18,0,0.69,2.25,ipv4.download.thinkbroadband.com,2956,125.140.161.2,Korea Telecom,Yuseong-gu,speed,timeout waiting for SSTP data
+vpn768864831.opengw.net,1762,KR,Korea Republic of,True,dc,20,0,0.69,2.35,ipv4.download.thinkbroadband.com,2813,115.22.223.14,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn780412633.opengw.net,1232,KR,Korea Republic of,True,dc,5,933218313,,1.4,,3824,183.97.153.219,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
+vpn780884596.opengw.net,995,KR,Korea Republic of,True,home,178,0,,2.41,,3317,59.15.132.215,Korea Telecom,Yangcheon-gu,speed,timeout waiting for SSTP data
+vpn783575401.opengw.net,1414,KR,Korea Republic of,True,home,253,0,,2.42,,2808,121.159.190.20,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
+vpn783575401.opengw.net,995,KR,Korea Republic of,True,home,236,2915841670,0.69,2.35,ipv4.download.thinkbroadband.com,2652,121.159.190.20,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
+vpn790256904.opengw.net,1249,KR,Korea Republic of,True,dc,57,1087368482,0.83,2.64,ipv4.download.thinkbroadband.com,2719,211.117.54.119,SK Broadband Co Ltd,Seoul,speed,timeout waiting for SSTP data
+vpn792304730.opengw.net,995,KR,Korea Republic of,True,home,38,175231313,,2.38,,3448,112.166.136.204,Korea Telecom,Jangdaedong,speed,timeout waiting for SSTP data
+vpn798812388.opengw.net,995,KR,Korea Republic of,True,home,81,206917461,,2.3,,2923,121.132.21.121,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
+vpn799731089.opengw.net,995,KR,Korea Republic of,True,home,245,6743865811,0.69,2.03,ipv4.download.thinkbroadband.com,2761,61.81.51.19,Korea Telecom,Jung-gu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn801841079.opengw.net,1627,KR,Korea Republic of,True,,29,4186800461,,2.34,,2935,,,,info,Expecting value: line 1 column 1 (char 0)
+vpn802629635.opengw.net,1878,KR,Korea Republic of,True,dc,233,4614929843,1.57,2.29,ipv4.download.thinkbroadband.com,3478,112.223.241.142,LG DACOM Corporation,Gangseo-gu,speed,timeout waiting for SSTP data
+vpn805501458.opengw.net,995,KR,Korea Republic of,True,home,10,790001313,,2.25,,2882,221.161.52.51,Korea Telecom,Ulju-gun,speed,timeout waiting for SSTP data
+vpn812747208.opengw.net,995,KR,Korea Republic of,True,home,1,416457313,,2.32,,2881,125.136.98.30,Korea Telecom,Seo-gu,speed,timeout waiting for SSTP data
+vpn813440287.opengw.net,1604,KR,Korea Republic of,True,dc,216,886576924,0.73,2.38,ipv4.download.thinkbroadband.com,2923,119.196.23.11,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
+vpn818512537.opengw.net,995,KR,Korea Republic of,True,home,222,1274730461,,2.46,,3013,121.131.240.81,KORNET,Mapo-gu,speed,timeout waiting for SSTP data
+vpn820941839.opengw.net,1491,KR,Korea Republic of,True,dc,56,0,,2.37,,2870,121.172.145.70,Korea Telecom,Seongnam-si,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn825829141.opengw.net,1952,KR,Korea Republic of,True,home,47,0,0.67,2.37,ipv4.download.thinkbroadband.com,2886,112.165.183.127,Korea Telecom,Cheongju-si,speed,timeout waiting for SSTP data
+vpn841245340.opengw.net,995,KR,Korea Republic of,True,home,256,3459680811,0.81,2.57,ipv4.download.thinkbroadband.com,2800,39.122.7.119,SK Broadband Co Ltd,Busan,speed,timeout waiting for SSTP data
+vpn842570382.opengw.net,995,KR,Korea Republic of,True,home,33,0,,2.44,,2777,119.203.38.90,Korea Telecom,Dong-gu,speed,timeout waiting for SSTP data
+vpn850495323.opengw.net,1469,KR,Korea Republic of,True,home,24,0,,,,3464,220.123.36.88,Korea Telecom,Boryeong,speed,TLS read timeout
+vpn853332775.opengw.net,1964,KR,Korea Republic of,True,dc,20,0,0.61,2.32,ipv4.download.thinkbroadband.com,2869,211.39.74.124,Korea Telecom,Naju,speed,timeout waiting for SSTP data
+vpn854514241.opengw.net,995,KR,Korea Republic of,True,home,1,0,0.74,2.45,ipv4.download.thinkbroadband.com,2801,59.17.15.72,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
+vpn854946375.opengw.net,1456,KR,Korea Republic of,True,home,174,596858313,,2.26,,2968,175.209.135.226,Korea Telecom,Seocho-gu,speed,timeout waiting for SSTP data
+vpn855340230.opengw.net,1295,KR,Korea Republic of,True,dc,21,897099660,,0.8,,2939,210.178.97.55,Korea Telecom,Goyang-si,speed,timeout waiting for SSTP data
+vpn857876262.opengw.net,995,KR,Korea Republic of,True,home,54,206917461,,2.19,,3568,221.144.247.197,Korea Telecom,Jeongseon-gun,speed,timeout waiting for SSTP data
+vpn857950478.opengw.net,995,KR,Korea Republic of,True,home,56,38473307,,2.1,,3501,121.161.248.188,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
+vpn859005905.opengw.net,1800,KR,Korea Republic of,True,dc,193,2286924660,,2.38,,2874,210.97.103.109,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn866653506.opengw.net,1534,KR,Korea Republic of,True,dc,177,2168478262,,,,2840,175.197.40.106,Korea Telecom,Geumcheon-gu,speed,TLS read timeout
+vpn867088117.opengw.net,1598,KR,Korea Republic of,True,dc,72,877737748,0.8,2.49,ipv4.download.thinkbroadband.com,3356,211.213.226.149,SK Broadband Co Ltd,Suseong-gu,speed,timeout waiting for SSTP data
+vpn871038610.opengw.net,1403,KR,Korea Republic of,True,dc,75,0,0.45,2.52,ipv4.download.thinkbroadband.com,3280,1.242.92.71,SK Broadband Co Ltd,Ansan-si,speed,timeout waiting for SSTP data
+vpn875631489.opengw.net,1352,KR,Korea Republic of,True,home,17,0,0.62,2.34,ipv4.download.thinkbroadband.com,2824,183.109.190.26,Korea Telecom,Jeonju,speed,timeout waiting for SSTP data
+vpn883356300.opengw.net,995,KR,Korea Republic of,True,home,63,1426050924,,2.25,,2969,220.80.129.191,Korea Telecom,Nam-gu,speed,timeout waiting for SSTP data
+vpn884817225.opengw.net,1920,KR,Korea Republic of,True,dc,48,0,0.81,2.51,ipv4.download.thinkbroadband.com,2694,211.44.188.45,SK Broadband Co Ltd,Yangcheon-gu,speed,timeout waiting for SSTP data
+vpn886191021.opengw.net,1814,KR,Korea Republic of,True,dc,27,150497670,,2.21,,2907,211.104.71.136,Korea Telecom,Wŏnju,speed,timeout waiting for SSTP data
+vpn887613862.opengw.net,1524,KR,Korea Republic of,True,dc,47,0,,2.12,,3425,211.194.138.171,Korea Telecom,Seo-gu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn890613352.opengw.net,995,KR,Korea Republic of,True,home,231,2849251764,0.72,2.46,ipv4.download.thinkbroadband.com,2798,110.13.26.111,SK Broadband Co Ltd,Incheon,speed,timeout waiting for SSTP data
+vpn892616735.opengw.net,1523,KR,Korea Republic of,True,home,44,0,0.61,2.03,ipv4.download.thinkbroadband.com,2940,118.45.110.177,Korea Telecom,Gumi,speed,timeout waiting for SSTP data
+vpn892904401.opengw.net,995,KR,Korea Republic of,True,home,9,764661197,,2.22,,2941,121.153.167.120,Korea Telecom,Daejeon,speed,timeout waiting for SSTP data
+vpn893972689.opengw.net,1934,KR,Korea Republic of,True,dc,93,0,0.67,2.23,ipv4.download.thinkbroadband.com,2949,121.186.118.191,Korea Telecom,Jeonju,speed,timeout waiting for SSTP data
+vpn895630926.opengw.net,1904,KR,Korea Republic of,True,dc,163,1323957267,0.65,1.97,ipv4.download.thinkbroadband.com,2823,61.96.70.113,CCS,Namyangju,speed,timeout waiting for SSTP data
+vpn899921492.opengw.net,1293,KR,Korea Republic of,True,dc,195,875204609,0.72,2.39,ipv4.download.thinkbroadband.com,2786,121.138.244.175,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn909668993.opengw.net,1792,KR,Korea Republic of,True,dc,93,103537267,0.7,2.42,ipv4.download.thinkbroadband.com,2852,125.129.19.187,Korea Telecom,Dongdaemun,speed,timeout waiting for SSTP data
+vpn911199571.opengw.net,995,KR,Korea Republic of,True,home,101,0,0.71,2.31,ipv4.download.thinkbroadband.com,2922,59.20.232.27,Korea Telecom,Jung-gu,speed,timeout waiting for SSTP data
+vpn916299088.opengw.net,995,KR,Korea Republic of,True,home,18,0,,2.36,,2899,175.214.84.80,Korea Telecom,Jongno-gu,speed,timeout waiting for SSTP data
+vpn917723222.opengw.net,995,KR,Korea Republic of,True,home,72,158459374,0.69,2.33,ipv4.download.thinkbroadband.com,2896,121.138.92.212,Korea Telecom,Seoul,speed,timeout waiting for SSTP data
+vpn928731604.opengw.net,1681,KR,Korea Republic of,True,dc,173,4003159838,,,,2807,221.154.201.165,Korea Telecom,Gimpo-si,speed,timeout waiting for SSTP data
+vpn931099694.opengw.net,995,KR,Korea Republic of,True,home,30,386276266,0.28,2.18,ipv4.download.thinkbroadband.com,2834,220.71.118.181,Korea Telecom,Buk-gu,speed,TLS read timeout
+vpn934916935.opengw.net,1480,KR,Korea Republic of,True,dc,18,216153660,0.61,2.39,ipv4.download.thinkbroadband.com,2857,121.141.50.246,Korea Telecom,Gangseo-gu,speed,timeout waiting for SSTP data
+vpn934987136.opengw.net,1403,KR,Korea Republic of,True,dc,223,206917461,0.72,2.39,ipv4.download.thinkbroadband.com,2832,119.192.210.134,Korea Telecom,Seodaemun-gu,speed,timeout waiting for SSTP data
+vpn937509069.opengw.net,995,KR,Korea Republic of,True,home,250,2121506772,0.64,1.03,ipv4.download.thinkbroadband.com,2892,222.121.5.240,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn941088687.opengw.net,995,KR,Korea Republic of,True,home,42,1417089307,0.59,,ipv4.download.thinkbroadband.com,2788,221.161.215.78,Korea Telecom,Busan,speed,timeout waiting for SSTP data
+vpn942772599.opengw.net,995,KR,Korea Republic of,True,home,6,0,,1.26,,2862,220.118.175.219,Korea Telecom,Yeongdeungpo-gu,speed,timeout waiting for SSTP data
+vpn948322276.opengw.net,1236,KR,Korea Republic of,True,dc,249,7268037271,0.79,,ipv4.download.thinkbroadband.com,3242,116.123.14.251,SK Broadband Co Ltd,Gangdong-gu,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+vpn949770989.opengw.net,1879,KR,Korea Republic of,True,dc,63,1386783267,0.24,2.37,ipv4.download.thinkbroadband.com,2882,221.147.62.73,Korea Telecom,Mapo-gu,speed,TLS read timeout
+vpn957218909.opengw.net,1814,KR,Korea Republic of,True,dc,68,180627360,0.55,,ipv4.download.thinkbroadband.com,3096,123.248.163.147,CJ Hello Co,Tongyeong,speed,timeout waiting for SSTP data
+vpn966533712.opengw.net,1941,KR,Korea Republic of,True,dc,208,2940575313,,2.4,,3450,59.6.114.202,Korea Telecom,Songpa-gu,speed,timeout waiting for SSTP data
+vpn967488120.opengw.net,995,KR,Korea Republic of,True,home,32,162750197,,2.46,,2825,119.205.168.156,Korea Telecom,Donghae-si,speed,timeout waiting for SSTP data
+vpn976389252.opengw.net,1341,KR,Korea Republic of,True,dc,19,0,,2.37,,2919,220.93.26.44,Korea Telecom,Gangseo-gu,speed,timeout waiting for SSTP data
+vpn980000522.opengw.net,995,KR,Korea Republic of,True,home,103,0,,2.28,,3432,121.162.69.71,Korea Telecom,Yongsan-gu,speed,timeout waiting for SSTP data
+vpn981185492.opengw.net,995,KR,Korea Republic of,True,home,52,289684461,,2.3,,2831,180.211.17.224,Ulsan Jung-Ang Broadcasting Network,Ulju-gun,speed,timeout waiting for SSTP data
+vpn989011939.opengw.net,1840,KR,Korea Republic of,True,dc,202,1161057461,,0.52,,3463,118.40.122.139,Korea Telecom,Seo-gu,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn989831977.opengw.net,995,KR,Korea Republic of,True,home,230,1224576843,,1.72,,2963,222.99.60.85,Korea Telecom,Seongnam-si,speed,timeout waiting for SSTP data
+vpn842243824.opengw.net,995,LV,Latvia,True,home,13,280331569,1.33,4.59,ipv4.download.thinkbroadband.com,2632,188.112.177.212,BALTKOM,Riga,speed,timeout waiting for SSTP data
+vpn-omari.opengw.net,5555,MA,Morocco,True,dc,254,0,,,,2042,154.144.236.31,CASA 4G MarocTelecom,Temara,speed,timeout waiting for SSTP data
+cetsssa.opengw.net,992,MX,Mexico,True,home,79,2099374924,,0.73,,6058,187.149.99.126,Uninet S.A. de C.V.,Culiacán,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn438512076.opengw.net,1636,NL,Netherlands,True,,14,596858313,,,,1991,,,,info,PPP TCP connect timeout
+vpn862208115.opengw.net,1718,NO,Norway,True,dc,64,0,2.3,4.05,ipv4.download.thinkbroadband.com,1982,84.49.148.241,NextGenTel Network,Moss,speed,timeout waiting for SSTP data
+vpn743273359.opengw.net,1941,PA,Panama,True,dc,5,0,1.34,,ipv4.download.thinkbroadband.com,1893,186.74.138.23,Cable & Wireless Panama,Panama City,speed,timeout waiting for SSTP data
+vpn423652482.opengw.net,992,PE,Peru,True,dc,42,0,2.39,,ipv4.download.thinkbroadband.com,2449,190.117.30.185,America Movil Peru S.A.C.,Arequipa,speed,[SSL: BAD_EXTENSION] bad extension (_ssl.c:1018)
+opengw.opengw.net,443,RO,Romania,True,dc,162,333690313,1.18,2.72,ipv4.download.thinkbroadband.com,2803,186.247.39.72,PacketHub S.A.,Tokyo,speed,timeout waiting for SSTP data
+fing.opengw.net,992,SA,Saudi Arabia,True,home,221,0,,1.8,,2757,188.54.50.0,Saudinet,Riyadh,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn297038521.opengw.net,1990,SG,Singapore,True,home,65,1243694609,,1.96,,3821,118.200.133.91,"Singapore Telecommunications Ltd, Magix Services",Singapore,speed,TLS read timeout
+vpn113281460.opengw.net,1589,TH,Thailand,True,home,42,252272313,0.76,1.82,ipv4.download.thinkbroadband.com,4019,58.136.229.226,AIS-Fibre,Bangkok,speed,timeout waiting for SSTP data
+vpn431746462.opengw.net,1964,TH,Thailand,True,home,13,416457313,0.73,1.76,ipv4.download.thinkbroadband.com,3619,184.82.149.64,AIS-Fibre,Hua Hin,speed,timeout waiting for SSTP data
+vpn477871353.opengw.net,1832,TH,Thailand,True,home,10,239791197,0.74,1.91,ipv4.download.thinkbroadband.com,4014,171.5.33.176,TRIPLETNET,Rayong,speed,timeout waiting for SSTP data
+vpn515969624.opengw.net,1562,TH,Thailand,True,home,10,106043838,0.78,1.8,ipv4.download.thinkbroadband.com,3452,58.136.85.151,AIS-Fibre,Chon Buri,speed,timeout waiting for SSTP data
+vpn558150618.opengw.net,1703,TH,Thailand,True,home,10,0,0.76,1.92,ipv4.download.thinkbroadband.com,3373,184.82.254.141,AIS-Fibre,Bangkok,speed,timeout waiting for SSTP data
+vpn605489791.opengw.net,1441,TH,Thailand,True,home,102,765267670,0.75,1.69,ipv4.download.thinkbroadband.com,4069,180.183.154.195,Advanced Wireless Network Company Limited,Bangkok,speed,timeout waiting for SSTP data
+vpn809985890.opengw.net,1323,TH,Thailand,True,home,1,175231313,0.69,1.73,ipv4.download.thinkbroadband.com,3576,125.24.167.196,TOT Public Company Limited,Bangkok,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn812934891.opengw.net,1837,TH,Thailand,True,home,5,0,0.62,1.38,ipv4.download.thinkbroadband.com,3491,58.136.80.242,AIS-Fibre,Chon Buri,speed,timeout waiting for SSTP data
+vpn859010009.opengw.net,1397,TH,Thailand,True,home,20,110178510,0.75,1.75,ipv4.download.thinkbroadband.com,3604,223.206.48.169,TRIPLETNET,Bang Lamung,speed,timeout waiting for SSTP data
+vpn889345240.opengw.net,1573,TH,Thailand,True,home,1,0,0.6,1.6,ipv4.download.thinkbroadband.com,11086,183.89.86.139,Triple T Broadband Public Company Limited,Bangkok,speed,timeout waiting for SSTP data
+vpn313985146.opengw.net,5555,UA,Ukraine,True,dc,58,596858313,,3.07,,2359,31.43.129.131,Corbina Telecom Llc,Kyiv,speed,timeout waiting for SSTP data
+vpn161458544.opengw.net,1762,US,United States,True,dc,5,0,3.09,,ipv4.download.thinkbroadband.com,1352,73.112.247.31,Comcast Cable Communications,Egg Harbor Township,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn288975910.opengw.net,1793,US,United States,True,dc,28,0,2.58,16.35,ipv4.download.thinkbroadband.com,1355,75.134.243.0,Charter Communications,Chicopee,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn321483021.opengw.net,1858,US,United States,True,home,32,0,2.27,10.52,ipv4.download.thinkbroadband.com,1308,135.135.212.212,TDS TELECOM,Wausau,speed,timeout waiting for SSTP data
+vpn420445663.opengw.net,1570,US,United States,True,home,95,150497670,3.76,34.77,ipv4.download.thinkbroadband.com,1167,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
+vpn445617380.opengw.net,1841,US,United States,True,home,17,297571660,1.64,6.19,ipv4.download.thinkbroadband.com,1886,47.149.127.50,Frontier Communications Solutions,Redlands,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn481128042.opengw.net,1547,US,United States,True,dc,34,0,,0.8,,2178,71.74.246.47,Charter Communications,Stow,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn488865103.opengw.net,1625,US,United States,True,dc,12,0,,,,1477,68.193.4.74,Cablevision Systems Corp.,The Bronx,speed,timeout waiting for SSTP data
+vpn728385403.opengw.net,1949,US,United States,True,dc,58,0,1.46,4.71,ipv4.download.thinkbroadband.com,1817,71.193.15.231,"Comcast Cable Communications, LLC",Sacramento,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn801494251.opengw.net,1929,US,United States,True,dc,91,0,2.33,,ipv4.download.thinkbroadband.com,1451,47.188.79.92,Verizon Business,Lewisville,speed,PPP TCP connect timeout
+vpn820407497.opengw.net,1258,US,United States,True,home,160,1000,1.35,4.38,ipv4.download.thinkbroadband.com,1468,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
+vpn885542106.opengw.net,1974,US,United States,True,dc,24,0,1.12,,ipv4.download.thinkbroadband.com,2116,47.213.211.1,Suddenlink Communications,Greenwood,speed,timeout waiting for SSTP data
+vpn178239969.opengw.net,1634,VN,Viet Nam,True,home,172,0,,2.03,,3081,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn516642203.opengw.net,1548,VN,Viet Nam,True,home,18,0,,2.01,,3013,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn665155582.opengw.net,1337,VN,Viet Nam,True,home,18,0,,,,3122,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
+vpn680648840.opengw.net,1684,VN,Viet Nam,True,home,24,175231313,,1.31,,3166,1.52.150.46,FPTDYNAMICIP,Hanoi,speed,timeout waiting for SSTP data
+vpn771740154.opengw.net,1317,VN,Viet Nam,True,home,10,835956197,,,,3438,1.53.33.58,FPT Telecom Company,Ho Chi Minh City,speed,timeout waiting for SSTP data
+vpn809278086.opengw.net,1356,VN,Viet Nam,True,home,214,0,,1.97,,3054,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn842914014.opengw.net,1329,VN,Viet Nam,True,home,18,0,,1.95,,3054,118.68.58.86,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn923730258.opengw.net,1343,VN,Viet Nam,True,home,14,1695216670,,1.85,,3193,113.22.125.144,FPT Telecom Company,Ho Chi Minh City,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn949158831.opengw.net,1660,VN,Viet Nam,True,home,12,0,,1.97,,3089,42.118.231.23,FPT Telecom Company,Hanoi,speed,timeout waiting for SSTP data
+vpn982262633.opengw.net,1296,VN,Viet Nam,True,dc,162,1376769670,,,,3365,115.75.13.5,VIETELxdsl,Bien Hoa,speed,timeout waiting for SSTP data
+vpn727329064.opengw.net,1821,AU,Australia,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn161468644.opengw.net,1407,ID,Indonesia,False,,0,173725286,,,,,,,,sstp,node closed connection
+vpn478254268.opengw.net,1619,ID,Indonesia,False,,0,0,,,,,,,,tcp,timed out
+vpn119456018.opengw.net,1926,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn121994191.opengw.net,1936,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn123200954.opengw.net,1945,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn133692637.opengw.net,1451,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn143703231.opengw.net,1372,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn151676033.opengw.net,1913,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn162046654.opengw.net,1282,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn170850296.opengw.net,1492,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn177063414.opengw.net,1828,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn178825082.opengw.net,1640,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn123200954.opengw.net,1945,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn127203103.opengw.net,1621,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn133692637.opengw.net,1451,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn143703231.opengw.net,1372,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn146183221.opengw.net,1968,JP,Japan,False,,0,572124670,,,,,,,,tcp,[Errno 113] No route to host
+vpn151676033.opengw.net,1913,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn156725420.opengw.net,1362,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn162046654.opengw.net,1282,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn170126745.opengw.net,1452,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn170850296.opengw.net,1492,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn177063414.opengw.net,1828,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn182621256.opengw.net,1517,JP,Japan,False,,0,321209197,,,,,,,,tls,[Errno 104] Connection reset by peer
 vpn190140048.opengw.net,1484,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn246938806.opengw.net,1512,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn248153573.opengw.net,1581,JP,Japan,False,,0,205630924,,,,,,,,tcp,timed out
-vpn250879681.opengw.net,1364,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn240054995.opengw.net,1746,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn246938806.opengw.net,1512,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn251445827.opengw.net,1744,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn272383655.opengw.net,1903,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn262026207.opengw.net,1673,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn272666476.opengw.net,1659,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn284993914.opengw.net,1288,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn277515539.opengw.net,1946,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
 vpn291636652.opengw.net,1308,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn295755714.opengw.net,1224,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn303866838.opengw.net,1542,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn295755714.opengw.net,1224,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn303866838.opengw.net,1542,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn366404208.opengw.net,1921,JP,Japan,False,,0,175231313,,,,,,,,tls,[Errno 104] Connection reset by peer
 vpn368288962.opengw.net,1448,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
+vpn374031107.opengw.net,1896,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn376743751.opengw.net,1555,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn389617472.opengw.net,1861,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn401544461.opengw.net,1872,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn414557377.opengw.net,1578,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn438625619.opengw.net,1843,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn442456913.opengw.net,1453,JP,Japan,False,,0,150497670,,,,,,,,tcp,timed out
-vpn450574567.opengw.net,995,JP,Japan,False,,0,1401503313,,,,,,,,tcp,timed out
+vpn398282820.opengw.net,1735,JP,Japan,False,,0,848437313,,,,,,,,tcp,[Errno 113] No route to host
+vpn414557377.opengw.net,1578,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn423704932.opengw.net,1694,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn438625619.opengw.net,1843,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn492098027.opengw.net,1439,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn503061332.opengw.net,1847,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn526062445.opengw.net,1999,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
-vpn532142349.opengw.net,1394,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn537901911.opengw.net,1388,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn532142349.opengw.net,1394,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn540631154.opengw.net,1890,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn544035541.opengw.net,1500,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn558448401.opengw.net,1521,JP,Japan,False,,0,275676609,,,,,,,,tcp,timed out
-vpn559198341.opengw.net,1445,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn571059552.opengw.net,1747,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn583910894.opengw.net,1594,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn544035541.opengw.net,1500,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn559198341.opengw.net,1445,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn571059552.opengw.net,1747,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn583910894.opengw.net,1594,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn585060299.opengw.net,1512,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn594251655.opengw.net,1354,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn594251655.opengw.net,1354,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn606680186.opengw.net,1432,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
 vpn611897254.opengw.net,1750,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn644041734.opengw.net,1954,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn670095336.opengw.net,1622,JP,Japan,False,,0,663228461,,,,,,,,tcp,timed out
-vpn679218486.opengw.net,1293,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn692069292.opengw.net,1354,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn694032449.opengw.net,1830,JP,Japan,False,,0,333690313,,,,,,,,tcp,timed out
-vpn718399528.opengw.net,1712,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn723194404.opengw.net,1971,JP,Japan,False,,0,596858313,,,,,,,,tcp,timed out
-vpn727298628.opengw.net,1941,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn747396066.opengw.net,1270,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn748539514.opengw.net,1555,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn757481522.opengw.net,1346,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn759816124.opengw.net,1324,JP,Japan,False,,0,333690313,,,,,,,,tcp,timed out
-vpn777651061.opengw.net,1326,JP,Japan,False,,0,1102111311,,,,,,,,tcp,timed out
+vpn619352566.opengw.net,1498,JP,Japan,False,,0,175231313,,,,,,,,tcp,[Errno 113] No route to host
+vpn644041734.opengw.net,1954,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn662821307.opengw.net,1819,JP,Japan,False,,0,239791197,,,,,,,,tcp,[Errno 113] No route to host
+vpn671423168.opengw.net,1364,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn679218486.opengw.net,1293,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn716187063.opengw.net,1632,JP,Japan,False,,0,7772646313,,,,,,,,tls,[Errno 104] Connection reset by peer
+vpn718399528.opengw.net,1712,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn727298628.opengw.net,1941,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn745358899.opengw.net,1281,JP,Japan,False,,0,77041374,,,,,,,,tcp,[Errno 113] No route to host
+vpn748539514.opengw.net,1555,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn771936590.opengw.net,1345,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn773202079.opengw.net,1602,JP,Japan,False,,0,777142313,,,,,,,,tcp,[Errno 113] No route to host
 vpn779616968.opengw.net,1923,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn822801593.opengw.net,1562,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn842797867.opengw.net,1517,JP,Japan,False,,0,835956197,,,,,,,,tcp,timed out
+vpn806822657.opengw.net,1343,JP,Japan,False,,0,175231313,,,,,,,,tcp,timed out
+vpn825186256.opengw.net,1352,JP,Japan,False,,0,1240098461,,,,,,,,tcp,timed out
+vpn831105538.opengw.net,1329,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn862880736.opengw.net,1216,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn883694505.opengw.net,1894,JP,Japan,False,,0,790001313,,,,,,,,tcp,timed out
-vpn898818828.opengw.net,1421,JP,Japan,False,,0,596858313,,,,,,,,tcp,timed out
-vpn906428200.opengw.net,1637,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
+vpn903761058.opengw.net,1395,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn906428200.opengw.net,1637,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn919316022.opengw.net,1232,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn941456696.opengw.net,1876,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn945009595.opengw.net,1921,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn975520107.opengw.net,1929,JP,Japan,False,,0,0,,,,,,,,tcp,timed out
-vpn109396744.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn953486659.opengw.net,1539,JP,Japan,False,,0,216153660,,,,,,,,tcp,timed out
+vpn971457718.opengw.net,1469,JP,Japan,False,,0,0,,,,,,,,tls,[Errno 104] Connection reset by peer
+vpn975520107.opengw.net,1929,JP,Japan,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn106440386.opengw.net,1993,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn112707783.opengw.net,995,KR,Korea Republic of,False,,0,777142313,,,,,,,,tcp,timed out
 vpn145338946.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
 vpn157404181.opengw.net,1829,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn158493306.opengw.net,1895,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
 vpn161030207.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn172707984.opengw.net,1410,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn174820820.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn174820820.opengw.net,995,KR,Korea Republic of,False,,0,416457313,,,,,,,,tcp,timed out
 vpn176792365.opengw.net,1648,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn178240184.opengw.net,1345,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn237445464.opengw.net,1324,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn206750735.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn210599978.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn237445464.opengw.net,1324,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn237755744.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
 vpn239222670.opengw.net,1303,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
 vpn247855560.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn255960269.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn258961784.opengw.net,1870,KR,Korea Republic of,False,,0,700580569,,,,,,,,tcp,[Errno 111] Connection refused
 vpn260016517.opengw.net,1295,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
 vpn260152131.opengw.net,1460,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
-vpn283836527.opengw.net,1211,KR,Korea Republic of,False,,0,151402037,,,,,,,,tcp,timed out
-vpn296418523.opengw.net,1714,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn315820327.opengw.net,1659,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn342261759.opengw.net,1290,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn400016974.opengw.net,1761,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
-vpn417634721.opengw.net,1706,KR,Korea Republic of,False,,0,380338660,,,,,,,,tcp,timed out
-vpn434454756.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn439296161.opengw.net,1924,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn276871149.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn298333841.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn315820327.opengw.net,1659,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn331848338.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn342261759.opengw.net,1290,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn364498122.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn398277332.opengw.net,1609,KR,Korea Republic of,False,,0,903479924,,,,,,,,tcp,timed out
+vpn439296161.opengw.net,1924,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn448703642.opengw.net,1209,KR,Korea Republic of,False,,0,333690313,,,,,,,,tcp,timed out
+vpn456908945.opengw.net,1959,KR,Korea Republic of,False,,0,175231313,,,,,,,,tcp,timed out
 vpn460709195.opengw.net,1928,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn470183766.opengw.net,1268,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn505638535.opengw.net,995,KR,Korea Republic of,False,,0,139112660,,,,,,,,tcp,[Errno 111] Connection refused
+vpn470183766.opengw.net,1268,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn479589151.opengw.net,1640,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn484776697.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
 vpn515098589.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn523789130.opengw.net,1655,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn545221371.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn523789130.opengw.net,1655,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn567354036.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
 vpn571069303.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn576751056.opengw.net,1265,KR,Korea Republic of,False,,0,297571660,,,,,,,,tcp,[Errno 111] Connection refused
-vpn580134559.opengw.net,1414,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn581120722.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn573284463.opengw.net,1330,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn576178347.opengw.net,995,KR,Korea Republic of,False,,0,252272313,,,,,,,,tcp,timed out
+vpn576927482.opengw.net,1964,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn580134559.opengw.net,1414,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn590860386.opengw.net,1974,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn608895111.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn615376617.opengw.net,995,KR,Korea Republic of,False,,0,1903922313,,,,,,,,tcp,timed out
 vpn631682929.opengw.net,1985,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn658140231.opengw.net,1476,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn658140231.opengw.net,1476,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn660300968.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn683015078.opengw.net,1474,KR,Korea Republic of,False,,0,175231313,,,,,,,,tcp,[Errno 113] No route to host
 vpn725821956.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn736555992.opengw.net,1905,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn748499161.opengw.net,1245,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn736555992.opengw.net,1905,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn739881260.opengw.net,995,KR,Korea Republic of,False,,0,333690313,,,,,,,,tcp,timed out
 vpn749088649.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn812677596.opengw.net,995,KR,Korea Republic of,False,,0,1541366197,,,,,,,,tcp,timed out
-vpn833227984.opengw.net,1593,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn833665549.opengw.net,1809,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn843244898.opengw.net,1695,KR,Korea Republic of,False,,0,103537267,,,,,,,,tcp,timed out
+vpn782202640.opengw.net,1456,KR,Korea Republic of,False,,0,1252315307,,,,,,,,tcp,[Errno 113] No route to host
 vpn853837421.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn858088700.opengw.net,1356,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn859797535.opengw.net,1284,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn860042817.opengw.net,1761,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn874975698.opengw.net,1543,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn877852193.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn899757190.opengw.net,1935,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn916656683.opengw.net,1457,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn962943748.opengw.net,1425,KR,Korea Republic of,False,,0,241226374,,,,,,,,tcp,timed out
-vpn964639149.opengw.net,1588,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn859797535.opengw.net,1284,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn866140670.opengw.net,443,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn874975698.opengw.net,1543,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn878303378.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn889052586.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn899757190.opengw.net,1935,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn916656683.opengw.net,1457,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn969638237.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
+vpn971717196.opengw.net,995,KR,Korea Republic of,False,,0,175231313,,,,,,,,tcp,timed out
 vpn977053289.opengw.net,1464,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn978565254.opengw.net,1579,KR,Korea Republic of,False,,0,33938785,,,,,,,,tcp,timed out
-vpn983328577.opengw.net,1499,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn986795424.opengw.net,995,KR,Korea Republic of,False,,0,175231313,,,,,,,,tcp,timed out
+vpn983328577.opengw.net,1499,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn991567854.opengw.net,995,KR,Korea Republic of,False,,0,0,,,,,,,,tcp,timed out
-vpn202985208.opengw.net,1385,TH,Thailand,False,,0,0,,,,,,,,tcp,timed out
-vpn284811802.opengw.net,1571,TH,Thailand,False,,0,0,,,,,,,,tcp,timed out
-vpn286302575.opengw.net,1684,TH,Thailand,False,,0,200105987,,,,,,,,tcp,timed out
-vpn693809461.opengw.net,1457,TH,Thailand,False,,0,0,,,,,,,,tcp,timed out
-vpn701215762.opengw.net,1469,TH,Thailand,False,,0,52625553,,,,,,,,tcp,timed out
-vpn889345240.opengw.net,1573,TH,Thailand,False,,0,0,,,,,,,,tcp,timed out
-vpn216791788.opengw.net,1750,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn693809461.opengw.net,1457,TH,Thailand,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn836122443.opengw.net,1735,UA,Ukraine,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
 vpn293913446.opengw.net,1834,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn503838896.opengw.net,1678,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn687726550.opengw.net,1495,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn802410318.opengw.net,443,US,United States,False,,0,0,,,,,,,,sstp,timeout on SSTP HTTP handshake
-vpn741529419.opengw.net,1206,VN,Viet Nam,False,,0,0,,,,,,,,tcp,timed out
-vpn794290368.opengw.net,1485,VN,Viet Nam,False,,0,0,,,,,,,,tcp,timed out
+vpn993195583.opengw.net,1612,US,United States,False,,0,0,,,,,,,,tls,[Errno 104] Connection reset by peer
+vpn206529503.opengw.net,1596,VN,Viet Nam,False,,0,0,,,,,,,,tcp,timed out
+vpn709515351.opengw.net,1603,VN,Viet Nam,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn741529419.opengw.net,1206,VN,Viet Nam,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
+vpn794290368.opengw.net,1485,VN,Viet Nam,False,,0,0,,,,,,,,tcp,[Errno 113] No route to host
