@@ -1,19 +1,18 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn396939205.opengw.net,1797,CA,Canada,True,dc,119,1880961037,1.07,5.59,ipv4.download.thinkbroadband.com,2363,181.200.8.158,Videotron Ltee,Vancouver,speed,timeout waiting for SSTP data
-vpn421416087.opengw.net,995,CA,Canada,True,,26,7772646313,,,,2482,,,,info,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,234,5603950670,0.74,,ipv4.download.thinkbroadband.com,3317,184.68.30.115,Shaw Communications,Vancouver,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn862822760.opengw.net,1726,CA,Canada,True,home,49,0,2.83,12.42,ipv4.download.thinkbroadband.com,2025,142.126.207.243,Bell Canada,Orléans,speed,timeout waiting for SSTP data
-vpn161458544.opengw.net,1762,US,United States,True,dc,7,0,2.94,,ipv4.download.thinkbroadband.com,1282,73.112.247.31,Comcast Cable Communications,Egg Harbor Township,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn229149804.opengw.net,1893,US,United States,True,dc,46,0,0.78,,ipv4.download.thinkbroadband.com,2873,136.36.179.21,Google Fiber Inc.,Provo,speed,timeout waiting for SSTP data
-vpn288975910.opengw.net,1793,US,United States,True,dc,29,0,2.36,6.82,ipv4.download.thinkbroadband.com,1308,75.134.243.0,Charter Communications,Chicopee,speed,timeout waiting for SSTP data
-vpn321483021.opengw.net,1858,US,United States,True,home,33,0,2.19,6.66,ipv4.download.thinkbroadband.com,1506,135.135.212.212,TDS TELECOM,Wausau,speed,timeout waiting for SSTP data
-vpn420445663.opengw.net,1570,US,United States,True,home,96,150497670,3.67,,ipv4.download.thinkbroadband.com,1841,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
-vpn481128042.opengw.net,1547,US,United States,True,dc,35,0,,,,4951,71.74.246.47,Charter Communications,Stow,speed,timeout waiting for SSTP data
-vpn488865103.opengw.net,1625,US,United States,True,dc,14,0,,,,1903,68.193.4.74,Cablevision Systems Corp.,The Bronx,speed,timeout waiting for SSTP data
-vpn591337875.opengw.net,1556,US,United States,True,home,161,0,,,,3014,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
-vpn801494251.opengw.net,1929,US,United States,True,dc,93,0,2.15,,ipv4.download.thinkbroadband.com,1693,47.188.79.92,Verizon Business,Lewisville,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn820407497.opengw.net,1258,US,United States,True,home,161,1000,,2.68,,2151,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn885542106.opengw.net,1974,US,United States,True,dc,26,0,0.94,,ipv4.download.thinkbroadband.com,1588,47.213.211.1,Suddenlink Communications,Greenwood,speed,timeout waiting for SSTP data
-vpn988046136.opengw.net,1575,US,United States,True,dc,157,0,1.61,5.86,ipv4.download.thinkbroadband.com,2362,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,only 4679 bytes
-vpn293913446.opengw.net,1834,US,United States,False,,0,0,,,,,,,,tcp,timed out
-vpn718892088.opengw.net,1590,US,United States,False,,0,241674626,,,,,,,,tcp,timed out
+vpn396939205.opengw.net,1797,CA,Canada,True,dc,120,1880961037,,7.46,,1226,181.200.8.158,Videotron Ltee,Vancouver,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn421416087.opengw.net,995,CA,Canada,True,home,27,7772646313,1.52,,ipv4.download.thinkbroadband.com,1309,70.79.246.53,Shaw Communications,Richmond,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn491348575.opengw.net,1697,CA,Canada,True,home,235,5603950670,1.5,,ipv4.download.thinkbroadband.com,1886,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn862822760.opengw.net,1726,CA,Canada,True,home,50,0,2.16,,ipv4.download.thinkbroadband.com,1665,142.126.207.243,Bell Canada,Orléans,speed,timeout waiting for SSTP data
+vpn161458544.opengw.net,1762,US,United States,True,dc,8,0,1.91,4.83,ipv4.download.thinkbroadband.com,1747,73.112.247.31,Comcast Cable Communications,Egg Harbor Township,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn229149804.opengw.net,1893,US,United States,True,dc,47,0,1.0,2.21,ipv4.download.thinkbroadband.com,2587,136.36.179.21,Google Fiber Inc.,Provo,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn288975910.opengw.net,1793,US,United States,True,dc,30,0,0.96,4.34,ipv4.download.thinkbroadband.com,2486,75.134.243.0,Charter Communications,Chicopee,speed,timeout waiting for SSTP data
+vpn321483021.opengw.net,1858,US,United States,True,home,34,0,,6.44,,2550,135.135.212.212,TDS TELECOM,Wausau,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn420445663.opengw.net,1570,US,United States,True,home,97,150497670,1.22,,ipv4.download.thinkbroadband.com,1626,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
+vpn481128042.opengw.net,1547,US,United States,True,dc,36,0,,,,1909,71.74.246.47,Charter Communications,Stow,speed,timeout waiting for SSTP data
+vpn488865103.opengw.net,1625,US,United States,True,dc,15,0,1.01,,ipv4.download.thinkbroadband.com,1792,68.193.4.74,Cablevision Systems Corp.,The Bronx,speed,timeout waiting for SSTP data
+vpn591337875.opengw.net,1556,US,United States,True,home,162,0,,5.33,,2238,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
+vpn801494251.opengw.net,1929,US,United States,True,dc,94,0,1.93,6.33,ipv4.download.thinkbroadband.com,1567,47.188.79.92,Verizon Business,Lewisville,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,162,1000,0.83,1.43,ipv4.download.thinkbroadband.com,2024,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
+vpn885542106.opengw.net,1974,US,United States,True,dc,27,0,1.02,,ipv4.download.thinkbroadband.com,2340,47.213.211.1,Suddenlink Communications,Greenwood,speed,timeout waiting for SSTP data
+vpn988046136.opengw.net,1575,US,United States,True,dc,158,0,2.19,13.56,ipv4.download.thinkbroadband.com,1258,156.47.87.249,"Consolidated Communications, Inc.",Sacramento,speed,only 4685 bytes
+vpn802410318.opengw.net,443,US,United States,False,,0,0,,,,,,,,sstp,timeout on SSTP HTTP handshake
