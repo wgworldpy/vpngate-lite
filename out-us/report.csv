@@ -1,14 +1,15 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn421416087.opengw.net,995,CA,Canada,True,home,128,7749270259,,,,3109,70.79.231.42,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,,336,5803262749,1.26,,ipv4.download.thinkbroadband.com,2503,,,,info,PPP TCP connect timeout
-vpn802679548.opengw.net,1999,CA,Canada,True,home,18,31874367,,,,1626,209.161.204.130,"TekSavvy Solutions, Inc.",Montreal,speed,timeout waiting for SSTP data
-vpn119076176.opengw.net,1515,US,United States,True,home,7,0,,,,2410,98.194.192.27,"Comcast Cable Communications, LLC",Houston,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn169891414.opengw.net,1729,US,United States,True,,5,0,,,,5836,,,,info,Extra data: line 1 column 267 (char 266)
-vpn179014998.opengw.net,1578,US,United States,True,dc,6,0,0.51,3.78,ipv4.download.thinkbroadband.com,2690,68.224.150.59,Cox Communications Inc.,Las Vegas,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn591337875.opengw.net,1556,US,United States,True,home,263,0,,,,2763,66.8.236.243,Charter Communications Inc,Honolulu,speed,only 4675 bytes
-vpn684255323.opengw.net,1681,US,United States,True,home,13,0,3.81,29.87,ipv4.download.thinkbroadband.com,1305,100.8.85.22,Verizon Communications,East Orange,speed,timeout waiting for SSTP data
-vpn801494251.opengw.net,1929,US,United States,True,dc,195,0,2.22,,ipv4.download.thinkbroadband.com,2117,47.188.79.92,Verizon Business,Lewisville,speed,only 4680 bytes
-vpn820407497.opengw.net,1258,US,United States,True,home,263,1000,1.15,2.86,ipv4.download.thinkbroadband.com,2334,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,129,7749270259,0.73,,ipv4.download.thinkbroadband.com,2215,70.79.231.42,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,,337,5803262749,1.56,,ipv4.download.thinkbroadband.com,2128,,,,info,PPP TCP connect timeout
+vpn119076176.opengw.net,1515,US,United States,True,home,8,0,,,,3264,98.194.192.27,"Comcast Cable Communications, LLC",Houston,speed,timeout waiting for SSTP data
+vpn179014998.opengw.net,1578,US,United States,True,dc,7,0,2.08,4.03,ipv4.download.thinkbroadband.com,1981,68.224.150.59,Cox Communications Inc.,Las Vegas,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn591337875.opengw.net,1556,US,United States,True,home,264,0,,,,2474,66.8.236.243,Charter Communications Inc,Honolulu,speed,only 4679 bytes
+vpn684255323.opengw.net,1681,US,United States,True,home,14,0,1.78,,ipv4.download.thinkbroadband.com,1627,100.8.85.22,Verizon Communications,East Orange,speed,timeout waiting for SSTP data
+vpn801494251.opengw.net,1929,US,United States,True,dc,196,0,2.05,,ipv4.download.thinkbroadband.com,2140,47.188.79.92,Verizon Business,Lewisville,speed,only 4680 bytes
+vpn820407497.opengw.net,1258,US,United States,True,home,264,1000,0.88,1.68,ipv4.download.thinkbroadband.com,2444,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn682408352.opengw.net,1531,CA,Canada,False,,0,0,,,,,,,,tcp,timed out
+vpn802679548.opengw.net,1999,CA,Canada,False,,0,31874367,,,,,,,,tcp,timed out
+vpn169891414.opengw.net,1729,US,United States,False,,0,0,,,,,,,,tcp,timed out
 vpn481128042.opengw.net,1547,US,United States,False,,0,0,,,,,,,,tcp,[Errno 111] Connection refused
 vpn678945482.opengw.net,1470,US,United States,False,,0,0,,,,,,,,tcp,timed out
 vpn984943106.opengw.net,1511,US,United States,False,,0,0,,,,,,,,tcp,timed out
