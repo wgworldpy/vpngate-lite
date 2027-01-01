@@ -1,14 +1,13 @@
 host,port,code,country,ok,tag,streak,uptime_ms,mbps,up_mbps,speed_src,latency_ms,exit_ip,isp,city,stage,error
-vpn246359863.opengw.net,1895,CA,Canada,True,home,4,0,2.06,6.69,ipv4.download.thinkbroadband.com,1579,142.113.196.80,Bell Canada,Scarborough,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn421416087.opengw.net,995,CA,Canada,True,home,113,7749270259,,,,1754,70.79.231.42,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
-vpn491348575.opengw.net,1697,CA,Canada,True,home,321,5803262749,2.02,15.67,ipv4.download.thinkbroadband.com,1768,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
-vpn802679548.opengw.net,1999,CA,Canada,True,home,3,31874367,0.67,,ipv4.download.thinkbroadband.com,2205,209.161.204.130,"TekSavvy Solutions, Inc.",Montreal,speed,timeout waiting for SSTP data
-vpn420445663.opengw.net,1570,US,United States,True,home,183,369666302,1.89,6.0,ipv4.download.thinkbroadband.com,2230,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
-vpn434915832.opengw.net,1973,US,United States,True,dc,13,0,0.84,2.14,ipv4.download.thinkbroadband.com,2207,76.93.188.37,Charter Communications,San Diego,speed,timeout waiting for SSTP data
-vpn481128042.opengw.net,1547,US,United States,True,dc,15,0,0.29,0.85,ipv4.download.thinkbroadband.com,1689,71.74.246.47,Charter Communications,Stow,speed,timeout waiting for SSTP data
-vpn543835186.opengw.net,1448,US,United States,True,,1,0,,,,1959,,,,info,Expecting value: line 1 column 1 (char 0)
-vpn591337875.opengw.net,1556,US,United States,True,home,248,0,,5.85,,2268,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
-vpn674119431.opengw.net,1676,US,United States,True,,5,0,1.76,,ipv4.download.thinkbroadband.com,4411,,,,info,PPP TCP connect timeout
-vpn801494251.opengw.net,1929,US,United States,True,dc,180,0,2.2,10.2,ipv4.download.thinkbroadband.com,2025,47.188.79.92,Verizon Business,Lewisville,speed,timeout waiting for SSTP data
-vpn820407497.opengw.net,1258,US,United States,True,home,248,1000,0.99,0.82,ipv4.download.thinkbroadband.com,3401,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
-vpn519731163.opengw.net,1598,US,United States,False,,0,0,,,,,,,,tcp,timed out
+vpn246359863.opengw.net,1895,CA,Canada,True,home,5,0,2.05,6.66,ipv4.download.thinkbroadband.com,1614,142.113.196.80,Bell Canada,Scarborough,speed,timeout waiting for SSTP data
+vpn421416087.opengw.net,995,CA,Canada,True,home,114,7749270259,,,,1432,70.79.231.42,Shaw Communications,Richmond,speed,timeout waiting for SSTP data
+vpn491348575.opengw.net,1697,CA,Canada,True,home,322,5803262749,2.03,,ipv4.download.thinkbroadband.com,1208,184.68.30.115,Shaw Communications,Vancouver,speed,timeout waiting for SSTP data
+vpn802679548.opengw.net,1999,CA,Canada,True,home,4,31874367,0.23,,ipv4.download.thinkbroadband.com,1955,209.161.204.130,"TekSavvy Solutions, Inc.",Montreal,speed,timeout waiting for SSTP data
+vpn420445663.opengw.net,1570,US,United States,True,home,184,369666302,1.76,,ipv4.download.thinkbroadband.com,1658,74.101.116.127,Verizon Business,Brooklyn,speed,timeout waiting for SSTP data
+vpn434915832.opengw.net,1973,US,United States,True,dc,14,0,0.77,3.94,ipv4.download.thinkbroadband.com,2004,76.93.188.37,Charter Communications,San Diego,speed,timeout waiting for SSTP data
+vpn481128042.opengw.net,1547,US,United States,True,dc,16,0,,,,2355,71.74.246.47,Charter Communications,Stow,speed,[SSL] record layer failure (_ssl.c:1018)
+vpn591337875.opengw.net,1556,US,United States,True,home,249,0,,4.61,,2244,66.8.236.243,Charter Communications Inc,Honolulu,speed,timeout waiting for SSTP data
+vpn674119431.opengw.net,1676,US,United States,True,,6,0,,,,3787,,,,info,PPP TCP connect timeout
+vpn801494251.opengw.net,1929,US,United States,True,dc,181,0,1.9,,ipv4.download.thinkbroadband.com,1555,47.188.79.92,Verizon Business,Lewisville,speed,timeout waiting for SSTP data
+vpn820407497.opengw.net,1258,US,United States,True,home,249,1000,0.84,1.29,ipv4.download.thinkbroadband.com,1939,47.195.203.102,Frontier Communications Corporation,Lakeland,speed,[SSL] record layer failure (_ssl.c:2592)
+vpn543835186.opengw.net,1448,US,United States,False,,0,0,,,,,,,,tcp,timed out
